@@ -45,11 +45,15 @@ The following files should be backed up:
 * Install this as normal, and go through the complete installation process for RMS but DO NOT send the key file to Denis Vida. 
 * Restore the platepar mask and config file from your backup.
 * restore the contents of /home/pi/.ssh. 
-* Set permissions on the files in /home/pi/.ssh. To do this, open a terminal window and type
+* Set permissions on the key files. To do this, open a terminal window and type
+
 <code> 
 chmod 0600 /home/pi/.ssh/id_rsa /home/pi/.ssh/ukmon
+</code>
+<code>
 chmod 0644 /home/pi/.ssh/id_rsa.pub /home/pi/.ssh/ukmon.pub
-</code
+</code>
+
 This will recover your key files and re-enable connections to GMN and UKMON. 
 
 == Miscellaneous ==
