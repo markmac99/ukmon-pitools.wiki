@@ -1,0 +1,28 @@
+= Power and Maintenance = 
+'''should i power off the Pi during the day?'''
+Generally no. The pi is most likely to fail during poweron and off, and switching the Pi off without properly shutting down the software can corrupt the SD card. 
+'''should I have a UPS then?'''
+Ideally yes! 
+'''Does the Pi really need a fan?'''
+Definitely. During data capture the pi will get really hot. Once CPU temperature exceeds 85C, the pi will slow down and data capture will be damaged leading to lost frames, double-imaging and unusable data.
+'''So is it ok to keep the Pi in a loft?'''
+Generally no. Lofts are hot and dusty, and the Pi won't like that. 
+
+= Remote Access = 
+'''why are there multiple remote access options?'''
+Because RMS is used globally, and some users may already have say TeamViewer or VNC accounts. We want to provide as many options as possible.
+'''Can i get rid of unused ones?'''
+Absolutely. You can remove Teamviewer any AnyDesk using "sudo apt-get remove Teamviewer* anydesk*"
+
+= Backing up and Restoring =
+
+2) There are multiple remote access optins to cater for end-users globally who may already have a preference, or eg an account with say TeamViewer or Rvnc. We are intending to create a ukmon-variant of the build which will include just the minimum required (probably just VNC).
+
+2a) Teamviewer periodically "phones home" to check on its license state and to chat to Teamviewer's servers.
+
+3) This onscreen display is a tool called "conky" which isn't strictly part of RMS, its just a handy tool Denis added to the build. It is configured via a config file ~/.conkyrc, and i believe you can tweak what it displays. You'd have to RTFM for conky, but a quick glance showed a couple of lines near the bottom which mention wlan0, probably you just need to edit those.
+
+4) SlowLiveStream definitely affects capture performance and you should not run it while data is being captured. CMS and VLC are less intrusive but of course the camera is having to send data to two locations, so it will slow down data transfers and could cause gaps in the timelapse. 
+If you want a semi-live view of what the camera is capturing, you can configure RMS to create a snapshot of the latest image, which you could then display onscreen or xfer to a website if desired.
+
+5) This is a windows problem, and not unique to RMS. Windows generally relies on legacy services called NetBIOS or WINS to identify servers on a network. These are insecure and unsupported by modern versions of Linux and though its possible to enable, it is not recommended. You should still be able to browse the shares on the Pi by typing \\yourpiname\RMS_data into the address bar in Windows Explorer. You may even find that after you do this, the machine becomes visible (temporarily) to Windows network. 
