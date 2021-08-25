@@ -20,12 +20,12 @@ Note that you don't need to include the foldername.
 
 
 ==How can i enable/disable MP4s?==
-* open a terminal window and type <code>echo "1" > /home/pi/source/ukmon-pitools/domp4s</code>
-* to disable creation, simply remove the file by typing: <code>rm /home/pi/source/ukmon-pitools/domp4s</code>
+* open a terminal window and type <blockquote>echo "1" > /home/pi/source/ukmon-pitools/domp4s</blockquote>
+* to disable creation, simply remove the file by typing: <blockquote>rm /home/pi/source/ukmon-pitools/domp4s</blockquote>
 
 ==How can i enable/disable the all-night timelapse?==
-* open a terminal window and type <code>echo "1" > /home/pi/source/ukmon-pitools/dotimelapse</code>
-* to disable creation, simply remove the file by typing: <code>rm /home/pi/source/ukmon-pitools/dotimelapse</code>
+* open a terminal window and type <blockquote>echo "1" > /home/pi/source/ukmon-pitools/dotimelapse</blockquote>
+* to disable creation, simply remove the file by typing: <blockquote>rm /home/pi/source/ukmon-pitools/dotimelapse</blockquote>
 
 
 =Problems=
