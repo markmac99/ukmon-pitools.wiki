@@ -1,16 +1,12 @@
 [[Power and Maintenance]]
+
 [[Remote Access and Monitoring]]
 
-== Data Capture and Quality ==
-=== my images are too dark ===
-Firstly, make sure you've run the script to set the camera parameters. This might help. However these cameras are quite variable: some appear darker than others. As long as RMS is detecting 20+ stars the camera is working ok. 
+[[Data Capture and Quality]] 
 
-=== my images are all broken up, frames missing, stars doubled ===
-Double-stars, image breakup and gaps in the timelapse indicate that the data capture stream is being interrupted. Check the log to make sure there are no errors reported. The commonest problems are
-* Bad network cable or connection from Camera to Pi
-* Pi is overheating which causes the CPU to run slow
-* Pi4 using the legacy "gstreamer" data pipeline (see [[Pi-and-Camera-FAQ#Advanced]] below ).  
+[[Backup and Restore]]
 
+[[Advanced]]
 
 == Backing up and Restoring ==
 === Why do i need to back up?===
