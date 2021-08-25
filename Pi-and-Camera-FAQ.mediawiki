@@ -30,7 +30,7 @@ The following files should be backed up:
 * the entire contents of the hidden folder /home/pi/.ssh. 
 
 === My card died, how do i restore it? ===
-Download the latest UKMON-RMS image from [[https://bit.ly/3DaFXqp|here]]
+Download the latest UKMON-RMS image from [https://bit.ly/3DaFXqp here]
 (to be completed)
 
 == Miscellaneous ==
