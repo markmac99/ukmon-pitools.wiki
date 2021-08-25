@@ -13,12 +13,14 @@ Lofts are a bad idea as they are hot and dusty, and the Pi won't like that. A sh
 ==why are there multiple remote access options?==
 Because RMS is used globally, and some users may already have say TeamViewer or VNC accounts. We want to provide as many options as possible.
 ==Can i get rid of unused ones?==
-Absolutely. You can remove Teamviewer any AnyDesk using "sudo apt-get remove Teamviewer* anydesk*"
+You can remove Teamviewer any AnyDesk using "sudo apt-get remove Teamviewer* anydesk*"
 ==Can I connect from Windows/MacOS?==
-Absolutely. The Pi shares out a network share which you can access as \\yourpi\RMS_data from Windows. 
+The Pi shares out a network share which you can access as \\yourpi\RMS_data from Windows. For example i have named by Pis after my cameraIDs so one of them is called UK0006, and i can see the share on my network by typing \\uk0006\rms_data into the address bar of Windows Explorer.
+
 
 ==I can't see my Pi on my Windows network==
 This is a windows problem and not unique to RMS. Windows generally relies on legacy services called NetBIOS or WINS to identify servers on a network. These are insecure and unsupported by modern versions of Linux and though its possible to enable, it is not recommended. You should still be able to browse the shares on the Pi by typing \\yourpiname\RMS_data into the address bar in Windows Explorer. You may even find that after you do this, the machine becomes visible (temporarily) to Windows network. 
+
 =Image Quality and Problems=
 ==The videos / jpgs are very grainy. Is that right?==
 Yes. The system is designed for scientific data capture, and so image quality is discarded in favour of data quality. 
@@ -35,7 +37,8 @@ There are three possible causes:
 No. During data capture the Pi and camera are REALLY busy. Connecting with ShowLiveStream will slow down data capture and damage the output. You should really only connect during the day. 
 == Is it ok to use CMS or VLC at night ==
 CMS and VLC are less disruptive so its ok to use them to check performance, but its still not recommended to run them for long periods during data capture. You're likely to see gaps in image capture, skipping timelapses and double-stars appearing. 
-
+==The disk is nearly full, do i need to clear it out?==
+No. RMS automatically deletes the oldest data at the beginning of each evening to make sure it has enough space. Because of this, there are usually only a few days of data in the CapturedFiles folder (where the entire night's data is put), though you may have a few months of data in ArchivedFiles. 
 
 = Backing up and Restoring =
 == Why do i need to back up?==
