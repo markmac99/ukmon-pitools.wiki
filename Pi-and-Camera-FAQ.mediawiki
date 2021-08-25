@@ -1,7 +1,7 @@
 
 =Power and Location =
 ==should i power off the Pi during the day?==
-Generally no. The pi is most likely to fail during poweron and off, and switching the Pi off without properly shutting down the software can corrupt the SD card. 
+Generally no. The pi is most likely to fail during poweron and off, and switching the Pi off without properly shutting down the software can corrupt the SD card. It is possible to put the Pi into low-power mode then resume it via software as explained [https://raspberrypi.stackexchange.com/questions/23720/how-can-i-put-raspberrypi-to-shut-down-and-wake-up-later here], but its complicated and really not required. 
 ==Do I need a UPS ?==
 Though its not essentiaial, its a good idea especially if you live in an area where you experience power outages. Its not critical though. 
 ==Does the Pi really need a fan?==
