@@ -35,7 +35,7 @@ Note that you don't need to include the foldername.
 * If both these have been done and you still have an error, contact Mark McIntyre via the groups.io forum. 
 
 ==The livestream isn't working==
-The livestream works by monitoring the RMS log for events. If RMS is crashes and restarts, it begins a new log so the livestream must also be restarted. It is automatically started when the Pi reboots, but you can also restart it by opening a Terminal window and typing <blockquote>/home/pi/source/ukmon-pitools/restartLiveMon.sh</blockquote>
+The livestream works by monitoring the RMS log for events. If RMS is crashes and restarts, it begins a new log so the livestream must also be restarted. It is automatically started when the Pi reboots, but you can also restart it by opening a Terminal window and typing <blockquote>/home/pi/source/ukmon-pitools/restartLiveMon.sh force</blockquote>
 
 ==the daily uploads aren't working==
 Run <blockquote>/home/pi/source/ukmon-pitools/refreshTools.sh</blockquote> and act on errors as in the previous FAQ. 
