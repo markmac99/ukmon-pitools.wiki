@@ -13,7 +13,7 @@ Generally no. Lofts are hot and dusty, and the Pi won't like that.
 Because RMS is used globally, and some users may already have say TeamViewer or VNC accounts. We want to provide as many options as possible.
 ===Can i get rid of unused ones?===
 Absolutely. You can remove Teamviewer any AnyDesk using "sudo apt-get remove Teamviewer* anydesk*"
-===i can't see my Pi on my Windows network==
+===I can't see my Pi on my Windows network===
 This is a windows problem, and not unique to RMS. Windows generally relies on legacy services called NetBIOS or WINS to identify servers on a network. These are insecure and unsupported by modern versions of Linux and though its possible to enable, it is not recommended. You should still be able to browse the shares on the Pi by typing \\yourpiname\RMS_data into the address bar in Windows Explorer. You may even find that after you do this, the machine becomes visible (temporarily) to Windows network. 
 
 ==Monitoring the System ==
