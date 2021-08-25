@@ -1,20 +1,20 @@
-= Power and Maintenance = 
-'''should i power off the Pi during the day?'''
+== Power and Maintenance ==
+===should i power off the Pi during the day?===
 Generally no. The pi is most likely to fail during poweron and off, and switching the Pi off without properly shutting down the software can corrupt the SD card. 
-'''should I have a UPS then?'''
+===should I have a UPS then?===
 Ideally yes! 
-'''Does the Pi really need a fan?'''
+===Does the Pi really need a fan?===
 Definitely. During data capture the pi will get really hot. Once CPU temperature exceeds 85C, the pi will slow down and data capture will be damaged leading to lost frames, double-imaging and unusable data.
-'''So is it ok to keep the Pi in a loft?'''
+===So is it ok to keep the Pi in a loft?===
 Generally no. Lofts are hot and dusty, and the Pi won't like that. 
 
-= Remote Access = 
-'''why are there multiple remote access options?'''
+== Remote Access ==
+===why are there multiple remote access options?===
 Because RMS is used globally, and some users may already have say TeamViewer or VNC accounts. We want to provide as many options as possible.
-'''Can i get rid of unused ones?'''
+===Can i get rid of unused ones?===
 Absolutely. You can remove Teamviewer any AnyDesk using "sudo apt-get remove Teamviewer* anydesk*"
 
-= Backing up and Restoring =
+== Backing up and Restoring ==
 
 2) There are multiple remote access optins to cater for end-users globally who may already have a preference, or eg an account with say TeamViewer or Rvnc. We are intending to create a ukmon-variant of the build which will include just the minimum required (probably just VNC).
 
