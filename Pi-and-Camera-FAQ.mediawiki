@@ -3,42 +3,48 @@
 ==should i power off the Pi during the day?==
 Generally no. The pi is most likely to fail during poweron and off, and switching the Pi off without properly shutting down the software can corrupt the SD card. It is possible to put the Pi into low-power mode then resume it via software as explained [https://raspberrypi.stackexchange.com/questions/23720/how-can-i-put-raspberrypi-to-shut-down-and-wake-up-later here], but its complicated and really not required. 
 ==Do I need a UPS ?==
-Though its not essentiaial, its a good idea especially if you live in an area where you experience power outages. Its not critical though. 
+In general no its not essentiaial. However its a good idea if you live in an area where you experience power outages or there's a risk of other household members or visitors accidentally turning off the power (our cleaner likes to switch things off!).
 ==Does the Pi really need a fan?==
-Definitely. During data capture the pi will get really hot. Once CPU temperature exceeds 85C, the pi will slow down and data capture will be damaged leading to lost frames, double-imaging and unusable data.
+Definitely. During data capture the pi will get really hot and once CPU temperature exceeds 85C, the pi will slow down to protect itself. Data capture will be damaged leading to lost frames, double-imaging and unusable data. So you should fit a heatsink and fan, and keep the Pi somewhere that the ambient temperature won't get high. 
 ==Is it ok to keep the Pi in a loft or shed?==
-Lofts are a bad idea as they are hot and dusty, and the Pi won't like that. A shed should be ok as long as it is dry and animals or insects can't get into the Pi's case. A spider or mouse nest would be bad. 
+As above, no! Lofts are are hot and dusty and the Pi won't like that. If you do need to keep it there you'll need to regularly check it for dust, insects and fan function. A shed should be ok as long as it is dry and animals or insects can't get into the Pi's case. A spider or mouse nest would be bad. A greenhouse would be bad for the same reason as a loft. 
 
 = Remote Access =
+==Whats the easiest way to connect?==
+VNC is our recomendation. The pi comes with a free license for VNC so all you need on your PC is a Vnc Viewer, which is also free.
+
 ==why are there multiple remote access options?==
-Because RMS is used globally, and some users may already have say TeamViewer or VNC accounts. We want to provide as many options as possible.
+Because RMS is used globally by teams who run outreach in observatories as well as amateurs, and some teams may already have say TeamViewer or VNC accounts, or use other solutions for other equipment. We want to provide as many options as possible.
 ==Can i get rid of unused ones?==
-You can remove Teamviewer any AnyDesk using "sudo apt-get remove Teamviewer* anydesk*"
+You can remove Teamviewer any AnyDesk using <blockquote>sudo apt-get remove Teamviewer* anydesk*<blockquote>
+
 ==Can I connect from Windows/MacOS?==
 The Pi shares out a network share which you can access as \\yourpi\RMS_data from Windows. For example i have named by Pis after my cameraIDs so one of them is called UK0006, and i can see the share on my network by typing \\uk0006\rms_data into the address bar of Windows Explorer.
 [[/images/pi-on-network.png]]
 
-==I can't see my Pi on my Windows network==
+==I still can't see my Pi on my Windows network==
 This is a windows problem and not unique to RMS. Windows generally relies on legacy services called NetBIOS or WINS to identify servers on a network. These are insecure and unsupported by modern versions of Linux and though its possible to enable, it is not recommended. You should still be able to browse the shares on the Pi by typing \\yourpiname\RMS_data into the address bar in Windows Explorer. You may even find that after you do this, the machine becomes visible (temporarily) to Windows network. 
 
 =Image Quality and Problems=
 ==The videos / jpgs are very grainy. Is that right?==
 Yes. The system is designed for scientific data capture, and so image quality is discarded in favour of data quality. 
 ==My camera seems very dark?==
-Some cameras appear darker than others. They also seem to get dimmer with age. As long as RMS can identify 20 stars it should be ok. However do check you've run the configuration script <blockquote>Scripts/RMS_SetCameraParams.sh</blockquote>. 
+Some cameras appear darker than others. They also seem to get dimmer with age. As long as RMS can identify 20 stars it should be ok however do check you've run the configuration script <blockquote>Scripts/RMS_SetCameraParams.sh</blockquote>. 
 ==My timelapse skips, stars are doubled, data is corrupted==
 There are three possible causes:
-* Bad network connection from camera to Pi. Test the connection and cable. 
-* Pi is overheating. Check the fan and check its not dusty or in full sun.
+* Bad network connection from camera to Pi. Test the cable isn't damaged, loose or wet, and replace if needed. 
+* Pi is overheating. Check the fan and check its not dusty or in full sun or in a location with high ambient temperature.
 * You have a Pi4 with the old 'gstreamer' data capture routine. See [[Pi-and-Camera-FAQ#Advanced]] for advice.
 
 =Monitoring the System =
 == is it ok to view the livestream at night ? ==
-No. During data capture the Pi and camera are REALLY busy. Connecting with ShowLiveStream will slow down data capture and damage the output. You should really only connect during the day. 
+No. During data capture the Pi and camera are REALLY busy. Connecting with ShowLiveStream will slow down both Pi and Camera and damage the output. You should really only connect this way during the day. 
 == Is it ok to use CMS or VLC at night ==
-CMS and VLC are less disruptive so its ok to use them to check performance, but its still not recommended to run them for long periods during data capture. You're likely to see gaps in image capture, skipping timelapses and double-stars appearing. 
+If run from a PC, CMS and VLC are less disruptive so its ok to use them to check things, but its still not recommended to run them for long periods during data capture. 
 ==The disk is nearly full, do i need to clear it out?==
 No. RMS automatically deletes the oldest data at the beginning of each evening to make sure it has enough space. Because of this, there are usually only a few days of data in the CapturedFiles folder (where the entire night's data is put), though you may have a few months of data in ArchivedFiles. 
+==Do i need to update RMS or the UKMon Tools?==
+No. They're self-updating and check for updates every morning. 
 
 = Backing up and Restoring =
 == Why do i need to back up?==
