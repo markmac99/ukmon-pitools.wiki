@@ -12,11 +12,11 @@ Lofts are a bad idea as they are hot and dusty, and the Pi won't like that. A sh
 === my images are too dark ===
 Firstly, make sure you've run the script to set the camera parameters. This might help. However these cameras are quite variable: some appear darker than others. As long as RMS is detecting 20+ stars the camera is working ok. 
 
-=== my images are all broken up ===
+=== my images are all broken up, frames missing, stars doubled ===
 Double-stars, image breakup and gaps in the timelapse indicate that the data capture stream is being interrupted. Check the log to make sure there are no errors reported. The commonest problems are
 * Bad network cable or connection from Camera to Pi
 * Pi is overheating which causes the CPU to run slow
-* Pi4 using the legacy "gstreamer" data pipeline.  
+* Pi4 using the legacy "gstreamer" data pipeline (see [https://github.com/markmac99/ukmon-pitools/wiki/Pi-and-Camera-FAQ/_edit#How_to_switch_from_gstreamer_to_ffmpeg_pipeline this] FAQ).  
 
 
 == Remote Access ==
