@@ -40,3 +40,16 @@ The livestream works by monitoring the RMS log for events. If RMS is crashes and
 ==the daily uploads aren't working==
 Run <blockquote>/home/pi/source/ukmon-pitools/refreshTools.sh</blockquote> and act on errors as in the previous FAQ. 
 
+==Something went wrong, can i re-upload my data?==
+Yes. Make a note of the archive folder you want to upload eg '''UK0006_20210312_183741_206154'''
+Then Open a terminal window and type <blockquote>python ~/ukmon-pitools/ukmonPostProc archivedirname </blockquote>
+For example:
+<blockquote>python ~/ukmon-pitools/ukmonPostProc UK0006_20210312_183741_206154</blockquote>
+This will upload the data for the night of 2021-03-12, if its still available on the Pi. 
+
+== Can I reprocess a folder?==
+For instance, if you have a new platepar and want to reanalyse the data using it. 
+Yes, see this FAQ in the RMS section [[Reprocessing RMS Data]].
+
+
+
