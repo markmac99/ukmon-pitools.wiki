@@ -21,6 +21,13 @@ This is a windows problem, and not unique to RMS. Windows generally relies on le
 No. During data capture the Pi and camera are REALLY busy. Connecting with ShowLiveStream will slow down data capture and damage the output. You should really only connect during the day. CMS and VLC are less disruptive but its still not recommended to run them constantly. You're likely to see gaps in image capture, skipping timelapses and double-stars appearing. 
 
 == Backing up and Restoring ==
+=== Why do i need to back up?===
+SD cards don't last forever, and if there's a power cut the card can even be corrupted. So its advisable to take a backup of a few key files.
+
+=== What files should I back up?===
+The following files should be backed up: 
+* platepar_cmn2010.cal, mask.bmp and the hidden .config file from /home/pi/source/RMS
+* the entire contents of the hidden folder /home/pi/.ssh. 
 
 == Miscellaneous ==
 === whats this system performance tool ? ===
