@@ -1,0 +1,10 @@
+These instructions are for Photoshop CS2, which was a free download for many years. However they will work for any image editor where you can paste one image as a layer into another, then change the display mode to make the top layer transparent. 
+
+* Copy the blank mask.bmp file plus one jpg from your Pi to somewhere convenient for image editing. 
+* Open the jpg and mask in your image editor. [[/images/jpg-mask-open.jpg]]
+* Select the mask and and paste it as a layer into the JPG. 
+* Set the mask layer to be displayed in "difference" or "transparent"mode, so you can see the image through it. [[/images/mask-layer-diff-mode.jpg]]
+* using black, paint over every part of the mask where you can see foreground objects. Colour lots of space round objects that will grow or might move in the wind. Make sure you don't leave any holes in the mask. [[/images/drawing-on-layer.jpg]]
+* Copy the mask layer back into the original mask file and save it. In this image you can see i've missed a bit (arrowed), so i'll need to go back and fill that in, then copy the mask layer back again. [[/images/new-mask.jpg]]
+* Copy the new mask file back to the Pi, overwriting any existing file. 
+
