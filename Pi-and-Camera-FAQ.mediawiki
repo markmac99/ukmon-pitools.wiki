@@ -93,11 +93,11 @@ Note the two dots. They're important, don't accidentally remove them !
 
 * Save the file.
 *Run the file in the terminal while in the ~/source/RMS directory using the following command:
-<blockquote>./opencv4_install.sh</blockquote>
+<blockquote>./opencv4_install.sh ~/vRMS</blockquote>
 
-* Wait until the compile is done, this can take up to several hours on the Pi.
+* Wait until the compile is done, this can take several hours on the Pi.
 
 * Change the device string in the config file to:
 <blockquote>device: rtsp://192.168.42.10:554/user=admin&password=&channel=1&stream=0.sdp</blockquote>
-
+(obviously, if your camera is on a different IP address you would use that here)
 * Test video stream by running ShowLiveStream.
