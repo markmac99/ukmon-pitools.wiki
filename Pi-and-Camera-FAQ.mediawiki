@@ -46,14 +46,10 @@ The following files should be backed up:
 * Restore the platepar mask and config file from your backup.
 * restore the contents of /home/pi/.ssh. 
 * Set permissions on the key files. To do this, open a terminal window and type
-
-<code> 
+<nowiki> 
 chmod 0600 /home/pi/.ssh/id_rsa /home/pi/.ssh/ukmon
-</code>
-<code>
 chmod 0644 /home/pi/.ssh/id_rsa.pub /home/pi/.ssh/ukmon.pub
-</code>
-
+</nowiki>
 This will recover your key files and re-enable connections to GMN and UKMON. 
 
 == Miscellaneous ==
