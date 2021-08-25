@@ -48,8 +48,7 @@ For example:
 This will upload the data for the night of 2021-03-12, if its still available on the Pi. 
 
 == Can I reprocess a folder?==
-For instance, if you have a new platepar and want to reanalyse the data using it. 
-Yes, see this FAQ in the RMS section [[Reprocessing RMS Data]].
+Yes, see this FAQ in the RMS section [[Reprocessing RMS Data]]. You might want to do this if you've created a new platepar. Note that RMS only keeps about ten days of data on the Pi though. 
 
 
 
