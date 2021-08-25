@@ -85,10 +85,11 @@ then its the old Gstreamer pipeline.
 To switch to the new one you'll need to recompile some tools, which takes several hours so you should aim to start this in the morning. 
 
 ===Steps to Undertake to Upgrade===
-* Open the opencv4_install.sh file that's in the ~/source/RMS directory. Change the following line:
+* Edit the opencv4_install.sh file that's in the ~/source/RMS directory. Change the following line:
 <blockquote>-D WITH_FFMPEG=OFF .. </blockquote>
 to:
 <blockquote>-D WITH_FFMPEG=ON .. </blockquote>
+Note the two dots. They're important, don't accidentally remove them !
 
 * Save the file.
 *Run the file in the terminal while in the ~/source/RMS directory using the following command:
