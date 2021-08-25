@@ -28,7 +28,7 @@ Some cameras appear darker than others. They also seem to get dimmer with age. A
 There are three possible causes:
 * Bad network connection from camera to Pi. Test the connection and cable. 
 * Pi is overheating. Check the fan and check its not dusty or in full sun.
-* You have a Pi4 with the old 'gstreamer' data capture routine. See [[Pi-and-Camera-FAQ#Advanced below]] for advice.
+* You have a Pi4 with the old 'gstreamer' data capture routine. See [[Pi-and-Camera-FAQ#Advanced]] for advice.
 
 =Monitoring the System =
 == is it ok to view the livestream at night ? ==
