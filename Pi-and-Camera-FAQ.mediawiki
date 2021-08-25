@@ -54,3 +54,26 @@ This will recover your key files and re-enable connections to GMN and UKMON.
 === whats this system performance tool on the Pi4? ===
 3) This onscreen display is a tool called "conky" which isn't strictly part of RMS, its just a handy tool Denis added to the build. It is configured via a config file ~/.conkyrc, and i believe you can tweak what it displays. You'd have to RTFM for conky, but a quick glance showed a couple of lines near the bottom which mention wlan0, probably you just need to edit those.
 
+== Advanced == 
+=== How to switch from gstreamer to ffmpeg pipeline ===
+NB: This is only applicable to a Pi4, if you built/bought it before June 2021. 
+
+Check the config file. If the Device line contains ' rtph264depay' or 'h264parse' then its the old Gstreamer pipeline. 
+To switch to the new one you'll need to recompile some tools, which takes several hours. So you should aim to start this in the morning. 
+
+'''Steps to Undertake'''
+* Open the opencv4_install.sh file that's in the ~/source/RMS directory. Change the following line:
+<blockquote>-D WITH_FFMPEG=OFF .. </blockquote>
+to:
+<blockquote>-D WITH_FFMPEG=ON .. </blockquote>
+
+* Save the file.
+*Run the file in the terminal while in the ~/source/RMS directory using the following command:
+<blockquote>./opencv4_install.sh</blockquote>
+
+* Wait until the compile is done, this can take up to several hours on the Pi.
+
+* Change the device string in the config file to:
+<blockquote>device: rtsp://192.168.42.10:554/user=admin&password=&channel=1&stream=0.sdp</blockquote>
+
+* Test video stream by running ShowLiveStream.
