@@ -29,6 +29,10 @@ The following files should be backed up:
 * platepar_cmn2010.cal, mask.bmp and the hidden .config file from /home/pi/source/RMS
 * the entire contents of the hidden folder /home/pi/.ssh. 
 
+=== My card died, how do i restore it? ===
+Download the latest UKMON-RMS image from [[https://bit.ly/3DaFXqp here]]
+(to be completed)
+
 == Miscellaneous ==
 === whats this system performance tool ? ===
 3) This onscreen display is a tool called "conky" which isn't strictly part of RMS, its just a handy tool Denis added to the build. It is configured via a config file ~/.conkyrc, and i believe you can tweak what it displays. You'd have to RTFM for conky, but a quick glance showed a couple of lines near the bottom which mention wlan0, probably you just need to edit those.
