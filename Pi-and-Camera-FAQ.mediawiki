@@ -23,6 +23,6 @@ No. During data capture the Pi and camera are REALLY busy. Connecting with ShowL
 == Backing up and Restoring ==
 
 == Miscellaneous ==
-=== whats this system performance tool ? ==
+=== whats this system performance tool ? ===
 3) This onscreen display is a tool called "conky" which isn't strictly part of RMS, its just a handy tool Denis added to the build. It is configured via a config file ~/.conkyrc, and i believe you can tweak what it displays. You'd have to RTFM for conky, but a quick glance showed a couple of lines near the bottom which mention wlan0, probably you just need to edit those.
 
