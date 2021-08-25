@@ -42,6 +42,8 @@ There are three possible causes:
 * Bad network connection from camera to Pi. Test the cable isn't damaged, loose or wet, and replace if needed. 
 * Pi is overheating. Check the fan and check its not dusty or in full sun or in a location with high ambient temperature.
 * You have a Pi4 with the old 'gstreamer' data capture routine. See [[Pi-and-Camera-FAQ#Advanced]] for advice.
+==I have lots of moths/bats/aircraft, can i get rid of them?==
+The data analysis we run on the server removes these but if you want to generate cleaner data for outreach or sharing you can use CMN_binViewer to eliminate bad data. See [[Using Binviewer | this] FAQ for more details. 
 
 =Monitoring the System =
 == is it ok to view the livestream at night ? ==
