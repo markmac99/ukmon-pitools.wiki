@@ -19,6 +19,11 @@ Absolutely. The Pi shares out a network share which you can access as \\yourpi\R
 
 ==I can't see my Pi on my Windows network==
 This is a windows problem and not unique to RMS. Windows generally relies on legacy services called NetBIOS or WINS to identify servers on a network. These are insecure and unsupported by modern versions of Linux and though its possible to enable, it is not recommended. You should still be able to browse the shares on the Pi by typing \\yourpiname\RMS_data into the address bar in Windows Explorer. You may even find that after you do this, the machine becomes visible (temporarily) to Windows network. 
+=Image Quality and Problems=
+==The videos / jpgs are very grainy. Is that right?==
+Yes. The system is designed for scientific data capture, and so image quality is discarded in favour of data quality. 
+==My camera seems very dark?==
+Some cameras appear darker than others. They also seem to get dimmer with age. As long as RMS can identify 20 stars it should be ok. However do check you've run the configuration script <blockquote>Scripts/RMS_SetCameraParams.sh</blockquote>. 
 
 =Monitoring the System =
 == is it ok to view the livestream at night ? ==
