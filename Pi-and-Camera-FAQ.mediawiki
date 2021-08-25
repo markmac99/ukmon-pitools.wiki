@@ -22,6 +22,13 @@ You can remove Teamviewer any AnyDesk using <blockquote>sudo apt-get remove Team
 The Pi shares out a network share which you can access as \\yourpi\RMS_data from Windows. For example i have named by Pis after my cameraIDs so one of them is called UK0006, and i can see the share on my network by typing \\uk0006\rms_data into the address bar of Windows Explorer.
 [[/images/pi-on-network.png]]
 
+==How can i copy data from the Pi?==
+As noted in the previous answer, the Pi has a network share you can access from Windows, Linux or MacOS. On Windows, you can use Robocopy, which comes with the OS, to copy data from the Pi. This command will mirror the ArchivedFiles folder, which is where detections are stored. Replace yourpi with the name of your pi, and UK0006 with your camera ID.
+<blockquote>robocopy \\yourpi\RMS_data\ArchivedFiles c:\meteors\UK0006\ArchivedFiles /dcopy:DAT /v /s /r:3 /maxage:10 /xf *.bz2</blockquote>
+The last two parameters tell robocopy to ignore the bz2 files, and to ignore files older than ten days. This keeps the process a bit quicker. 
+
+On linux you can use rsync in a similar way. 
+
 ==I still can't see my Pi on my Windows network==
 This is a windows problem and not unique to RMS. Windows generally relies on legacy services called NetBIOS or WINS to identify servers on a network. These are insecure and unsupported by modern versions of Linux and though its possible to enable, it is not recommended. You should still be able to browse the shares on the Pi by typing \\yourpiname\RMS_data into the address bar in Windows Explorer. You may even find that after you do this, the machine becomes visible (temporarily) to Windows network. 
 
@@ -46,7 +53,7 @@ No. RMS automatically deletes the oldest data at the beginning of each evening t
 ==Do i need to update RMS or the UKMon Tools?==
 No. They're self-updating and check for updates every morning. 
 
-= Backing up and Restoring =
+= Backing up and Restoring Config =
 == Why do i need to back up?==
 SD cards don't last forever, and if there's a power cut the card can even be corrupted. So its advisable to take a backup of a few key files.
 
