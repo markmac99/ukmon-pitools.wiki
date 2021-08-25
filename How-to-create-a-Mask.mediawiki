@@ -5,6 +5,9 @@ These instructions are for Photoshop CS2, which was a free download for many yea
 * Select the mask and and paste it as a layer into the JPG. 
 * Set the mask layer to be displayed in "difference" or "transparent"mode, so you can see the image through it. [[/images/mask-layer-diff-mode.jpg]]
 * using black, paint over every part of the mask where you can see foreground objects. Colour lots of space round objects that will grow or might move in the wind. Make sure you don't leave any holes in the mask. [[/images/drawing-on-layer.jpg]]
-* Copy the mask layer back into the original mask file and save it. In this image you can see i've missed a bit (arrowed), so i'll need to go back and fill that in, then copy the mask layer back again. [[/images/new-mask.jpg]]
-* Copy the new mask file back to the Pi, overwriting any existing file. 
+* Copy the mask layer back into the original mask file. Check for holes  - in this image you can see i've missed a bit (arrowed), so i'll need to go back and fill that in, then copy the mask layer back again. Once there are no holes, save the mask file. [[/images/new-mask.jpg]]
+* Close your image editor, discarding any other changes. 
+* Finally, copy the new mask file back to /home/pi/source/RMS on the Pi, overwriting any existing file. 
+Note that if you copy it with remote-desktop software, it will probably rename the file mask (1).bmp rather than overwriting the existing file. 
+
 
