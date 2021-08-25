@@ -1,0 +1,10 @@
+==General==
+===How can i enable/disable MP4s ?===
+* open a terminal window and type <code>echo "1" > /home/pi/source/ukmon-pitools/domp4s</code>
+
+* to disable creation, simply remove the file by typing: <code>rm /home/pi/source/ukmon-pitools/domp4s</code>
+
+===How can i enable/disable the all-night timelapse?===
+* open a terminal window and type <code>echo "1" > /home/pi/source/ukmon-pitools/dotimelapse</code>
+
+* to disable creation, simply remove the file by typing: <code>rm /home/pi/source/ukmon-pitools/dotimelapse</code>
