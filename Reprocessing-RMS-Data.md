@@ -5,7 +5,7 @@ If RMS crashed, then it should ''automatically'' reprocess any missed folders af
 However you may have a new platepar, or the above method may not work. You can still reprocess a folder as follows:
 
 Open a terminal window and type
-<blockquote>python -m RMS.ReProcess ~/RMS_Data/CapturedFiles/folder-to-process</blockquote>
+<blockquote>python -m RMS.Reprocess ~/RMS_Data/CapturedFiles/folder-to-process</blockquote>
 
 For example this will reprocess the data for the night of 2021-08-23, provided it still exists on the Pi. 
-<blockquote>python -m RMS.ReProcess ~/RMS_Data/CapturedFiles/UK000F_20210823_194715_720619</blockquote>
+<blockquote>python -m RMS.Reprocess ~/RMS_Data/CapturedFiles/UK000F_20210823_194715_720619</blockquote>
