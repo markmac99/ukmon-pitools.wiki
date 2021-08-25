@@ -17,7 +17,7 @@ Absolutely. You can remove Teamviewer any AnyDesk using "sudo apt-get remove Tea
 This is a windows problem, and not unique to RMS. Windows generally relies on legacy services called NetBIOS or WINS to identify servers on a network. These are insecure and unsupported by modern versions of Linux and though its possible to enable, it is not recommended. You should still be able to browse the shares on the Pi by typing \\yourpiname\RMS_data into the address bar in Windows Explorer. You may even find that after you do this, the machine becomes visible (temporarily) to Windows network. 
 
 ==Monitoring the System ==
-== is it ok to view the livestream at night ? ==
+=== is it ok to view the livestream at night ? ===
 No. During data capture the Pi and camera are REALLY busy. Connecting with ShowLiveStream will slow down data capture and damage the output. You should really only connect during the day. CMS and VLC are less disruptive but its still not recommended to run them constantly. You're likely to see gaps in image capture, skipping timelapses and double-stars appearing. 
 
 == Backing up and Restoring ==
