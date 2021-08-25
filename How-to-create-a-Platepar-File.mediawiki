@@ -15,8 +15,10 @@ Its a lot easier to work when you can see the constellations in the map!
 * if your camera is at an angle for some reason, measure that angle too. 
 
 == Now start skyfit2 ==
-* A dialog will appear for you to select a platepar file. Cancel this for now. 
-* in the new dialog that now appears, enter your cameras azimuth, altitude and rotation (you can enter zero for the last). 
+* A dialog will appear for you to select a platepar file. 
+** if you're just refining an existing platepar, select the file. 
+** However if you're creating a brand new platepar cancel this dialog.
+** in the new dialog that now appears, enter your cameras azimuth, altitude and rotation (you can enter zero for the last). 
 * the main SkyFit2 window will open. Press F1 twice to hide the help instructions, and Press F1 again to reveal them. 
 * Roughly visually align the starfield using the keys
 ** move with A/D/W/S and rotate with Q/E. 
