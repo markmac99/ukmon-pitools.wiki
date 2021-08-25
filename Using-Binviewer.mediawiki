@@ -5,9 +5,9 @@ The easiest way to use it is to install it on your PC, Linux PC or Mac. There is
 
 Once installed, the programme is fairly easy to use. From the File menu select a folder containing FF files that you want to examine. The app will load the files, and you'll be able to go through the list viewing each file. Depending on your screen size you may need to select 1/2 size from the Resize menu. I also find Horizontal from the Layout menu is more usable. 
 
-On the right (in horizontal mode) you will see buttons to save images as Jpg or Bmp, or to create an animated Gif of the data. By default, all 255 frames in each image are exported. To restrict the export to just the frames with an event in, select Detected at the top left. 
+On the right (in horizontal mode) you will see buttons to save images as Jpg or Bmp, or to create an animated Gif of the data. By default, all 255 frames in each image are exported. To restrict the export to just the frames with an event in, select Detected at the top left. You can set the video framerate by adjusting the number in the FPS box. 
 
-Once you've become familair with the app, you can try your hand at "Confirming" events. From the Confirmation menu, make sure that Edge Markers, Meteor Guidelines and Detection Centred video are selected, then select Start from the same menu. You will now step through each detection, being given a chance to confirm or reject it. 
+Once you've become familiar with the app, you can try your hand at "Confirming" events. From the Confirmation menu, make sure that Edge Markers, Meteor Guidelines and Detection Centred video are selected, then select Start from the same menu. You will now step through each detection, being given a chance to confirm or reject it. 
 * red edge-markers will appear on top and left of the image, indicating where the detection is. Don't be fooled by aircraft in the same frame, look for the edge markers. you can see these pointing to the meteor in the image below. 
 * To confirm a detection press Enter (on Windows you can use the numeric keypad enter key)
 * To reject a detection press Del (again on Windows you can use the numeric keypad)
