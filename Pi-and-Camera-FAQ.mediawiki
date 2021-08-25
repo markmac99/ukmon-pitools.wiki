@@ -58,7 +58,10 @@ This will recover your key files and re-enable connections to GMN and UKMON.
 === How to switch from gstreamer to ffmpeg pipeline ===
 NB: This is only applicable to a Pi4, if you built/bought it before June 2021. 
 
-Check the config file. If the Device line contains ' rtph264depay' or 'h264parse' then its the old Gstreamer pipeline. 
+Check the config file. If the Device line looks something like this:
+<blockquote>device: rtspsrc location=rtsp://192.168.1.21:554/user=admin&password=&channel=1&stream=0.sdp ! rtpjitterbuffer
+ ! rtph264depay ! queue ! h264parse ! omxh264dec ! queue ! videoconvert ! appsink sync=1 ; device id</blockquote>
+then its the old Gstreamer pipeline. 
 To switch to the new one you'll need to recompile some tools, which takes several hours. So you should aim to start this in the morning. 
 
 '''Steps to Undertake'''
