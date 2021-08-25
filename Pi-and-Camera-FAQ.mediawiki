@@ -61,7 +61,7 @@ This will recover your key files and re-enable connections to GMN and UKMON.
 3) This onscreen display is a tool called "conky" which isn't strictly part of RMS, its just a handy tool Denis added to the build. It is configured via a config file ~/.conkyrc, and i believe you can tweak what it displays. You'd have to RTFM for conky, but a quick glance showed a couple of lines near the bottom which mention wlan0, probably you just need to edit those.
 
 = Advanced = 
-=== How to switch from gstreamer to ffmpeg pipeline ==
+== How to switch from gstreamer to ffmpeg pipeline ==
 NB: This is only applicable to a Pi4 if you built/bought it before June 2021. The current RMS build for Pi4 uses this pipeline as standard. Also ntoe that this pipeline can't be used on a Pi3. 
 === How to check my pipeline===
 Check the device line in the RMS config file. If it looks something like this:
