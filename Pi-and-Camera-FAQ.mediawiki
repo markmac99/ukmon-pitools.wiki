@@ -16,7 +16,7 @@ Firstly, make sure you've run the script to set the camera parameters. This migh
 Double-stars, image breakup and gaps in the timelapse indicate that the data capture stream is being interrupted. Check the log to make sure there are no errors reported. The commonest problems are
 * Bad network cable or connection from Camera to Pi
 * Pi is overheating which causes the CPU to run slow
-* Pi4 using the legacy "gstreamer" data pipeline (see [https://github.com/markmac99/ukmon-pitools/wiki/Pi-and-Camera-FAQ/_edit#How_to_switch_from_gstreamer_to_ffmpeg_pipeline this] FAQ).  
+* Pi4 using the legacy "gstreamer" data pipeline (see [#How_to_switch_from_gstreamer_to_ffmpeg_pipeline this] FAQ).  
 
 
 == Remote Access ==
