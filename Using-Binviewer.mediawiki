@@ -1,4 +1,4 @@
-CMN_Binviewer is a tool that was developed by the CMN to allow camera operators to manually check through data. 
+CMN_Binviewer is a tool that was developed by the Croatian Meteor Network (CMN) to allow camera operators to manually check through data. 
 It is preinstalled on the Pi, but its quite slow to run and should never be used at night as it will impact data capture. 
 
 The easiest way to use it is to install it on your PC, Linux PC or Mac. There is a Windows package available [https://www.dropbox.com/s/4eutahlxojrkvsa/CMN_binViewer-setup64.exe?dl=0 here]. For MacOS or Linux, you'll need to install the Python source from [https://github.com/CroatianMeteorNetwork/cmn_binviewer/blob/master/README.md here].
