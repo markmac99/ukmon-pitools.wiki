@@ -1,4 +1,5 @@
-* [[How to create a Platepar File]]
-* [[How to create a Mask]]
-* [[How to focus your camera]]
-* [[Reprocessing RMS Data]]
+* [[How to create a Platepar File]] so that your data is calibrated. 
+* [[How to create a Mask]] to exclude terrestrial objects.
+* [[How to focus your camera]]. 
+* [[Reprocessing RMS Data]].
+* [[Using Binviewer]] to examine and confirm captures. 
