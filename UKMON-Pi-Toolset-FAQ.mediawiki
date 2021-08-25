@@ -5,7 +5,7 @@ See [https://github.com/markmac99/ukmon-pitools/blob/main/README.md here]
 First make sure you have sent the ukmon.pub public key to Mark McIntyre. Then check that the ukmon.ini file is in the correct place. If both these have been done and you still have an error, contact Mark McIntyre via the groups.io forum. 
 
 =The livestream isn't working=
-The livestream works by monitoring the RMS log for events. If RMS is crashes and restarts, it begins a new log so the livestream must also be restarted. It is automatically started when the Pi reboots, but you can also restart it by opening a Terminal window and typing <blockquote>/home/pi/source/ukmon-pitools/restartLiveFeed.sh</blockquote>
+The livestream works by monitoring the RMS log for events. If RMS is crashes and restarts, it begins a new log so the livestream must also be restarted. It is automatically started when the Pi reboots, but you can also restart it by opening a Terminal window and typing <blockquote>/home/pi/source/ukmon-pitools/restartLiveMon.sh</blockquote>
 
 =the daily uploads aren't working=
 Run <blockquote>/home/pi/source/ukmon-pitools/refreshTools.sh</blockquote> and act on errors as in the previous FAQ. 
