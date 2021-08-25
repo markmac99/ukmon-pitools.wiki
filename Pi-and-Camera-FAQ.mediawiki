@@ -8,13 +8,24 @@ Definitely. During data capture the pi will get really hot. Once CPU temperature
 ===So is it ok to keep the Pi in a loft?===
 Generally no. Lofts are hot and dusty, and the Pi won't like that. 
 
+== Data Capture and Quality ==
+=== my images are too dark ===
+Firstly, make sure you've run the script to set the camera parameters. This might help. However these cameras are quite variable: some appear darker than others. As long as RMS is detecting 20+ stars the camera is working ok. 
+
+=== my images are all broken up ===
+Double-stars, image breakup and gaps in the timelapse indicate that the data capture stream is being interrupted. Check the log to make sure there are no errors reported. The commonest problems are
+* Bad network cable or connection from Camera to Pi
+* Pi is overheating which causes the CPU to run slow
+* Pi4 using the legacy "gstreamer" data pipeline.  
+
+
 == Remote Access ==
 ===why are there multiple remote access options?===
 Because RMS is used globally, and some users may already have say TeamViewer or VNC accounts. We want to provide as many options as possible.
 ===Can i get rid of unused ones?===
 Absolutely. You can remove Teamviewer any AnyDesk using "sudo apt-get remove Teamviewer* anydesk*"
 ===I can't see my Pi on my Windows network===
-This is a windows problem, and not unique to RMS. Windows generally relies on legacy services called NetBIOS or WINS to identify servers on a network. These are insecure and unsupported by modern versions of Linux and though its possible to enable, it is not recommended. You should still be able to browse the shares on the Pi by typing \\yourpiname\RMS_data into the address bar in Windows Explorer. You may even find that after you do this, the machine becomes visible (temporarily) to Windows network. 
+This is a windows problem and not unique to RMS. Windows generally relies on legacy services called NetBIOS or WINS to identify servers on a network. These are insecure and unsupported by modern versions of Linux and though its possible to enable, it is not recommended. You should still be able to browse the shares on the Pi by typing \\yourpiname\RMS_data into the address bar in Windows Explorer. You may even find that after you do this, the machine becomes visible (temporarily) to Windows network. 
 
 ==Monitoring the System ==
 === is it ok to view the livestream at night ? ===
