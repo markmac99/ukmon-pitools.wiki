@@ -7,7 +7,7 @@ Comment it out with a semicolon and add a new line just below
 This switches from the GAIA catalogue, which doesn't contain the bright constellation stars, to BSC5, which does. 
 Its a lot easier to work when you can see the constellations in the map!  
 
-*NB: After you're done, you must switch back to GAIA as its much more accurate and RMS works better with it.*
+'''NB: After you're done, you must switch back to GAIA as its much more accurate and RMS works better with it.'''
 
 == Now start skyfit2 ==
 * Roughly visually align the starfield using the cursor keys. 
