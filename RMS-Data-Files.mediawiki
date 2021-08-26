@@ -1,9 +1,9 @@
 =What does RMS Actually Do?=
-Starting at dusk and going till dawn, RMS captures 256-frame blocks of images and analyses them in realtime for movement that looks 'meteoric. Each block of 256 frames is stored in a FITS file, in a format known as Four-frame Temporal Pixel. Every block is stored in the CapturedFiles folder,  but whenever a meteoric movement is found, that block of 256 frames is noted for further analysis.  
+Starting at dusk and going till dawn, RMS captures 256-frame blocks of images, masks off any bad areas using '''mask.bmp''' and analyses the frames for movement that looks 'meteoric. Every block of 256 frames is stored in a FITS file in the Captured Files folder, in a format known as Four-frame Temporal Pixel. Whenever a meteoric movement is found, that block of 256 frames is noted for further analysis.
 
-Once data capture has finished, RMS goes back through each tentative detection and re-analyses it in more detail. For each confirmed detection, it automatically refits the platepar, then calculates the Magnitude, RA and Dec of each point on the trajectory. The revised platepars - one per detection - and calculated trajectories - again one per detection - are stored in ''platepars_all_recalibrated.json'' and ''FTPdetect''. 
+Once data capture has finished, RMS goes back through each tentative detection and re-analyses it in more detail. First it loads the platepar file, '''platepar_cmn2010.cal''', which maps the camera's field of view onto the stars. For each confirmed detection, it refits the platepar to allow for slight movement of the camera, then calculates the Magnitude, RA and Dec of each point on the trajectory. The revised platepars and calculated trajectories are stored in ''platepars_all_recalibrated.json'' and the '''FTPdetectinfo''' files. 
 
-thats RMS's main job, and the platepars_all and FTPdetect files are the two key scientific outputs of RMS. 
+thats RMS's main job, and the '''platepars_all_recalibrated.json''' and '''FTPdetectinfo''' files are the two key scientific outputs of RMS. 
 
 =What are all the other files?=
 == overnight == 
