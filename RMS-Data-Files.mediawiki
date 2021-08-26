@@ -1,0 +1,35 @@
+=What does RMS Actually Do?=
+Starting at dusk and going till dawn, RMS captures 256-frame blocks of images and analyses them in realtime for movement that looks 'meteoric. Each block of 256 frames is stored in a FITS file, in a format known as Four-frame Temporal Pixel. Every block is stored in the CapturedFiles folder,  but whenever a meteoric movement is found, that block of 256 frames is noted for further analysis.  
+
+Once data capture has finished, RMS goes back through each tentative detection and re-analyses it in more detail. For each confirmed detection, it automatically refits the platepar, then calculates the Magnitude, RA and Dec of each point on the trajectory. The revised platepars - one per detection - and calculated trajectories - again one per detection - are stored in ''platepars_all_recalibrated.json'' and ''FTPdetect''. 
+
+thats RMS's main job, and the platepars_all and FTPdetect files are the two key scientific outputs of RMS. 
+
+=What are all the other files?=
+== overnight == 
+RMS creates the following files during data capture. These are put into a dated folder in ~/RMS_data/CapturedFiles
+* FF*.fits - these are the FourFrame FITs files containing the blocks of 256 frames. The FF format is lossy.
+* FR*.bin - when a fireball is detected, a lossless H.264 video block is saved. 
+* FS*.bin - these are fieldsum files - basically measuring the brightness of the image. 
+* *.pickle - a python temporary file containing data queued waiting analysis. Deleted after a data run. 
+
+== in the morning ==
+In the morning, RMS reanalyses the data and creates the following files:
+* FTPdetect*.txt - text files containing details of each detections time, path and brightness.
+* platepars_all_recalibrated.json - individual platepar files for each detection.
+* *.csv - UFO-orbit compatible CSV file of the detections. 
+* *astrometry.jpg - an image of the sky with details showing how good the star fit was. 
+* *stack*.jpg - stacks of night's detections showing all detections in one image. 
+* fieldsums*.png - graphs showing the average brightness of each frame, as a function of time of night. You will easily spot moonrise on these!
+* *.kml - google maps KML files showing the camera field of view at 25, 70 and 100km altitude. 
+* *thumbs.jpg - thumbnails of captured and detected data. 
+
+==UKMeteornetwork files==
+The UKMeteornetwork toolset also creates 
+* jpgs of each detection
+* mp4s of each detection (optional)
+* an all-night timelapse (optional)
+
+
+
+
