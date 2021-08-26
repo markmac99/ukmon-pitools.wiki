@@ -1,5 +1,5 @@
 =What does RMS Actually Do?=
-Starting at dusk and going till dawn, RMS captures 256-frame blocks of images, masks off any bad areas using '''mask.bmp''' and analyses the frames for movement that looks 'meteoric. Every block of 256 frames is stored in a FITS file in the Captured Files folder, in a format known as Four-frame Temporal Pixel. Whenever a meteoric movement is found, that block of 256 frames is noted for further analysis.
+Starting at dusk and going till dawn, RMS captures 256-frame blocks of images, masks off any bad areas using '''mask.bmp''' and analyses the frames for movement that looks 'meteoric. Every block of 256 frames is stored in a FITS file in the CapturedFiles folder in a format known as Four-frame Temporal Pixel (see below). Whenever a meteoric movement is found, that block of 256 frames is noted for further analysis.
 
 Once data capture has finished, RMS goes back through each tentative detection and re-analyses it in more detail. First it loads the platepar file, '''platepar_cmn2010.cal''', which maps the camera's field of view onto the stars. For each confirmed detection, it refits the platepar to allow for slight movement of the camera, then calculates the Magnitude, RA and Dec of each point on the trajectory. The revised platepars and calculated trajectories are stored in '''platepars_all_recalibrated.json''' and the '''FTPdetectinfo''' files. 
 
@@ -36,5 +36,17 @@ There are a few other interesting files you can create. Note: in each case, repl
 ** open a Terminal window on the Pi.
 ** run the following command: <blockquote>python -m Utils.TrackStack -b ~/RMS_data/ArchivedFiles/{nightdir}</blockquote>
 
+== What is FourFrame Temporal Format???==
+FTP is a way of compressing video which would otherwise take up too much space and be too slow to process. 
 
+Each block of 256 frames is converted as follows
+* An image is constructed containing only the brightest value of each pixel across all 256 frames. This is the MaxPixel plane. 
+* An image is constructed containing the average value of each pixel across all 256 frames. This is the AvgPixel frame.
+* An image is constructed where each pixel's value is the standard deviation of its value across all 256 frames. This is the StdDev frame. 
+* An image is constructed where each pixels' value is the frame ''number'' in which that pixel was brightest. For example if the pixel at (10,100) was brightest in frame 129, then in this image, pixel (10,100) would have the value 129. This is the MaxFrame frame. 
 
+Remarkably, from this it is possible to reconstruct each individual frame well enough to create a crude video! 
+
+You can open these images in FITS viewers, however what you'll normally see is the MaxPixel frame since it is first. Apps like Pixinsight will load all four frames separately as shown below. 
+
+[[/images/pixinsight-ftp.jpg]]
