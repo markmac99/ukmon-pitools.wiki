@@ -14,15 +14,14 @@ RMS creates the following files during data capture. These are put into a dated 
 * *.pickle - a python temporary file containing data queued waiting analysis. Deleted after a data run. 
 
 == in the morning ==
-In the morning, RMS reanalyses the data and creates the following files:
-* FTPdetect*.txt - text files containing details of each detections time, path and brightness.
-* platepars_all_recalibrated.json - individual platepar files for each detection.
-* *.csv - UFO-orbit compatible CSV file of the detections. 
-* *astrometry.jpg - an image of the sky with details showing how good the star fit was. 
-* *stack*.jpg - stacks of night's detections showing all detections in one image. 
-* fieldsums*.png - graphs showing the average brightness of each frame, as a function of time of night. You will easily spot moonrise on these!
-* *.kml - google maps KML files showing the camera field of view at 25, 70 and 100km altitude. 
-* *thumbs.jpg - thumbnails of captured and detected data. 
+In the morning, RMS reanalyses the data and creates the following files in addition to the platepars and FTPdetectinfo files:
+* UFO-orbit compatible CSV file of the detections. 
+* A map and text file showing the apparent radiant and shower associated with each detection. 
+* Stacks of night's detections and captures showing all detections or captures in one image. 
+* Google maps KML files showing the camera field of view at 25, 70 and 100km altitude. 
+
+RMS also creates thumbnails of the nights captures and detections, astrometry and photometry charts showing the calibration quality and how much the camera moved about during the night, and fieldsums graphs showing how much the sky brightness varied. You will easily spot moonrise on these!
+
 
 ==UKMeteornetwork files==
 The UKMeteornetwork toolset also creates 
@@ -30,6 +29,12 @@ The UKMeteornetwork toolset also creates
 * mp4s of each detection (optional)
 * an all-night timelapse (optional)
 
+==Other files you can create==
+There are a few other interesting files you can create. Note: in each case, replace {nightdir} with the dated folder for the night you want to process. 
+
+* Track-stack: this routine creates a stack of meteors, but tracking the stars. For outreach purposes this can be pretty cool! To create it:
+** open a Terminal window on the Pi.
+** run the following command: <blockquote>python -m Utils.TrackStack -b ~/RMS_data/ArchivedFiles/{nightdir}</blockquote>
 
 
 
