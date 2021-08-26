@@ -1,0 +1,3 @@
+[[/images/astrometry.jpg]]
+[[/images/photometry.jpg]]
+[[/images/calib-variation.jpg]]
