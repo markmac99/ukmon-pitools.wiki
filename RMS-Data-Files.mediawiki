@@ -20,7 +20,7 @@ In the morning, RMS reanalyses the data and creates the following files in addit
 * [[stack|Stacks]] of night's detections and captures showing all detections or captures in one image. 
 * Google maps KML files showing the camera field of view at 25, 70 and 100km altitude. 
 
-RMS also creates thumbnails of the nights captures and detections, astrometry and photometry charts showing the calibration quality and how much the camera moved about during the night, and fieldsums graphs showing how much the sky brightness varied. You will easily spot moonrise on these!
+RMS also creates [[thumbnails]] of the nights captures and detections, [[astrometry and photometry]] charts showing the calibration quality and how much the camera moved about during the night, and [[fieldsums]] graphs showing how much the sky brightness varied. You will easily spot moonrise on these!
 
 
 ==UKMeteornetwork files==
