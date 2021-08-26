@@ -16,7 +16,7 @@ RMS creates the following files during data capture. These are put into a dated 
 == in the morning ==
 In the morning, RMS reanalyses the data and creates the following files in addition to the platepars and FTPdetectinfo files. ~These are put into ~/RMS_data/ArchivedFiles in a dated folder. 
 * UFO-orbit compatible CSV file of the detections
-* A map and text file showing the apparent radiant and shower associated with each detection. 
+* A [[:File:/images/radiants.png|map]] and text file showing the apparent radiant and shower associated with each detection. 
 * Stacks of night's detections and captures showing all detections or captures in one image. 
 * Google maps KML files showing the camera field of view at 25, 70 and 100km altitude. 
 
