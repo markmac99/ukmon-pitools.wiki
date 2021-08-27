@@ -1,7 +1,7 @@
 =What does RMS Actually Do?=
-Starting at dusk and going till dawn, RMS captures 256-frame blocks of images, masks off any bad areas using '''mask.bmp''' and analyses the frames for movement that looks 'meteoric. Every block of 256 frames is stored in a FITS file in the CapturedFiles folder in a format known as Four-frame Temporal Pixel (see below). Whenever a meteoric movement is found, that block of 256 frames is noted for further analysis.
+Starting at dusk and going till dawn, RMS captures short 256-frame videos of the sky. It masks off any bad areas using '''mask.bmp''' and analyses the frames for movement that looks 'meteoric'. Every block of 256 frames is stored in the CapturedFiles folder in a format known as Four-frame Temporal Pixel (see below). Whenever a meteoric movement is found, that block of 256 frames is noted for further analysis.
 
-Once data capture has finished, RMS goes back through each tentative detection and re-analyses it in more detail. First it loads the platepar file, '''platepar_cmn2010.cal''', which maps the camera's field of view onto the stars. For each confirmed detection, it refits the platepar to allow for slight movement of the camera, then calculates the Magnitude, RA and Dec of each point on the trajectory. The revised platepars and calculated trajectories are stored in '''platepars_all_recalibrated.json''' and the '''FTPdetectinfo''' files. 
+Once data capture has finished, RMS goes back through each tentative detection and re-analyses it in more detail. First it loads the platepar file, '''platepar_cmn2010.cal''', which maps the camera's field of view onto the stars. For each confirmed detection, it recalibrates the platepar to allow for slight movement of the camera, then calculates the Magnitude, RA and Dec of each point on the trajectory. The revised platepars and calculated trajectories are stored in '''platepars_all_recalibrated.json''' and the '''FTPdetectinfo''' files. 
 
 thats RMS's main job, and the '''platepars_all_recalibrated.json''' and '''FTPdetectinfo''' files are the two key scientific outputs of RMS. 
 
@@ -11,23 +11,25 @@ RMS creates the following files during data capture. These are put into a dated 
 * FF*.fits - these are the FourFrame FITs files containing the blocks of 256 frames. The FF format is lossy.
 * FR*.bin - when a fireball is detected, a lossless H.264 video block is saved. 
 * FS*.bin - these are fieldsum files - basically measuring the brightness of the image. 
-* *.pickle - a python temporary file containing data queued waiting analysis. Deleted after a data run. 
+* *.pickle - these are python temporary files containing data queued waiting analysis. Deleted after a data run. 
 
 == in the morning ==
-In the morning, RMS reanalyses the data and creates the following files in addition to the platepars and FTPdetectinfo files. ~These are put into ~/RMS_data/ArchivedFiles in a dated folder. 
+In the morning, RMS creates the following files in addition to the platepars and FTPdetectinfo files. ~These are put into ~/RMS_data/ArchivedFiles in a dated folder. 
 * UFO-orbit compatible CSV file of the detections
 * A [[radiants|map]] and text file showing the apparent radiant and shower associated with each detection. 
 * [[stack|Stacks]] of night's detections and captures showing all detections or captures in one image. 
 * Google maps KML files showing the camera field of view at 25, 70 and 100km altitude. 
 
-RMS also creates [[thumbnails]] of the nights captures and detections, [[astrometry and photometry]] charts showing the calibration quality and how much the camera moved about during the night, and [[fieldsums]] graphs showing how much the sky brightness varied. You will easily spot moonrise on these!
+RMS also creates [[thumbnails]] of the nights captures and detections, [[astrometry and photometry]] charts showing the calibration quality and how much the camera moved about during the night, and [[fieldsums]] graphs showing how much the sky brightness varied. You will easily be able to identify moonrise and changes in cloud cover on these. 
 
 
 ==UKMeteornetwork files==
-The UKMeteornetwork toolset also creates 
+The UKMeteornetwork toolset also creates a few extra files, using capabilities built into RMS:
 * jpgs of each detection
 * mp4s of each detection (optional)
 * an all-night timelapse (optional)
+
+See [[UKMON-Pi-Toolset-FAQ|here]] for more information about the toolset.
 
 ==Other files you can create==
 There are a few other interesting files you can create. Note: in each case, replace {nightdir} with the dated folder for the night you want to process. 
