@@ -16,7 +16,7 @@ VNC is our recomendation. The pi comes with a free license for VNC so all you ne
 ==why are there multiple remote access options?==
 Because RMS is used globally by teams who run outreach in observatories as well as amateurs, and some teams may already have say TeamViewer or VNC accounts, or use other solutions for other equipment. We want to provide as many options as possible.
 ==Can i get rid of unused ones?==
-You can remove Teamviewer any AnyDesk using <blockquote>sudo apt-get remove Teamviewer* anydesk*</blockquote>
+You can remove Teamviewer, NoMachine and AnyDesk using <blockquote>sudo apt-get remove Teamviewer* anydesk* nomachine* </blockquote>
 
 ==Can I connect from Windows/MacOS?==
 The Pi shares out a network share which you can access as \\yourpi\RMS_data from Windows. For example i have named by Pis after my cameraIDs so one of them is called UK0006, and i can see the share on my network by typing \\uk0006\rms_data into the address bar of Windows Explorer.
