@@ -44,11 +44,11 @@ FTP is a way of compressing video which would otherwise take up too much space a
 Each block of 256 frames is converted as follows
 * An image is constructed containing only the brightest value of each pixel across all 256 frames. This is the MaxPixel plane. 
 * An image is constructed containing the average value of each pixel across all 256 frames. This is the AvgPixel frame.
-* An image is constructed where each pixel's value is the standard deviation of its value across all 256 frames. This is the StdDev frame. 
+* An image is constructed where each pixel's value is the standard deviation of its value across all 256 frames. This is the StdPixel frame. 
 * An image is constructed where each pixels' value is the frame ''number'' in which that pixel was brightest. For example if the pixel at (10,100) was brightest in frame 129, then in this image, pixel (10,100) would have the value 129. This is the MaxFrame frame. 
 
 Remarkably, from this it is possible to reconstruct each individual frame well enough to create a crude video! 
 
-You can open these images in FITS viewers, however what you'll normally see is the MaxPixel frame since it is first. Apps like Pixinsight will load all four frames separately as shown below. 
+You can open these images in FITS viewers, however you'll normally just see the MaxPixel frame since it is first. Apps like Pixinsight will load all four frames separately as shown below. 
 
 [[/images/pixinsight-ftp.jpg]]
