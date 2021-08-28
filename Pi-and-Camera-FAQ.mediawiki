@@ -79,11 +79,14 @@ SD cards don't last forever, and if there's a power cut the card can even be cor
 The following files should be backed up: 
 * platepar_cmn2010.cal, mask.bmp and the hidden .config file from /home/pi/source/RMS
 * the entire contents of the hidden folder /home/pi/.ssh. 
+* ukmon.ini from /home/pi/source/ukmon-pitools
 
 == My card died, how do i restore it? ==
 * Download the latest UKMON-RMS image from [https://bit.ly/3DaFXqp here]
 * Install this as normal, and go through the complete installation process for RMS but DO NOT send the key file to Denis Vida. 
+* Go through the ukmon-pitools installation procedure but do not send the keyfile to Mark McIntyre.
 * Restore the platepar mask and config file from your backup.
+* restore the ukmon.ini file from your backup. 
 * restore the contents of /home/pi/.ssh. 
 * Set permissions on the key files. To do this, open a terminal window and type
 <blockquote>chmod 0600 /home/pi/.ssh/id_rsa /home/pi/.ssh/ukmon</blockquote>
