@@ -1,12 +1,13 @@
 = Hardware =
-== What Pi do i need? ==
+== What Pi and camera do i need? ==
 Minimum recommended spec is Pi4b with 2GB memory. More memory is better. 
+Current camera recommendations are the barebones IMX291 or IMX307 IP cameras, with a 4mm lens. 
 
 == Can i use the Pi HQ Camera? ==
-No. The camera isn't sensitive enough. Meteor detection requires a camera that can be set in a fixed framerate of 25, 30 or 50fps, and can work at 0.0001 lux. The camera must also be capable of being set at a fixed gain and brightness. 
+The camera isn't sensitive enough. Meteor detection requires a camera that can be set in a fixed framerate of 25, 30 or 50fps, and can work at 0.0001 lux. The camera must also be capable of being set at a fixed gain and brightness, with no on-camera noise reduction (this will optimise out faint meteor). 
 
 == Can i use an astronomical camera?==
-No. Astronomical  cameras are optimised for long-exposure. 
+No. Astronomical  cameras are optimised for long-exposure and generally can't be set to a fixed-frame rate. 
 
 == Can I use a USB version of the IMX291 or IMX307? ==
 Generally no. The USB versions of lack the fine control that the IP versions have.
