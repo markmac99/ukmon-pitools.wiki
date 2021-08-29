@@ -10,19 +10,19 @@ Its a lot easier to work when you can see the constellations in the map!
 '''NB: After you're done, you must switch back to GAIA as its much more accurate and RMS works better with it.'''
 
 == Measure your camera's pointing Direction ==
-* using a compass or other means, roughly measure the bearing your camera is pointing in. To the nearest 5 degrees is fine.
-* now measure the angle upwards that it is pointing using a protractor or similar tool.
-* if your camera is at an angle for some reason, measure that angle too. 
+* using a compass or other means, roughly measure the bearing your camera is pointing in (azimuth). To the nearest 5 degrees is fine.
+* now measure the angle upwards that it is pointing using a protractor or similar tool (elevation).
+* if your camera is rotated at an angle from horizontal (for example to avoid an obstruction), measure that angle too (rot). 
 
 == Now start skyfit2 ==
 * A dialog will appear for you to select a platepar file. 
 ** if you're just refining an existing platepar, select the file. 
 ** However if you're creating a brand new platepar cancel this dialog.
-** in the new dialog that now appears, enter your cameras azimuth, altitude and rotation (you can enter zero for the last). 
-* the main SkyFit2 window will open. Press F1 twice to hide the help instructions, and Press F1 again to reveal them. 
-* Roughly visually align the starfield using the keys
+** in the new dialog that now appears, enter your cameras azimuth, altitude and rotation (you can enter zero for the last if its not twisted round). 
+* the main SkyFit2 window will open. Press F1 to hide the help instructions, and Press F1 again to reveal them. 
+* Roughly visually align the starfield using the keyboard:
 ** move with A/D/W/S and rotate with Q/E. 
-** Full keymaps are on the help panels.
+** Full keymaps are on the help panels. For example there are keystrokes to stretch or shrink the map. 
 * Once you've visually roughly aligned the starfield, press Control-R to enter star-picking mode, then press Shift-Z to bring up a zoom window.
 * Click on a real star, and the software will guess which is the corrsponding star in the red overlay.
 ** Aim to get the real and linked star in the zoom window with no other stars too close so that Skyfit guesses right. Avoid double stars.
