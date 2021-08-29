@@ -11,7 +11,7 @@ See [https://github.com/markmac99/ukmon-pitools/blob/main/README.md here]
 ==How do I upload a Fireball?==
 * First identify the FITs file that contains the fireball. 
 ** If others have reported the fireball, check if you have FF*.FITS files whose timestamps contain the reported time of the event. The timestamp is in the name of the file and each file is 10s worth of data so in the example below, the FITS file covers the period from 23:51:31 to 23:51:41. 
-** You can also watch the timelapse, if created, to narrow down the time interval.
+** You can also watch the timelapse, if created, to narrow down the time interval, then use BinViewer to examine each relevant FF file in the CapturedFiles folder.
 * Once you've identfied the right file, open a terminal window and run the following command:
 <blockquote>/home/pi/source/ukmon-pitools/uploadFireball.sh name-of-fitsfile</blockquote>
 for example:
