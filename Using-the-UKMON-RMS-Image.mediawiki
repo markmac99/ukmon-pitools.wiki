@@ -17,6 +17,6 @@
 
 * We will send you a station name. Double-click the '''UKMON_Config.txt''' icon. The file will open in an editor. Replace '''NOTCONFIGURED''' with your station name and save the file.  Note that the Station name is different to the RMS ID. 
 
-* Double-click the '''refresh_UKMON_Tools''' icon again, select execute in terminal.  Watch the window and you should see two "test successful" messages. This shows its all working. 
+* Double-click the '''refresh_UKMON_Tools''' icon again, select execute in terminal.  Watch the window and you should see two "test successful" messages. This shows its all working. If you see any errors, email us for advice. 
 
 * Reboot the pi to confirm that RMS starts normally. 
