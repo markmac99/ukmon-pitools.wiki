@@ -1,0 +1,22 @@
+==Before you Start ==
+* obtain a camera ID code from [mailto:denis.vida@gmail.com]. Its important to do this first as you will need it to configure the software. 
+
+* Determine the latitude, longitude and elevation of the camera location. Lat and Long can be obtained from Google Earth, and should be in decimals to 5 decimal places. Elevation can also be obtained from Google Earth. 
+
+==Step By Step instructions==
+* Flash the image to the card using Balena Etcher or a similar tool.
+* Connect a monitor and keyboard and boot the pi. 
+
+* Setup wifi by clicking on the wifi icon, selecting your network and entering the network key. You should now be able to connect using VNC. 
+
+* Go through RMS installation steps as instructed in the FirstRun window that appears. Once complete, close the RMS_FirstRun window. 
+
+* Double-click refresh_UKMON_Tools.sh, select execute in terminal. 
+
+* When prompted, copy/paste the key into email and send to markmcintyre99@googlemail.com, along with your latitude, longitude and nearest town or village name and the rough direction the camera will point in (eg SW, N, SE). If you prefer to copy the key file, it is called /home/pi/.ssh/ukmon.pub. 
+
+* We will send you a station name. Double-click "UKMON_Config.txt" and replace '''NOTCONFIGURED''' with your station name.  Note that this ID is different to the RMS ID. 
+
+* Double-click refresh_UKMON_Tools.sh again, select execute in terminal.  Watch the window and you should see two "test successful" messages. This shows its all working. 
+
+* Reboot the pi to confirm that RMS starts normally. 
