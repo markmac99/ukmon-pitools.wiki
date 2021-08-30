@@ -11,12 +11,12 @@
 
 * Go through RMS installation steps as instructed in the FirstRun window that appears. Once complete, close the RMS_FirstRun window. 
 
-* Double-click refresh_UKMON_Tools.sh, select execute in terminal. 
+* Double-click the '''Refresh_UKMON_Tools''' icon on the desktop, select execute in terminal. 
 
-* When prompted, copy/paste the key into email and send to markmcintyre99@googlemail.com, along with your latitude, longitude and nearest town or village name and the rough direction the camera will point in (eg SW, N, SE). If you prefer to copy the key file, it is called /home/pi/.ssh/ukmon.pub. 
+* When prompted, copy/paste the key into an email and send to [mailto:markmcintyre99@googlemail.com], along with your latitude, longitude and nearest town or village name and the rough direction the camera will point in (eg SW, N, SE). If you prefer to copy the key file, it is called /home/pi/.ssh/ukmon.pub. 
 
-* We will send you a station name. Double-click "UKMON_Config.txt" and replace '''NOTCONFIGURED''' with your station name.  Note that this ID is different to the RMS ID. 
+* We will send you a station name. Double-click the '''UKMON_Config.txt''' icon. The file will open in an editor. Replace '''NOTCONFIGURED''' with your station name and save the file.  Note that the Station name is different to the RMS ID. 
 
-* Double-click refresh_UKMON_Tools.sh again, select execute in terminal.  Watch the window and you should see two "test successful" messages. This shows its all working. 
+* Double-click the '''refresh_UKMON_Tools''' icon again, select execute in terminal.  Watch the window and you should see two "test successful" messages. This shows its all working. 
 
 * Reboot the pi to confirm that RMS starts normally. 
