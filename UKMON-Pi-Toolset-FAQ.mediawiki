@@ -1,6 +1,6 @@
 = General=
 ==How do i install the Tools? ==
-if you're starting from scratch, you can use [https://archive.ukmeteornetwork.co.uk/RMS_images/RMS_ukmon_latest.zip this] RMS disk image which has the UKMON tools preinstalled. 
+if you're starting from scratch, you can use [https://archive.ukmeteornetwork.co.uk/RMS_images/RMS_ukmon_latest.zip this] RMS disk image which has the UKMON tools preinstalled. If you use this image, follow [[these]] instructions. 
 If you already have RMS installed you can add the UKMON tools by following the instructions [https://github.com/markmac99/ukmon-pitools/blob/main/README.md here]
 
 ==What do they do?==
