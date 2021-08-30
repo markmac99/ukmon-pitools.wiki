@@ -13,9 +13,11 @@
 
 * Double-click the '''Refresh_UKMON_Tools''' icon on the desktop, select execute in terminal. 
 
-* When prompted, copy/paste the key into an email and send to [mailto:markmcintyre99@googlemail.com], along with your latitude, longitude and nearest town or village name and the rough direction the camera will point in (eg SW, N, SE). If you prefer to copy the key file, it is called /home/pi/.ssh/ukmon.pub. 
+* After a few seconds, a security key will be shown. Copy/paste the key into an email and send to [mailto:markmcintyre99@googlemail.com], along with your latitude, longitude and nearest town or village name and the rough direction the camera will point in (eg SW, N, SE). If you prefer to copy the key file, it is called /home/pi/.ssh/ukmon.pub. 
 
-* We will send you a station name. Double-click the '''UKMON_Config.txt''' icon. The file will open in an editor. Replace '''NOTCONFIGURED''' with your station name and save the file.  Note that the Station name is different to the RMS ID. 
+* We will set your station up on the UKMON servers and send you a station name. Note that the Station name is different to the RMS ID. 
+
+* Once you get the station name, double-click the '''UKMON_Config.txt''' icon. The file will open in an editor. Replace '''NOTCONFIGURED''' with your station name and save the file.  
 
 * Double-click the '''refresh_UKMON_Tools''' icon again, select execute in terminal.  Watch the window and you should see two "test successful" messages. This shows its all working. If you see any errors, email us for advice. 
 
