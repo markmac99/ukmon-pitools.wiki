@@ -3,8 +3,8 @@
 Minimum recommended spec is Pi4b with 2GB memory. More memory is better. 
 Current camera recommendations are the barebones IMX291 or IMX307 IP cameras, with a 4mm lens. 
 
-== Should I update the OS regularly? ==
-Unlike windows, the PI does not force updates on you. However you should periodically check and apply any patches. To do this open a terminal window and type: <blockquote>sudo apt-get update && sudo apt-get upgrade"</blockquote> You'll get a list of updates, press Y to continue. We recommend doing this monthly, otherwise the list of updates can become huge, and you may experience stability problems. 
+== Should I update the operating system regularly? ==
+Unlike windows, the Pi does not force patches and updates on you. However you should definitely periodically check and apply any patches. To do this open a terminal window and type: <blockquote>sudo apt-get update && sudo apt-get upgrade"</blockquote> You'll get a list of updates, press Y to continue. We recommend doing this monthly, otherwise the list of updates can become huge, and you may experience stability problems. 
 
 == Can i use the Pi HQ Camera? ==
 The camera isn't sensitive enough. Meteor detection requires a camera that can be set in a fixed framerate of at least 25fps in extremely low light conditions. The camera must also be capable of being set at a fixed gain and brightness otherwise magnitude calculations won't be possible, with no on-camera noise reduction or stacking which will 'optimise out' meteors. 
