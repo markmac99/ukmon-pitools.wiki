@@ -1,9 +1,9 @@
 = General=
 ==How do i install the Tools? ==
-* If you're starting from scratch, you can use [https://archive.ukmeteornetwork.co.uk/RMS_images/RMS_ukmon_latest.zip this] RMS disk image which has the UKMON tools preinstalled. If you use this image, follow [[Using the UKMON RMS Image | these]] instructions. 
+* If you're starting from scratch, you can use [https://archive.ukmeteornetwork.co.uk/RMS_images/RMS_ukmon_latest.zip this] RMS disk image which has RMS and the UKMON tools preinstalled. If you use this image, follow [[Using the UKMON RMS Image | these]] instructions. 
 * If you already have RMS installed you can add the UKMON tools by following the instructions [https://github.com/markmac99/ukmon-pitools/blob/main/README.md here]
 
-==What do they do?==
+==What do The UKMon tools do?==
 * ''liveMonitor.sh'' uploads potential meteor images in near-realtime to the ukmeteornetwork website.
 * ''ukmonPostProc.py'' uploads detailed data to the UKMON servers at the end of the night, once RMS has finished data capture and processing. 
 * ''uploadFireball.sh'' allows you to upload extra data about a potential fireball, even one that RMS may have missed. 
