@@ -1,7 +1,7 @@
-= Welcome to the ukmon-pitools wiki! =
+= Welcome to the UK Meteor Network RMS wiki! =
 
-Here you will find information to help you use the toolset and RMS more effectively, and also how to set up and maintain your camera and Pi.
+Here you will find information to help you to set up and maintain your camera and Pi, and to install and use RMS and the UKMON tools.
 
-* [[UKMON Pi Toolset FAQ]]
 * [[RMS FAQ]]
+* [[UKMON Pi Toolset FAQ]]
 * [[Pi and Camera FAQ]]
