@@ -6,6 +6,6 @@ In the morning after data capture finishes, it re-checks the data, confirms prob
 
 If you're new to RMS, there are instructions on how to set up the software [https://github.com/markmac99/ukmon-pitools/wiki/UKMON-Pi-Toolset-FAQ#How_do_i_install_the_Tools here].
 
-The software is written in python. Its maintained by a team of professional meteor scientists from several universities and amateur enthusiasts like yourself, and generates science-quality data used in real research projects. Many papers have now been published based on the data, and we've even discovered new meteor showers. 
+The software is written in python. Its maintained by a team of professional meteor scientists from several universities as well as amateur enthusiasts and generates science-quality data used in real research projects. Many papers have now been published based on the data, and we've even discovered new meteor showers. 
 
 There's more about RMS and GMN [https://globalmeteornetwork.org/wiki/index.php?title=Main_Page#What_is_an_RMS_GMN_station.3F here]
