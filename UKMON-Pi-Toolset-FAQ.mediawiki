@@ -1,4 +1,9 @@
 = General=
+==How do I install RMS?==
+If you want to contribute to both GMN and UKMON, follow the instructions below. 
+
+If you only want to contribute to GMN, or you're not in or near the UK, follow [https://globalmeteornetwork.org/wiki/index.php?title=Main_Page#RMS_Software_Installation these instructions] on the GMN wiki.
+
 ==How do i install the UKMON Tools? ==
 * If you're starting from scratch, you can use [https://archive.ukmeteornetwork.co.uk/RMS_images/RMS_ukmon_latest.zip this] RMS disk image which has RMS and the UKMON tools preinstalled. If you use this image, follow [[Using the UKMON RMS Image | these]] instructions. 
 * If you already have RMS installed you can add the UKMON tools by following the instructions [https://github.com/markmac99/ukmon-pitools/blob/main/README.md here]
