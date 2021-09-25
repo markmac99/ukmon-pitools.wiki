@@ -37,11 +37,11 @@ There are a few other interesting files you can create using the RMS utility mod
 ** run the command: <blockquote>python -m Utils.utilityname -h</blockquote>
 
 <b>Some of the Utilities</b>
-* TrackStack: this routine creates a stack of meteors, but tracking the stars. For outreach purposes this can be pretty cool! 
-* RMS2UFO: creates a UFO-compatible CSV file
-* ShowerAssociation: creates an image and file showing single-shower associations
-* StackFFs: stacks all FF files in the target folder into a single image. 
-* BatchFFtoImage: converts all FF files in a folder to JPG or PNG
+* TrackStack: this routine creates a stack of meteors, but tracking the stars. For outreach purposes this can be pretty cool. 
+* RMS2UFO: creates a UFO-compatible CSV file.
+* ShowerAssociation: creates an image and file showing single-shower associations.
+* StackFFs: stacks all FF files in the target folder into a single image. This image is stacked on the background so the stars will trail. 
+* BatchFFtoImage: converts all FF files in a folder to JPG or PNG.
 * GenerateTimeLapse: creates an all-night timelapse.
 * GenerateMP4s: creates an MP4 movie of each individual detection. 
 
