@@ -32,9 +32,7 @@ The UKMeteornetwork toolset also creates a few extra files, using capabilities b
 See [[UKMON-Pi-Toolset-FAQ|here]] for more information about the toolset.
 
 ==Other files you can create==
-There are a few other interesting files you can create using the RMS modules in the Utilities folder. 
-
-To see what a module does, and what parameters it requires, invoke it thus
+There are a few other interesting files you can create using the RMS utility modules in the Utils folder. To see what a utility does, and what parameters it requires, invoke it thus
 ** open a Terminal window on the Pi.
 ** run the command: <blockquote>python -m Utils.utilityname -h</blockquote>
 
