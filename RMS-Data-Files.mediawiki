@@ -32,11 +32,20 @@ The UKMeteornetwork toolset also creates a few extra files, using capabilities b
 See [[UKMON-Pi-Toolset-FAQ|here]] for more information about the toolset.
 
 ==Other files you can create==
-There are a few other interesting files you can create. Note: in each case, replace {nightdir} with the dated folder for the night you want to process. 
+There are a few other interesting files you can create using the RMS modules in the Utilities folder. 
 
-* Track-stack: this routine creates a stack of meteors, but tracking the stars. For outreach purposes this can be pretty cool! To create it:
+To see what a module does, and what parameters it requires, invoke it thus
 ** open a Terminal window on the Pi.
-** run the following command: <blockquote>python -m Utils.TrackStack -b ~/RMS_data/ArchivedFiles/{nightdir}</blockquote>
+** run the command: <blockquote>python -m Utils.utilityname -h</blockquote>
+
+===Available Utilities===
+* TrackStack: this routine creates a stack of meteors, but tracking the stars. For outreach purposes this can be pretty cool! 
+* RMS2UFO: creates a UFO-compatible CSV file
+* ShowerAssociation: creates an image and file showing single-shower associations
+* StackFFs: stacks all FF files in the target folder into a single image. 
+* BatchFFtoImage: converts all FF files in a folder to JPG or PNG
+* GenerateTimeLapse: creates an all-night timelapse.
+* GenerateMP4s: creates an MP4 movie of each individual detection. 
 
 == What is FourFrame Temporal Format???==
 FTP is a way of compressing video which would otherwise take up too much space and be too slow to process. 
