@@ -38,7 +38,7 @@ To see what a module does, and what parameters it requires, invoke it thus
 ** open a Terminal window on the Pi.
 ** run the command: <blockquote>python -m Utils.utilityname -h</blockquote>
 
-===Available Utilities===
+<b>Some of the Utilities</b>
 * TrackStack: this routine creates a stack of meteors, but tracking the stars. For outreach purposes this can be pretty cool! 
 * RMS2UFO: creates a UFO-compatible CSV file
 * ShowerAssociation: creates an image and file showing single-shower associations
