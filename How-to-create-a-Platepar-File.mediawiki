@@ -3,13 +3,13 @@
 * create a folder to hold a few good FF files. For this tutorial i will imagine you've created a folder /home/pi/calib. 
 * Copy a few FF files into this folder. 
 * if available, copy the platepar file too. 
-* Copy your config file to the folder.
-* Edit the copy and find the star_catalog_file line.
+* Copy the RMS config file (~/source/RMS/.config) to the folder.
+* Edit the copy of .config and find the star_catalog_file line.
 * Comment it out with a semicolon and add a new line just below
 <code>star_catalog_file: BSC5</code>
 
-* This switches from the GAIA catalogue, which doesn't contain the bright constellation stars, to BSC5, which does. 
-* Its a lot easier to work when you can see the constellations in the map!  
+* This switches from the GAIA catalogue which doesn't contain the bright constellation stars, to BSC5 which does. 
+* Its a '''lot''' easier to work when you can see the constellations in the map!  
 
 '''NB: After you're done, you must switch back to GAIA as its much more accurate and RMS works better with it.'''
 
