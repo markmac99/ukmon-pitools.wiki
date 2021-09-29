@@ -1,6 +1,7 @@
 
 == Before you start ==
-* create a folder to hold a few good FF files. For this tutorial i will imagine you've created a folder /home/pi/calib. 
+* Wait till you've had a night with clearish skies. You need to be able to see at least 20 stars in an image to calibrate the camera. 
+* Create a folder to hold a few good FF files. For this tutorial i will imagine you've created a folder /home/pi/calib. 
 * Copy a few FF files into this folder. 
 * Copy the RMS config file to the folder (~/source/RMS/.config) .
 * If you're refining an old platepar file, copy the platepar file too (~/source/RMS/platepar_cmn2010.cal). If you're starting from scratch, skip this step. 
