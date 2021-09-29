@@ -1,6 +1,7 @@
 
 == Before you start ==
-Edit your config file and find the star_catalog_file line.
+Copy your config file to the folder containing the FF files. 
+Edit the copy and find the star_catalog_file line.
 Comment it out with a semicolon and add a new line just below
 <code>star_catalog_file: BSC5</code>
 
@@ -15,6 +16,11 @@ Its a lot easier to work when you can see the constellations in the map!
 * if your camera is rotated at an angle from horizontal (for example to avoid an obstruction), measure that angle too (rot). 
 
 == Now start skyfit2 ==
+* For this tutorial i will imagine you've got the FF files and config in a folder /home/pi/calib. Start skyfit2 like this:
+<blockquote>
+python -m Utils.SkyFit2 /home/pi/calib -c /home/pi/calib/.config
+</blockquote>
+This instructs skyfit to read the right configuration file.  
 * A dialog will appear for you to select a platepar file. 
 ** if you're just refining an existing platepar, select the file. 
 ** However if you're creating a brand new platepar cancel this dialog.
