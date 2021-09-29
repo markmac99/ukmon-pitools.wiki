@@ -3,8 +3,8 @@
 * Wait till you've had a night with clearish skies. You need to be able to see at least 20 stars in an image to calibrate the camera. 
 * Create a folder to hold a few good FF files. For this tutorial i will imagine you've created a folder /home/pi/calib. 
 * Copy a few FF files into this folder. 
-* Copy the RMS config file to the folder (~/source/RMS/.config) .
-* If you're refining an old platepar file, copy the platepar file too (~/source/RMS/platepar_cmn2010.cal). If you're starting from scratch, skip this step. 
+* Copy the RMS config file to the folder The config file is called ~/source/RMS/.config.
+* If you're starting from scratch, skip this step. However if you're refining an old platepar file, copy the platepar file to the calib folder. The platepar is called ~/source/RMS/platepar_cmn2010.cal. 
 * Edit the copy of .config and find the star_catalog_file line.
 * Comment it out with a semicolon and add a new line just below:
 <code>star_catalog_file: BSC5</code>
@@ -12,7 +12,7 @@
 * This switches from the GAIA catalogue which doesn't contain the bright constellation stars, to BSC5 which does. 
 * Its a '''lot''' easier to work when you can see the constellations in the map!  
 
-'''NB: After you're done, you must switch back to GAIA as its much more accurate and RMS works better with it.'''
+'''NB: After you're done, double check RMS is using the GAIA catalogue as its much more accurate.'''
 
 == Measure your camera's pointing Direction ==
 * using a compass or other means, roughly measure the bearing your camera is pointing in (azimuth). To the nearest 5 degrees is fine.
