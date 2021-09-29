@@ -2,8 +2,8 @@
 == Before you start ==
 * create a folder to hold a few good FF files. For this tutorial i will imagine you've created a folder /home/pi/calib. 
 * Copy a few FF files into this folder. 
-* if you're refining an old platepar file, copy the platepar file too (~/source/RMS/platepar_cmn2010.cal). 
 * Copy the RMS config file to the folder (~/source/RMS/.config) .
+* If you're refining an old platepar file, copy the platepar file too (~/source/RMS/platepar_cmn2010.cal). If you're starting from scratch, skip this step. 
 * Edit the copy of .config and find the star_catalog_file line.
 * Comment it out with a semicolon and add a new line just below:
 <code>star_catalog_file: BSC5</code>
