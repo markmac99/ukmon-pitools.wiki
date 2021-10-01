@@ -6,4 +6,4 @@
 * [[How to focus your camera]]. 
 * [[Reprocessing RMS Data]].
 * [[Using Binviewer]] to examine and confirm captures. 
-* [https://markmcintyreastro.co.uk/advanced-meteor-analysis/| How to manually analyse a fireball]: link to a blog post explaining how to manually reduce fireball data from multiple stations.  
+* [https://markmcintyreastro.co.uk/advanced-meteor-analysis/ | How to manually analyse a fireball]: link to a blog post explaining how to manually reduce fireball data from multiple stations.  
