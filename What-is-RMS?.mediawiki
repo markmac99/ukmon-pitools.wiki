@@ -10,4 +10,4 @@ The software is written in python. Its maintained by a team of professional mete
 
 There's more about RMS and GMN [https://globalmeteornetwork.org/wiki/index.php?title=Main_Page#What_is_an_RMS_GMN_station.3F here]
 
-[https://github.com/markmac99/ukmon-pitools/wiki/UKMON-Pi-Toolset-FAQ#How_do_i_install_the_Tools  Next: How do i install it?]
+[[How to install RMS|Next: How do i install it?]]
