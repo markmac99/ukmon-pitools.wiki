@@ -1,5 +1,5 @@
 * [[What is RMS?]] Information about the RMS system, how it works and what it does. 
-* [https://github.com/markmac99/ukmon-pitools/wiki/UKMON-Pi-Toolset-FAQ#How_do_i_install_the_Tools  How do i install it?]
+* [[How do i install it]]? Instructions for both UKMON and non-UKMON members. 
 * [[RMS Data Files]] - what does RMS produce? 
 * [[How to create a Platepar File]] so that your data is calibrated. 
 * [[How to create a Mask]] to exclude terrestrial objects.
