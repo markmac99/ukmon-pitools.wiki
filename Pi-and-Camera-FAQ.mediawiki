@@ -38,9 +38,10 @@ Definitely. During data capture the pi will get really hot and once CPU temperat
 ==Is it ok to keep the Pi in a loft or shed?==
 As above, no! Lofts are are hot and dusty and the Pi won't like that. If you do need to keep it there you'll need to regularly check it for dust, insects and fan function. A shed should be ok as long as it is dry and animals or insects can't get into the Pi's case. A spider or mouse nest would be bad. A greenhouse would be bad for the same reason as a loft. 
 == The Screen is blank / The Pi seems dead==
-When not in use the Pi's screensaver will kick in so the first thing to do is to plug a keyboard and mouse in. If the Pi still doesn't respond, check that its alive by pinging it from another computer on your network:<blockquote>ping {ip-address-of-pi}</blockquote>. Also try unplugging and reattaching the monitor. 
+When not in use the Pi's screensaver will kick in so the first thing to do is to plug a keyboard and mouse in and strike a few keys/move the mouse. If the Pi still doesn't respond, check that its alive by pinging it from another computer on your network:<blockquote>ping {ip-address-of-pi}</blockquote> Also try unplugging and reattaching the monitor. 
 
-If it still isn't responding, check the power and status LEDs next to the SD card slot. The red LED indicates power is on. The green LED will flash every few seconds if the network is connected, and will flicker when data is being written to the card. 
+If it is still alive, then try to login with VNC or SSH and check status. 
+If it still isn't responding, or you can't login, check the power and status LEDs next to the SD card slot. The red LED indicates power is on. The green LED will flash every few seconds if the network is connected, and will flicker when data is being written to the card. 
 
 As long as the green light isn't flickering, you are relatively safe to power off the Pi. Unplug keyboard, monitor and mouse, wait 30 seconds then reconnect everything and power it back on. Hopefully it will now reboot cleanly. 
 If the Pi doesn't reboot then I'm afraid the card is likely corrupt and will need to be rebuilt. Give it another go just in case though. 
