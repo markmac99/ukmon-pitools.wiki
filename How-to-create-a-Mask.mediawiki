@@ -1,7 +1,7 @@
 These instructions are for Photoshop CS2, which was a free download for many years. However they will work for any image editor where you can paste one image as a layer into another, then change the display mode to make the top layer transparent. 
 
 * If you don't already have JPG versions of the FF files, copy one FF file the /tmp folder on your Pi, and then in a terminal window, run <blockquote>python -m Utils.BatchFFtoImage /tmp jpg</blockquote>. This will create a jpeg version of the image. 
-* Copy the blank mask.bmp file from ~/source/RMS plus the jpg from your Pi to somewhere convenient for image editing. 
+* Copy the blank mask.bmp file from ~/source/RMS plus the jpg to somewhere convenient on your PC or Mac for image editing. 
 * Open the jpg and mask in your image editor. [[/images/jpg-mask-open.jpg]]
 * Select the mask and and paste it as a layer into the JPG. 
 * Set the mask layer to be displayed in "difference" or "transparent"mode, so you can see the image through it. [[/images/mask-layer-diff-mode.jpg]]
