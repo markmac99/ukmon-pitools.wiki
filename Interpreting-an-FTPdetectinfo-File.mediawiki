@@ -1,4 +1,4 @@
-The FTPdetectinfo file created each night is one of the two key scientific data files, the other being platepars_all_recalibrated.json. What does it contain?
+The FTPdetectinfo file created each night is one of the two key scientific data files, the other being [[The platepars_all_recalibrated.json file|the platepars_all file]]. What does it contain?
 
 === Header ===
 The first eleven lines of the file are the header. 
