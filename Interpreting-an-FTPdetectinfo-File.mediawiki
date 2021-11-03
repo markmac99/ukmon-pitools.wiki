@@ -27,7 +27,7 @@ Frame#   Col     Row     RA       Dec      Azim     Elev     Inten  Mag
 ** '''Row and Col''' identify the pixel of the brightest part of the detection in this frame (the centroid).
 ** '''RA and Dec, Azim and Elev''' are the coordinates as seen from this camera. If these values are zero, it means that RMS could not apply the platepar.
 ** '''Inten''' is the total intensity of pixels within a certain range of the centroid. This is used to calculate magnitude.
-** '''Mag''' is then derived from the intensity, by comparing it to the intensity of stars in the platepar file. This allows RMS to compensate for cloud, moonlight and other effects. 
+** '''Mag''' is then derived from the intensity, by comparing it to the intensity of stars in the field of view whose magnitudes are known from the star catalogue. This allows RMS to compensate for cloud, moonlight and other effects. 
 
 <pre>
 Meteor Count = 000195
