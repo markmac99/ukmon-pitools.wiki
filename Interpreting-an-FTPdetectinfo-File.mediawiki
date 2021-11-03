@@ -24,10 +24,10 @@ Frame#   Col     Row     RA       Dec      Azim     Elev     Inten  Mag
 </pre>
 ** <b>Frame Number</b> You'll notice that the Frame number is fractional. This is one of the smart features of RMS. The cameras we're using have an electronic rolling shutter - each line of pixels is read in turn starting from one edge of the sensor. The camera operates at 25 fps (thats field 4 in the header line 10), and has 720 lines to scan. RMS knows which scan line the detection was in (thats the row value), and so can work out the time of the event to the nearest 1/25/720th = 1/18000 of a second. 
 ** By the way, this is why you must not turn the camera upside down then use the "flip" function to invert the view. The sensor will be scanned in the same direction, but RMS will *think* that the opposite corner is row zero, and so all the timings will be incorrect. 
-** Row and Col identify the pixel of the brightest part of the detection in this frame (the centroid).
-** RA and Dec, Azim and Elev are the coordinates as seen from this camera. If these values are zero, it means that RMS could not apply the platepar.
-** Inten is the total intensity of pixels within a certain range of the centroid. This is used to calculate magnitude.
-** Mag is then derived from the intensity, by comparing it to the intensity of stars in the platepar file. This allows RMS to compensate for cloud, moonlight and other effects. 
+** '''Row and Col''' identify the pixel of the brightest part of the detection in this frame (the centroid).
+** '''RA and Dec, Azim and Elev''' are the coordinates as seen from this camera. If these values are zero, it means that RMS could not apply the platepar.
+** '''Inten''' is the total intensity of pixels within a certain range of the centroid. This is used to calculate magnitude.
+** '''Mag''' is then derived from the intensity, by comparing it to the intensity of stars in the platepar file. This allows RMS to compensate for cloud, moonlight and other effects. 
 
 <pre>
 Meteor Count = 000195
