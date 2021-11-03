@@ -9,7 +9,7 @@ The initial platepar was manually generated using the SkyFit2 utility as explain
 During image processing, RMS adjusts the model for each individual detection to allow for small movements of the camera during the night. These could be caused by wind, thermal effects, or by vibrations due to traffic, people or animals. Our cats love jumping on the observatory roof... 
 
 === File contents === 
-The results of automated recalibration are stored in the platepars_all file. For each FF file containing detections, RMS creates a section in the file indexed by the FF name, and then containing the platepar data for that frame. There should be one section for each frame that could be recalibrated. 
+The results of automated recalibration are stored in the platepars_all file. For each FF file containing detections, RMS creates a section in the file indexed by the FF name, followed by the platepar data for that frame. There should be one section for each frame that could be recalibrated. 
 
 The file is a text file but the data is stored as JSON, a structured language that allows computers to read the information back into a dictionary. This allows RMS to quickly find the platepar for each frame and apply it correctly. It is also used by server-side trajectory and orbit solvers. 
 
