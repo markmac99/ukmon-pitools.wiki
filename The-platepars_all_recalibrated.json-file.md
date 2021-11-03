@@ -1,0 +1,1 @@
+RMS creates two scientific data files, one being the FTPdetectinfo file, and the other the '''platepars_all_recalibrated.json''' file.
