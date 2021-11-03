@@ -29,7 +29,7 @@ Frame#   Col     Row     RA       Dec      Azim     Elev     Inten  Mag
 ** Inten is the total intensity of pixels within a certain range of the centroid. This is used to calculate magnitude.
 ** Mag is then derived from the intensity, by comparing it to the intensity of stars in the platepar file. This allows RMS to compensate for cloud, moonlight and other effects. 
 
-<code>
+<pre>
 Meteor Count = 000195
 -----------------------------------------------------
 Processed with RMS 1.0 20211029_210240 083ede9405ccd3d707b88424d1059e8de7050024 on 2021-11-03 06:57:30.273606 UTC
@@ -59,6 +59,4 @@ UK0006 0001 0012 0025.00 000.0 000.0  00.0 001.4 0125.0 -122.0
 238.7778 0733.00 0560.00 256.1757 +10.7654 244.8685 +31.4105 000690 2.75
 -------------------------------------------------------
 FF_UK0006_20211102_174929_294_0059136.fits
-</code>
-
-
+</pre>
