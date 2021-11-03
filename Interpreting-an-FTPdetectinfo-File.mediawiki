@@ -1,0 +1,3 @@
+The FTPdetectinfo file created each night is one of the two key scientific data files, the other being platepars_all_recalibrated.json. What does it contain?
+
+
