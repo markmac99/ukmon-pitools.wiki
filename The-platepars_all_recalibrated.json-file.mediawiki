@@ -1,4 +1,4 @@
-RMS creates two scientific data files, one being the FTPdetectinfo file, and the other the '''platepars_all_recalibrated.json''' file. What is in the latter?
+RMS creates two scientific data files, one being the [[Interpreting an FTPdetectinfo file|FTPdetectinfo]] file, and the other the '''platepars_all_recalibrated.json''' file. What is in the latter?
 
 === The initial platepar file ===
 When you first set up the camera you installed a 'platepar' file. This file is used by RMS to map each frame to the sky (platesolving in astronomical language). 
