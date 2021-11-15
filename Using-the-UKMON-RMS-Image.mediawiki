@@ -6,6 +6,7 @@
 ==Step By Step instructions==
 * Flash the image to the card using Balena Etcher or a similar tool.
 * Connect a monitor and keyboard and boot the pi. 
+* '''NB: if using a Pi4, you must connect the monitor to the port NEAREST to the power.''' If you use the other port, the Pi will appear to fail to boot. Actually its booted fine, but it isn't sending display signal to port 2. This is a 'feature'! 
 
 * Setup wifi by clicking on the wifi icon, selecting your network and entering the network key. You should now be able to connect using VNC. 
 
