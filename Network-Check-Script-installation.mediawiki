@@ -3,7 +3,7 @@
 * Download the script from [https://raw.githubusercontent.com/wiki/markmac99/ukmon-pitools/networkCheck.sh here] (if the link opens in your web browser then right click and select Save As).
 * Copy it to /home/pi on your Pi. 
 * Make sure the file is in unix format as follows:
-** open the Pi's filemanager and find the file.
+** open the Pi's file manager and locate the file.
 ** right-click on it and select "Text Editor". The file will open in an editor. 
 ** If you're using a Pi3, select File/Save-As and make sure the line ending "LF" is selected in the box above the Save button. If it says CR or CR+LF then change it to LF and save the file. 
 ** If you're using a Pi4, select Document/Line Endings and make sure its set to Unix(LF) and then save the file. 
@@ -18,4 +18,4 @@
 <blockquote>@reboot sleep 300 && /home/pi/networkCheck.sh >/dev/null 2>&1 </blockquote>
 * Press Control-X to exit and press Y to save changes. 
 
-The script will now start five minutes after the Pi is rebooted and will check the network connection every minute. If it can't contact your router, it will wait 30 seconds and try again, then it will stop and restart the wifi. 
+The script will now start five minutes after the Pi is rebooted and will check the network connection every minute. If it can't contact your router, it will wait 30 seconds and try again, then it will stop and restart the wifi.
