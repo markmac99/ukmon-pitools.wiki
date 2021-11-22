@@ -1,6 +1,6 @@
 '''You will need some familiarity with Linux to use this script. '''
 
-* Download the script from [networkCheck.sh here] and save it to /home/pi on your Pi.
+* Download the script from [[/images/networkCheck.sh here]] and save it to /home/pi on your Pi.
 * Make sure the file is in unix format as follows:
 ** open the Pi's filemanager and find the file.
 ** right-click on it and select "Text Editor". The file will open in an editor. 
