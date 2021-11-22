@@ -3,7 +3,7 @@ CMN_Binviewer is a tool that was developed by the Croatian Meteor Network (CMN) 
 It is preinstalled on the Pi, but its quite slow to run and should never be used at night as it will impact data capture. 
 
 = Installation =
-The easiest way to use it is to install it on your PC, Linux PC or Mac. There is a Windows package available [https://www.dropbox.com/s/4eutahlxojrkvsa/CMN_binViewer-setup64.exe?dl=0 here]. For MacOS or Linux, you'll need to install the Python source from [https://github.com/CroatianMeteorNetwork/cmn_binviewer/blob/master/README.md here].
+The easiest way to use it is to install it on your PC, Linux PC or Mac. There is a Windows package available [https://github.com/CroatianMeteorNetwork/cmn_binviewer/releases here]. For MacOS or Linux, you'll need to install the Python source from [https://github.com/CroatianMeteorNetwork/cmn_binviewer/blob/master/README.md here].
 
 You will also need to copy the ArchivedFiles folders to your PC or Mac, as explained [https://github.com/markmac99/ukmon-pitools/wiki/Pi-and-Camera-FAQ#How_can_i_copy_data_from_the_Pi here].
 
