@@ -19,3 +19,13 @@
 * Press Control-X to exit and press Y to save changes. 
 
 The script will now start five minutes after the Pi is rebooted and will check the network connection every minute. If it can't contact your router, it will wait 30 seconds and try again, then it will stop and restart the wifi.
+
+==Checking it is Working==
+Open a terminal window and type
+<blockquote>grep networkCheck /var/log/messages</blockquote>
+You'll see something like this:
+<blockquote>
+(vRMS) pi@testpi4:~/source/RMS $ grep networkCheck /var/log/messages
+Nov 21 09:54:53 testpi4 networkCheck: starting
+Nov 21 10:06:27 testpi4 networkCheck: wifi went off
+</blockquote> 
