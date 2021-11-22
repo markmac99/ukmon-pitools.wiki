@@ -15,8 +15,8 @@ On the right (in horizontal mode) you will see buttons to save images as Jpg or 
 =Confirming or Rejecting detections=
 Once you've become familiar with the app, you can try your hand at "Confirming" events. From the Confirmation menu, make sure that Edge Markers, Meteor Guidelines and Detection Centred video are selected, then select Start from the same menu. You will now step through each detection, being given a chance to confirm or reject it. 
 * red edge-markers will appear on top and left of the image, indicating where the detection is. Don't be fooled by aircraft in the same frame, look for the edge markers. you can see these pointing to the meteor in the image below. 
-* To confirm a detection press '''Enter''' (on Windows you can use the numeric keypad enter key)
-* To reject a detection press '''Del''' (again on Windows you can use the numeric keypad)
+* To confirm a detection press '''Enter''' (on Windows you can use the numeric keypad enter key). The entry will turn green.
+* To reject a detection press '''Del''' (again on Windows you can use the numeric keypad). The entry will turn red. 
 * Sometimes an aircraft will create multiple detections in one frame (identified by sequential numbers). Press '''PgDn''' to reject an entire set. 
 
 Binviewer will automatically move to the next detection after you make a choice, however you can use the mouse or arrow keys to go back and re-confirm if you think you made a mistake. 
