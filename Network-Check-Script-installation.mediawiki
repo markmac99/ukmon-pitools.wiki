@@ -24,8 +24,8 @@ The script will now start five minutes after the Pi is rebooted and will check t
 Open a terminal window and type
 <blockquote>grep networkCheck /var/log/messages</blockquote>
 You'll see something like this:
-<code>
+<poem>
 (vRMS) pi@testpi4:~/source/RMS $ grep networkCheck /var/log/messages
 Nov 21 09:54:53 testpi4 networkCheck: starting
 Nov 21 10:06:27 testpi4 networkCheck: wifi went off
-</code> 
+</poem> 
