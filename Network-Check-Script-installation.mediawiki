@@ -14,7 +14,7 @@
 * Now open a Terminal window and type the following:
 <blockquote>EDITOR=nano crontab -e</blockquote>
 * This will open a new editor window where we are going to add a scheduled job that will start the script every time the Pi is rebooted.
-* Go to the last line of the file and insert the following exactly:
+* Go to the bottom of the file and insert a new line containing the following exactly:
 <blockquote>@reboot sleep 300 && /home/pi/networkCheck.sh >/dev/null 2>&1 </blockquote>
 * Press Control-X to exit and press Y to save changes. 
 
