@@ -87,8 +87,8 @@ There are three possible causes:
 ==I have lots of moths/bats/aircraft, can i get rid of them?==
 The data analysis we run on the server removes these but if you want to generate cleaner data for outreach or sharing you can use CMN_binViewer to eliminate bad data. See [[Using Binviewer | this]] FAQ for more details. 
 ==The image is upside down!==
-See [https://globalmeteornetwork.org/wiki/index.php?title=Main_Page#Viewing_the_data this] section of the GMN wiki for why that might not be true. 
-TLDR: although the files are FITS images, they're not standard astronomical mono or even RGB images and some astronomical imaging software display them upside down (remember, there's no up or down in space). 
+See [https://globalmeteornetwork.org/wiki/index.php?title=Main_Page#Viewing_the_data this] section of the GMN wiki for why that might not actually be true. 
+TLDR: although the files are FITS images, they're not standard astronomical mono or even RGB images and some astronomical imaging software display them upside dow. Remember, there's no up or down in space, so for space images, its an arbitrary decision whether (0,0) is at the top left, bottom left or even a different corner. 
 == The pi keeps losing network connection ==
 This is most likely a powersaving issue. The Pi can be set to switch off the network if not in active use all the time. This seems a great idea, but actually its a terrible one because it means you can't connect to it! Unfortunately the good folk who manage the operating system keep changing their minds and so periodically, powersaving gets re-enabled by an update. To disable it do the following:  
 <pre>
