@@ -59,7 +59,7 @@ If the Pi doesn't reboot then I'm afraid the card is likely corrupt and will nee
 
 = Remote Access =
 ==Whats the easiest way to connect?==
-VNC is our recomendation. The pi comes with a free license for VNC so all you need on your PC is a Vnc Viewer, which is also free.
+The pi comes with a free license for VNC so all you need on your PC is a Vnc Viewer, which is also free (from [https://www.realvnc.com/en/connect/download/viewer/ here]). You can also use Anydesk or Teamviewer or Nomachine. 
 
 ==why are there multiple remote access options?==
 Because RMS is used globally by teams who run outreach in observatories as well as amateurs, and some teams may already have say TeamViewer or VNC accounts, or use other solutions for other equipment. We want to provide as many options as possible.
