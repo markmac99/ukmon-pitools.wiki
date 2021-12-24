@@ -7,9 +7,9 @@
 ** right-click on it and select "Text Editor". The file will open in an editor. 
 ** If you're using a Pi3, select File/Save-As and make sure the line ending "LF" is selected in the box above the Save button. If it says CR or CR+LF then change it to LF and save the file. 
 ** If you're using a Pi4, select Document/Line Endings and make sure its set to Unix(LF) and then save the file. 
-* Now make sure that the value of MYROUTER is set to your router's IP address. Mine is 192.168.1.254. 
+* Now replace MYROUTER with your router's IP address.
 * Save and exit the Text Editor then right click on the file again. This time select Properties.
-** On the Permissions tab, make sure that Execute is set to Only Owner then click OK. 
+** On the Permissions tab, set Execute to Only Owner then click OK. 
 
 * Now open a Terminal window and type the following:
 <blockquote>EDITOR=nano crontab -e</blockquote>
