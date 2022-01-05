@@ -12,7 +12,7 @@
 * This switches from the GAIA catalogue which doesn't contain the bright constellation stars, to BSC5 which does. 
 * Its a '''lot''' easier to work when you can see the constellations in the map!  
 
-'''NB: After you're done, double check RMS is using the GAIA catalogue as its much more accurate.'''
+'''NB: Make sure you've not edited the original config file by mistake. RMS must use the GAIA catalogue as its much more accurate.'''
 
 == Measure your camera's pointing Direction ==
 * using a compass or other means, roughly measure the bearing your camera is pointing in (azimuth). To the nearest 5 degrees is fine.
