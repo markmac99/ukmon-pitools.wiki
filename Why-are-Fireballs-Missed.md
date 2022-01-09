@@ -2,6 +2,7 @@
 To check for meteors, RMS looks for objects that move in a straight line through the video at a rate which is realistic for meteors. 
 
 To work out whether the event is moving in a straight line, RMS has to identify the centre of the potential meteor in each frame (known as the centroid). This works fine for most meteors since the track is only a few pixels wide and as this image shows, along each row of pixels the track brightens to a central peak then dims again. The 'light curve' would look like a classic bell curve (see second image), and its fairly simple for RMS to estimate the location of the peak. 
+[[/images/smallmeteorzoomed.jpg|smallmeteorzoomed]]
 
 However now consider a bright event. This might saturate the sensor over dozens or even hundreds of pixels to either side of the track. Effectively, the top of the peak gets "chopped off", and its harder to be sure about the location of the centroid. 
 
