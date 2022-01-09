@@ -8,7 +8,9 @@ The easiest way to use it is to install it on your PC, Linux PC or Mac. There is
 You will also need to copy the ArchivedFiles folders to your PC or Mac, as explained [https://github.com/markmac99/ukmon-pitools/wiki/Pi-and-Camera-FAQ#How_can_i_copy_data_from_the_Pi here].
 
 =Basic Usage=
-Once installed, the programme is fairly easy to use. From the File menu select a folder containing FF files that you want to examine. The app will load the files, and you'll be able to go through the list viewing each file. Depending on your screen size you may need to select 1/2 size from the Resize menu. I also find Horizontal from the Layout menu is more usable. 
+Once installed, the programme is fairly easy to use. From the File menu select a folder containing FF files that you want to examine. You can use it on any folder containing FF files and the corresponding FTP file, but normally you'll be using it on a folder in the ArchivedFiles area, which contains the images that RMS categorised as probable meteors.
+
+Once you select a folder, the app will load the files, and you'll be able to go through the list viewing each file. Depending on your screen size you may need to select 1/2 size from the Resize menu. I also find Horizontal from the Layout menu is more usable. 
 
 On the right (in horizontal mode) you will see buttons to save images as Jpg or Bmp, or to create an animated Gif of the data. By default, all 255 frames in each image are exported. To restrict the export to just the frames with an event in, select Detected at the top left. You can set the video framerate by adjusting the number in the FPS box. 
 
