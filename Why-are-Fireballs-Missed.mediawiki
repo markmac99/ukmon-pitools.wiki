@@ -14,7 +14,7 @@ It gets even worse if the meteor starts to fragment because as fragments separat
 
 [[ https://github.com/markmac99/ukmon-pitools/wiki/images/brightwithfragment.JPG | height=100px ]]
 
-A few frames later, the fragment will have moved away (possibly creating its own track) and RMS will once again correctly calculate the centroid, but the damage has been done. The track is now "kinked" and RMS may reject the event as not "meteoric" enough. 
+A few frames later, the fragment will have moved away (possibly creating its own track) and RMS will once again correctly calculate the centroid, but the calculated track is now "kinked" and RMS may reject the event as not "meteoric" enough. 
 
 == How do we fix this ? == 
 The fix is to manually "reduce" the data as explained [https://markmcintyreastro.co.uk/advanced-meteor-analysis/ here]
