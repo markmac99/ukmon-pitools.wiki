@@ -2,7 +2,7 @@
 
 To check for meteors, RMS looks for objects that move in a straight line through the video at a rate which is realistic for meteors.  To do this, RMS identifies the centre of the potential meteor in each frame (known as the centroid). 
 
-This works well for most meteors since the track is only a few pixels wide and as this image shows, in a cross section through the track you can see that it brightens then dims again, creating a classic bell curve (see second image). In this situation it is fairly simple for RMS to estimate the location of the brightest point and hence calculate the track of the centroid. 
+With most meteors the track is only a few pixels wide and as this image shows, in a cross section through the track it brightens then dims again in a classic bell curve (see second image). This makes it fairly simple for RMS to calculate the location of the brightest point and hence calculate the track of the centroid. 
 
 [[ https://github.com/markmac99/ukmon-pitools/wiki/images/smallmeteorzoomed.jpg | height=100px ]]
 [[ https://github.com/markmac99/ukmon-pitools/wiki/images/faintlightcurve.JPG | height=100px ]]
