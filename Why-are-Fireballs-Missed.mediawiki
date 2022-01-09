@@ -5,7 +5,7 @@ To work out whether the event is moving in a straight line, RMS has to identify 
 [[ https://github.com/markmac99/ukmon-pitools/wiki/images/smallmeteorzoomed.jpg | height=100px ]]
 [[ https://github.com/markmac99/ukmon-pitools/wiki/images/faintlightcurve.JPG | height=100px ]]
 
-However now consider a bright event. This might saturate the sensor over dozens or even hundreds of pixels to either side of the track. Effectively, the top of the peak gets "chopped off", and its harder to be sure about the location of the centroid. 
+However now consider a bright event. This might saturate the sensor over dozens or even hundreds of pixels to either side of the track. Effectively, the top of the peak gets "chopped off", and its harder to be sure about the location of the centroid. In this trivial example its obvious, but in reality the curve won't be this symmetrical. 
 
 [[ https://github.com/markmac99/ukmon-pitools/wiki/images/fireballmeteorzoomed.JPG | height=100px ]]
 [[ https://github.com/markmac99/ukmon-pitools/wiki/images/brightermeteor.jpg | height=100px ]]
@@ -15,3 +15,6 @@ It gets even worse if the meteor starts to fragment because as fragments separat
 [[ https://github.com/markmac99/ukmon-pitools/wiki/images/brightwithfragment.JPG | height=100px ]]
 
 A few frames later, the fragment will have moved away (possibly creating its own track) and RMS will once again correctly calculate the centroid, but the damage has been done. The track is now "kinked" and RMS may reject the event as not "meteoric" enough. 
+
+== How do we fix this ? == 
+The fix is to manually "reduce" the data as explained [https://markmcintyreastro.co.uk/advanced-meteor-analysis/ here]
