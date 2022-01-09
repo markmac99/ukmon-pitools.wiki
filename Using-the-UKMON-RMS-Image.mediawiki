@@ -14,7 +14,8 @@
 
 * Double-click the '''Refresh_UKMON_Tools''' icon on the desktop, select execute in terminal. 
 
-* After a few seconds, a security key will be shown. Copy/paste the key into an email and send to [mailto:markmcintyre99@googlemail.com], along with your latitude, longitude and nearest town or village name and the rough direction the camera will point in (eg SW, N, SE). If you prefer to copy the key file, it is called /home/pi/.ssh/ukmon.pub. 
+* After a few seconds, a security key will be shown. Copy/paste the key into an email and send to [mailto:markmcintyre99@googlemail.com], along with your latitude, longitude and nearest town or village name and the rough direction the camera will point in (eg SW, N, SE). 
+* If the key doesn't appear or you prefer to copy the actual file, it is called /home/pi/.ssh/ukmon.pub. 
 
 * We will set your station up on the UKMON servers and send you a station name. Note that the Station name is different to the RMS ID. 
 
