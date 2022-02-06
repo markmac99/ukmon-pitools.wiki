@@ -29,7 +29,7 @@ Then select Start from the same menu. You will now step through each detection, 
 Binviewer will automatically move to the next detection after you make a choice, however you can use the mouse or arrow keys to go back and re-confirm if you think you made a mistake. 
 
 =Whats next ?=
-Once you've confirmed or rejected everything Binviewer will copy the confirmed data into a new folder ConfirmedFiles, along with a few other files. You can then do whatever you want with this for example stack the data, rerun shower associations, create MP4s etc. 
+Once you've confirmed or rejected everything Binviewer will copy the confirmed data into a new folder ConfirmedFiles, along with a few other files. You can then use RMS utilities to for example stack the data, rerun shower associations, create MP4s etc. See this FAQ for more information about using the utilities. 
 
 [[/images/binviewer.jpg]]
  
