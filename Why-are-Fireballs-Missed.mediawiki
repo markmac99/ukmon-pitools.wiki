@@ -2,17 +2,17 @@
 
 To check for meteors, RMS looks for objects that move in a straight line through the video at a rate which is realistic for meteors.  To do this, RMS identifies the centre of the potential meteor in each frame (known as the centroid). 
 
-With most meteors the track is only a few pixels wide and as this image shows, in a cross section through the track it brightens then dims again in a classic bell curve (see second image). This makes it fairly simple for RMS to calculate the location of the brightest point and hence calculate the track of the centroid. 
+With most meteors the track is only a few pixels wide and as in a cross section through the track it brightens then dims again in a classic bell curve as shown below. This makes it fairly simple for RMS to calculate the location of the brightest point and hence calculate the track of the centroid. 
 
 [[ https://github.com/markmac99/ukmon-pitools/wiki/images/smallmeteorzoomed.jpg | height=100px ]]
 [[ https://github.com/markmac99/ukmon-pitools/wiki/images/faintlightcurve.JPG | height=100px ]]
 
-However now consider a bright event like the one shown here. This has saturated the sensor over dozens or possibly hundreds of pixels to either side of the track. Effectively, the top of the peak gets "chopped off", and its harder to be sure about the location of the centroid. In reality the curve also won't be as symmetrical as this graph suggests so the uncertainty in the location can be large. 
+However now consider a bright event like the one shown here. This has saturated the sensor over dozens or possibly hundreds of pixels to either side of the track. Effectively, the top of the peak gets "chopped off", and its harder to be sure about the location of the centroid. In reality the curve also won't be as symmetrical as this graph suggests because meteors do not burn up evenly, so the uncertainty in the location can be several tens of pixels. 
 
 [[ https://github.com/markmac99/ukmon-pitools/wiki/images/fireballmeteorzoomed.JPG | height=100px ]]
 [[ https://github.com/markmac99/ukmon-pitools/wiki/images/brightermeteor.jpg | height=100px ]]
 
-It gets even worse if the meteor starts to fragment because as fragments separate from the main body, they create their own light curve which will overlap with the main body's light as shown simplistically here. Now, RMS will miscalculate the location of the centroid. 
+It gets even worse if the meteor starts to fragment because as fragments separate from the main body, they create their own light curve which will overlap with the main body's light as shown simplistically here. Now, RMS will miscalculate the location of the centroid even more. 
 
 [[ https://github.com/markmac99/ukmon-pitools/wiki/images/brightwithfragment.JPG | height=100px ]]
 
