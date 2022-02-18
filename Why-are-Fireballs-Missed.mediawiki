@@ -20,3 +20,18 @@ A few frames later, the fragment will have moved away (possibly creating its own
 
 == How do we fix this ? == 
 The fix is to manually "reduce" the data as explained [https://markmcintyreastro.co.uk/advanced-meteor-analysis/ here]
+
+== Impact on Magnitude Estimation ==
+RMS estimates magnitude by calculating the brightness of the event and comparing it to the stars in the field of view. 
+Brightness is the sum of the pixel values in the centroid, minus the average background sky brightness. 
+For the vast majority of detections this works well. However as noted above, bright events can saturate the sensor. 
+Obviously, if the top of the curve is 'chopped off', the brightness will be an underestimate, and therefore the magnitude will be an underestimate. 
+Thus RMS routinely underestimates events that are bright as seen from a particular camera. 
+
+This highlights why its important to get multiple views on the same event: cameras further away won't suffer from sensor saturation and so will be more likely to accurately measure the brightness. 
+
+=== Can anything be done about it? ===
+There are various mathematical techniques that can be used to estimate the "missing" part of the light curve. Application of these is an advanced technique and generally requires manual intervention. 
+
+
+
