@@ -27,9 +27,9 @@ python -m Utils.SkyFit2 /home/pi/calib -c /home/pi/calib/.config
 This instructs skyfit to read the right configuration file.  
 * A dialog will appear for you to select a platepar file. 
 ** if you're just refining an existing platepar, select the file. 
-** However if you're creating a brand new platepar cancel this dialog.
-** in the new dialog that now appears, enter your cameras azimuth, altitude and rotation (you can enter zero for the last if its not twisted round). 
+** However if you're creating a brand new platepar cancel this dialog, then in the next dialog box enter your cameras azimuth, altitude and rotation (you can enter zero for the last if its not twisted round). 
 * the main SkyFit2 window will open. Press F1 to hide the help instructions, and Press F1 again to reveal them. 
+* make sure that the radial7-odd method, refraction, equal aspect and asymmetric correction are all turned on.
 * Roughly visually align the starfield using the keyboard:
 ** move with A/D/W/S and rotate with Q/E. 
 ** Full keymaps are on the help panels. For example there are keystrokes to stretch or shrink the map. 
