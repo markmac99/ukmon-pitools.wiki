@@ -20,7 +20,7 @@
 * if your camera is rotated at an angle from horizontal (for example to avoid an obstruction), measure that angle too (rot). 
 
 == Now start skyfit2 ==
-* Start skyfit2 like this:
+* Open a terminal window and start skyfit2 like this:
 <blockquote>
 python -m Utils.SkyFit2 /home/pi/calib -c /home/pi/calib/.config
 </blockquote>
