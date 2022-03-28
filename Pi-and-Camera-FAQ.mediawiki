@@ -37,6 +37,10 @@ No. The camera generates enough heat to keep the glass defogged even in Canada a
 
 ==should i power off the Pi during the day?==
 Generally no. The pi is most likely to fail during poweron and off, and switching the Pi off without properly shutting down the software can corrupt the SD card. It is possible to put the Pi into low-power mode then resume it via software as explained [https://raspberrypi.stackexchange.com/questions/23720/how-can-i-put-raspberrypi-to-shut-down-and-wake-up-later here], but its complicated and really not required. 
+
+==Should i power off the camera during the day?==
+There's no need. The lens focal length is so short that the Sun's image is extremely small and the sensors are small enough to dissipate heat quickly. Some camera operators have had their cameras in full sun in desert locations for years without degradation and several UK operators have south-facing cameras that are doing fine. 
+
 ==Do I need a UPS ?==
 In general no its not essentiaial. However its a good idea if you live in an area where you experience power outages or there's a risk of other household members or visitors accidentally turning off the power (our cleaner likes to switch things off!).
 ==Does the Pi really need a fan?==
