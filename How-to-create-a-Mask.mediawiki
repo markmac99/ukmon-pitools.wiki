@@ -10,7 +10,7 @@ These instructions are for Photoshop CS2, which was a free download for many yea
 * Once there are no holes, save the mask file as a windows BMP file (same format as it originally had). 
 * Close your image editor, discarding any other changes. 
 * On the pi, rename the existing mask.bmp file to mask-old.bmp
-* Copy the new mask file back to /home/pi/source/RMS on the Pi. 
-* Make sure that mask.bmp on the Pi is the right file by opening it with the Pi's image editor.
+* Copy the new mask file back to $HOME/source/RMS on the Pi. 
+* Make sure that the new mask.bmp is the right file by opening it with the image editor.
 
 
