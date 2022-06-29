@@ -68,15 +68,19 @@ The pi comes with a free license for VNC so all you need on your PC is a Vnc Vie
 You can also use Anydesk or Teamviewer or Nomachine, if you prefer these technologies.  All these solutions connect to the desktop session on the Pi so you can see and interact with the system. 
 
 ==Can i use Microsoft RDC ? ==
-NO. When a connection is made with RDC, it creates a _second_ desktop session on the Pi which will start a second copy of RMS and all the supporting tools. This second copy will interfere with proper operation of the system, and will certainly double the amount of processing and data thats captured. RDC connections made with 3rd party software or from Powershell also have this problem so please don't use them. 
+NO. When a connection is made with RDC, it creates a duplicate desktop session on the Pi which will start a second copy of RMS and all the supporting tools. This will interfere with proper operation of the system, and will double the amount of processing and data thats captured. The same applies to 3rd party apps that use RDC to connect. 
+
+==Can i connect with ssh / putty? ==
+Absolutely. Just login with the username/password you set up, or if you're familiar with SSH keys, add your public key to the authorized_keys file in the pi user's .ssh folder. 
 
 ==why are there multiple remote access options?==
 Because RMS is used globally by teams who run outreach in observatories as well as amateurs, and some teams may already have say TeamViewer or VNC accounts, or use other solutions for other equipment. We want to provide as many options as possible.
+
 ==Can i get rid of unused ones?==
 You can remove Teamviewer, NoMachine and AnyDesk using <blockquote>sudo apt-get remove Teamviewer* anydesk* nomachine* </blockquote>
 
 ==Can I browse files from Windows/MacOS?==
-The Pi has a network share which you can access as \\yourpi\RMS_data from Windows. For example if your Pi is called "raspberrypi" then you can see the share by typing \\rasperrypi\rms_data into the address bar of Windows Explorer. You may be prompted for the username and password for the pi. The username is "pi".
+Yes. The Pi has a network share which you can access as \\yourpi\RMS_data from Windows. For example if your Pi is called "raspberrypi" then you can see the share by typing \\rasperrypi\rms_data into the address bar of Windows Explorer. You may be prompted for the username and password for the pi. The username is "pi".
 [[/images/pi-on-network.png]]
 
 ==How can i copy data from the Pi?==
