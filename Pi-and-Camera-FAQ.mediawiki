@@ -64,7 +64,11 @@ If the Pi doesn't reboot then I'm afraid the card is likely corrupt and will nee
 
 = Remote Access =
 ==Whats the easiest way to connect?==
-The pi comes with a free license for VNC so all you need on your PC is a Vnc Viewer, which is also free (from [https://www.realvnc.com/en/connect/download/viewer/ here]). You can also use Anydesk or Teamviewer or Nomachine. 
+The pi comes with a free license for VNC so all you need on your PC is a Vnc Viewer, which is also free (from [https://www.realvnc.com/en/connect/download/viewer/ here]). 
+You can also use Anydesk or Teamviewer or Nomachine, if you prefer these technologies.  All these solutions connect to the desktop session on the Pi so you can see and interact with the system. 
+
+==Can i use Microsoft RDC ? ==
+NO. When a connection is made with RDC, it creates a _second_ desktop session on the Pi which will start a second copy of RMS and all the supporting tools. This second copy will interfere with proper operation of the system, and will certainly double the amount of processing and data thats captured. RDC connections made with 3rd party software or from Powershell also have this problem so please don't use them. 
 
 ==why are there multiple remote access options?==
 Because RMS is used globally by teams who run outreach in observatories as well as amateurs, and some teams may already have say TeamViewer or VNC accounts, or use other solutions for other equipment. We want to provide as many options as possible.
