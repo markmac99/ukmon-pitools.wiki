@@ -69,3 +69,7 @@ Finally, the data might not be solvable as some data issue excludes one or more 
 After grouping detections with similar timestamps. the solver reviews all possible combinations to find the best solution that matches all the cameras, within a decent margin of error. Sometimes, due to the viewing angle, local obstructions, cloud passing through the image, distance, elevation etc, the data from a camera can't be made to fit with the others without creating too large an uncertainty in the result. 
 
 In such a case, the troublesome camera is excluded from the solution. This typically happens with distant detections which tend to be picked up close to the horizon where there is more distortion due to the atmosphere, but it can also happen with nearby events because they're brighter and often saturate the sensor so that the estimation of trajectory has larger error bars, or because the detection was right on the edge of the field of view, and either distorted or partly lost offscreen. 
+
+And bear in mind when considering these possibilities, that it need not be *your* detection that was the problem. You might have had a great view, but if the other cameras only caught a glimpse, or were under cloudy skies, then no match will be made. 
+
+Nothing has gone wrong here, its working as it should. The system is designed to capture as much data as possible, then exclude the data that generates low quality, high uncertainty results. But we have kept ALL the data - and so if later on we recieve a new dataset, or a better way of matching, we can rerun the whole thing. 
