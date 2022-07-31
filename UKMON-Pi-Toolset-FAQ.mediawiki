@@ -102,4 +102,4 @@ If the sticks show a distinct pattern - all pointing in one direction or forming
 
 If you need to redo the platepar, there's a separate wiki entry on that. 
 
-[[/images/calib-report.jpg]]
+[[/images/calib_report.jpg]]
