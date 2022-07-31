@@ -76,24 +76,28 @@ Nothing has gone wrong here, its working as it should. The system is designed to
 
 ==Interpreting the Uncalibrated Report==
 The [https://archive.ukmeteornetwork.co.uk/reports/lastlog.html#uncal Uncalibrated report] on the Archive website helps camera operators identify and fix issues with their camera. 
-Two sorts of issue are shown here, lets take them in turn:
-===Skipping, not recalibrated===
-This message tells you that an individual detection could not be recalibrated by RMS. Each morning, RMS reviews every potential detection to calculate its brightness and location. To do this, it must calibrate the visible stars against the theoretical star map. If this process fails, then RMS can't calculate the meteor's apparent trajectory or brightness, and its marked "not recalibrated". 
 
-Its completely normal to see this message for some detections each night - possibly even most detections. RMS requires at least 20 stars for this process, and so if the sky was part cloudy, or moonlit, or it was near dawn or dusk, there might not be enough stars.  However, if you know the sky was clear, you should do a few checks. 
+Each morning, RMS reviews every potential detection to calculate its brightness and location. To do this, it must calibrate the visible stars against the theoretical star map. If this process fails, then RMS can't calculate the meteor's apparent trajectory or brightness, and its marked "not recalibrated". The calibration status is included in the data uploaded to our website. 
+
+Two sorts of issue are shown in the report, lets take them in turn:
+===Skipping, not recalibrated===
+This message tells you that an individual detection could not be recalibrated by RMS. 
+
+Its completely normal to see this message for some detections each night - possibly even most detections. RMS requires at least 20 stars for this process, and so if the sky was part cloudy, or moonlit, or it was near dawn or dusk, there might not be enough stars.  However, if you know the sky was clear, you should do a few checks as noted below. 
 
 ===Skipping due to missing data files===
-This message tells you that RMS didn't calibrate any data at all. 
-Again, this is absolutely normal if it was a cloudy night so its not a 'hard fail'.
-However, again if you know the sky was clear, you should do a few checks. 
+This message tells you that RMS didn't calibrate any data at all. Again, this is absolutely normal if it was a cloudy night so its not a 'hard fail'. However, again if you know the sky was clear, you should do a few checks. 
 
 ===What to Check===
-The all-night timelapse is really useful here. Firstly you can see if there were any clear patches or meteors. Secondly, focus issues should be apparent. Focus does not need to be perfect but if its too far off the faint stars will be invisible. Bad focus wull show up on the timelapse.
+The all-night timelapse is really useful here. Firstly you can see if there were any clear patches or meteors. Secondly, focus issues should be apparent. Focus does not need to be perfect but if its too far off the faint stars will be invisible. 
 
-If there were clear patches and meteors, then you need to check the platepar. Start by looking at the jpg that ends in *calib_report_astrometry.jpg*. 
+If there were clear patches and meteors, and focus looks good, then you need to check the platepar. 
+Start by looking at the jpg that ends in *calib_report_astrometry.jpg*. 
 
-Normally, on a clear night this will show red stars with yellow circles over them indicating the fitted stars. Each yellow circle will have a short stick on it, indicating the size and direction of any error in the fit (some sticks may be too short to see).  
+Normally, on a clear night this will show red stars with yellow circles over them indicating the fitted stars. Each yellow circle will have a short stick on it, indicating the size and direction of any error in the fit. Some sticks may be too short to see, indicating a really good fit.
 
 If its a clear night, and this report says "NO MATCHED STARS" in big letters, the platepar must be refitted. Probably the camera has been knocked and has moved too far for RMS to automatically correct. A common cause is birds sitting on the camera....
 
-If the sticks show a distinct pattern - all pointing in one direction or forming a 'swirl' or anything like that, then the camera is moving on its mount and must be secured. The platepar may then also need to be refitted. 
+If the sticks show a distinct pattern - all pointing in one direction or forming a 'swirl' or anything like that, then the camera is moving on its mount and must be secured. The platepar may then also need to be refitted, but usually RMS will automatically recover. 
+
+If you need to redo the platepar, there's a separate wiki entry on that. 
