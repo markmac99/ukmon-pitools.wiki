@@ -102,6 +102,6 @@ If its a clear night, and this report says "NO MATCHED STARS" in big letters, th
 
 If the sticks show a distinct pattern - all pointing in one direction or forming a 'swirl' or anything like that, then the camera is moving on its mount and must be secured. The platepar may then also need to be refitted, but usually RMS will automatically recover.
 
-If you need to redo the platepar, there's a separate wiki entry on that. 
+If you need to redo the platepar, there's a [https://github.com/markmac99/ukmon-pitools/wiki/How-to-create-a-Platepar-File separate wiki entry] on that. 
 
 [[/images/calib_report.jpg]]
