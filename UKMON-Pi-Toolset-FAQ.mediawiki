@@ -73,3 +73,9 @@ In such a case, the troublesome camera is excluded from the solution. This typic
 And bear in mind when considering these possibilities, that it need not be *your* detection that was the problem. You might have had a great view, but if the other cameras only caught a glimpse, or were under cloudy skies, then no match will be made. 
 
 Nothing has gone wrong here, its working as it should. The system is designed to capture as much data as possible, then exclude the data that generates low quality, high uncertainty results. But we have kept ALL the data - and so if later on we recieve a new dataset, or a better way of matching, we can rerun the whole thing. 
+
+==Interpreting the Uncalibrated Report==
+The [https://archive.ukmeteornetwork.co.uk/reports/lastlog.html#uncal Uncalibrated report] on the Archive website helps camera operators identify and fix issues with their camera. 
+Two sorts of issue are shown here, lets take them in turn:
+* Skipping xxx, not recalibrated. 
+
