@@ -94,10 +94,12 @@ The all-night timelapse is really useful here. Firstly you can see if there were
 If there were clear patches and meteors, and focus looks good, then you need to check the platepar. 
 Start by looking at the jpg that ends in calib_report_astrometry.jpg. 
 
-Normally, on a clear night this will show red stars with yellow circles over them indicating the fitted stars. Each yellow circle will have a short stick on it, indicating the size and direction of any error in the fit. Some sticks may be too short to see, indicating a really good fit.
+Normally, on a clear night this will show red stars with yellow circles over them indicating the fitted stars. Each yellow circle will have a short stick on it, indicating the size and direction of any error in the fit. Some sticks may be too short to see, indicating a really good fit.  An example of this report is shown below. 
 
 If its a clear night, and this report says "NO MATCHED STARS" in big letters, the platepar must be refitted. Probably the camera has been knocked and has moved too far for RMS to automatically correct. A common cause is birds sitting on the camera....
 
 If the sticks show a distinct pattern - all pointing in one direction or forming a 'swirl' or anything like that, then the camera is moving on its mount and must be secured. The platepar may then also need to be refitted, but usually RMS will automatically recover.
 
 If you need to redo the platepar, there's a separate wiki entry on that. 
+
+[[/images/calib-report.jpg]]
