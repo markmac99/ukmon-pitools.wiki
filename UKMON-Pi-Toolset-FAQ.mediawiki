@@ -64,7 +64,7 @@ Another reason why events might not match is that they might be different meteor
 
 Another possibility is that RMS wasn't able to recalibrate the detection. Every morning, RMS reviews and recalibrates the astrometry and photometry of each individual detection from the previous night. If the recalibration fails - normally because not enough stars were visible - then that detection will be marked uncalibrated and excluded from the solver. 
 
-Finally, the data might not be solvable as some data issue excludes one or more cameras. 
+Finally, the data might not be solvable as some data issue excludes one or more cameras. For more information on this see [https://github.com/markmac99/ukmon-pitools/wiki/Trajectory-Solver-Failures here]
 
 After grouping detections with similar timestamps. the solver reviews all possible combinations to find the best solution that matches all the cameras, within a decent margin of error. Sometimes, due to the viewing angle, local obstructions, cloud passing through the image, distance, elevation etc, the data from a camera can't be made to fit with the others without creating too large an uncertainty in the result. 
 
