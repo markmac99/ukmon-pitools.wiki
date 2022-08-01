@@ -91,7 +91,7 @@ This message tells you that RMS didn't calibrate any data at all.
 Again, this is absolutely normal if it was a cloudy night so its not a 'hard fail'. However, again if you know the sky was clear, you should do a few checks. 
 
 ===What to Check===
-The all-night timelapse is really useful here. Firstly you can see if there were any clear patches or meteors. Secondly, focus issues should be apparent. Focus does not need to be perfect but if its too far off the faint stars will be invisible. 
+The all-night timelapse is really useful here. Firstly you can see if there were any clear patches or meteors that should have been detected but were missed. Secondly, focus issues should be apparent. Focus does not need to be perfect but if its too far off the faint stars will be invisible. 
 
 If there were clear patches and meteors, and focus looks good, then you need to check the platepar. 
 Start by looking at the jpg that ends in calib_report_astrometry.jpg. 
