@@ -18,6 +18,9 @@ It gets even worse if the meteor starts to fragment because as fragments separat
 
 A few frames later, the fragment will have moved away (possibly creating its own track) and RMS will once again correctly calculate the centroid, but the calculated track is now "kinked" and RMS may reject the event as not "meteoric" enough. 
 
+=== Edge Effects ===
+The problem gets even more interesting when a meteor passes out of shot at an angle to the edge of the field of view. When this happens, part of the light curve is lost offscreen, and the calculation of the centre is wrong. The track then takes on a 'hockey stick' shape, which can cause RMS to reject it as 'non-meteoric' and certainly means that the data are unreliable. 
+
 === How do we fix this ? ===
 The fix is to manually "reduce" the data as explained [https://markmcintyreastro.co.uk/advanced-meteor-analysis/ here]
 
