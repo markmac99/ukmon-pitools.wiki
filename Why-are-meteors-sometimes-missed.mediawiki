@@ -5,6 +5,8 @@ RMS requires at least 20 stars to be detected in the field of view. This is so t
 
 ====How Can i Check?====
 Take a look at the log file using the unix "grep" and "more" commands:
+<blockquote>grep logfilename | more</blockquote>
+For example
 <blockquote><poem>
 (vRMS) pi@uk001l:~/RMS_data/logs $ grep stars log_UK001L_20220813_083131.519539.log | more 
 2022/08/13 21:15:34-INFO-DetectStarsAndMeteors-line:89 - Detected stars: 21
@@ -21,6 +23,7 @@ RMS needs to know where it is looking. The platepar is its starting point, but f
 
 ====How Can i Check?====
 Use the unix "grep" command to inspect the FTPdetect file:
+<blockquote>grep calib ftpdetectfile</blockquote>
 <blockquote><poem>
 (vRMS) pi@uk001l:~/RMS_data/ArchivedFiles/UK001L_20220813_201026_178620 $ grep calib FTPdetectinfo_UK001L_20220813_201026_178620.txt
 Recalibrated with RMS on: 2022-08-14 04:52:32.173165 UTC
