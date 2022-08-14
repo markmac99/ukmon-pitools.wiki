@@ -45,5 +45,5 @@ If there aren't enough stars, especially near the edges of the image, then RMS c
 Photometry is used to measure the brightness of the meteor. From the plate, RMS knows the magnitudes of each star in the field of view. It works out their brightness as sum of the values of all the pixels covered by each star, minus the average background brightness. This gives it a graph of brightness vs magnitude for the stars. 
 
 The same sum is then done for the meteor in each frame where its visible. The value is plotted on the same graph, and we can then read off the magnitude. 
- 
-If not enough stars are visible, then RMS won't attempt to process the event. This might seem picky but remember RMS is a *scientific* tool, aiming to generate data that is high quality. If a reference star happened to pass behind thin cloud at the time of the meteor, you'd overestimate the meteor magnitude. By taking an average versus 20 or more stars, you reduce the error bars. 
+
+If not enough stars are visible, then RMS can't get a good estimate of brightness or position. This might seem picky but remember RMS is a *scientific* tool, aiming to generate data that is high quality. So for example if a reference star happened to pass behind thin cloud at the wrong time, you'd overestimate the meteor magnitude. By taking an average versus 20 or more stars, you reduce the error bars. 
