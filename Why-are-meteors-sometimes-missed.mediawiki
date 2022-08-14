@@ -3,6 +3,8 @@ Sometimes, you may see a meteor on the timelapse that doesn't appear in the RMS 
 ===Not Enough Stars===
 RMS requires at least 20 stars to be detected in the field of view. This is so that it can perform astrometry (to work out where precisely the meteor is) and photometry (to work out how bright it was, compared to the stars). 
 
+====How Can i Check?====
+
 ===Bad Platepar===
 RMS needs to know where it is looking. The platepar is its starting point, but for each detection, RMS will adjust the platepar to take account of any small movements caused by wind, temperature, etc. However, RMS can only make small adjustments automatically. If the platepar is too wrong, then the process fails. 
 
