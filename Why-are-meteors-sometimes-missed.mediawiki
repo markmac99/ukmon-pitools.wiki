@@ -1,2 +1,20 @@
+Sometimes, you may see a meteor on the timelapse that doesn't appear in the RMS data file. Why is that?
+
 ===Not Enough Stars===
-RMS requires at least 20 stars to be detected in the field of view. 
+RMS requires at least 20 stars to be detected in the field of view. This is so that it can perform astrometry (to work out where precisely the meteor is) and photometry (to work out how bright it was, compared to the stars). 
+
+===Bad Platepar===
+RMS needs to know where it is looking. The platepar is its starting point, but for each detection, RMS will adjust the platepar to take account of any small movements caused by wind, temperature, etc. However, RMS can only make small adjustments automatically. If the platepar is too wrong, then the process fails. 
+
+===Too Bright===
+RMS can have problems with super-bright events. For more about this, see [[Why are Fireballs Missed]]
+
+==Why does RMS Need 20 Stars?==
+As noted above, RMS performs photometry and astrometry on each individual detection, to work out where it is and how bright it is. 
+
+The astrometry part is obvious: RMS maps the visible stars onto the theoretical starfield, and from this it can work out the meteor's trajectory. The mapping process starts with the platepar file, which includes lens distortion and imperfection, but RMS then adjusts the plate to take account of any small movements due to wind, animals, cooling or heating and so forth.  If there aren't enough stars, especially near the edges of the image, then the model is likely to be inaccurate and so RMS won't process images with less than 20 stars. 
+
+Photometry is used to measure the brightness of the meteor. From the plate, RMS knows the magnitudes of each star in the field of view. It works out their brightness as sum of the values of all the pixels covered by each star, minus the average background brightness. This gives it a graph of brightness vs magnitude for the stars. 
+The same sum is then done for the meteor, to give a brightness, and hence magnitude value. This is repeated for each individual frame containing the meteor, so we have a value for magnitude every 1/25th of a second. 
+ 
+If not enough stars are visible, then RMS won't attempt to process the event. This might seem picky but remember RMS is a *scientific* tool, aiming to generate data that is high quality. 
