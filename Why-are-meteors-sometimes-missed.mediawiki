@@ -30,7 +30,7 @@ Recalibrated with RMS on: 2022-08-14 04:52:32.173165 UTC
 Recalibrated with RMS on: 2022-08-14 04:52:32.173165 UTC
 Recalibrated with RMS on: 2022-08-14 04:52:32.173165 UTC
 </poem></blockquote>
-If you don't see at least some Recalibrated messages, then the platepar is bad. 
+If you don't see at least some Recalibrated messages and the sky was clear at least some of the night, then the platepar is bad. 
 
 ===Too Bright===
 RMS can have problems with super-bright events. For more about this, see [[Why are Fireballs Missed]]
