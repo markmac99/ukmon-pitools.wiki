@@ -4,9 +4,28 @@ Sometimes, you may see a meteor on the timelapse that doesn't appear in the RMS 
 RMS requires at least 20 stars to be detected in the field of view. This is so that it can perform astrometry (to work out where precisely the meteor is) and photometry (to work out how bright it was, compared to the stars). 
 
 ====How Can i Check?====
+Take a look at the log file using the unix "grep" and "more" commands:
+
+(vRMS) pi@uk001l:~/RMS_data/logs $ *grep stars log_UK001L_20220813_083131.519539.log | more* 
+2022/08/13 21:15:34-INFO-DetectStarsAndMeteors-line:89 - Detected stars: 21
+2022/08/13 21:15:34-DEBUG-DetectStarsAndMeteors-line:95 - More than 20 stars, detecting meteors...
+2022/08/13 21:15:45-INFO-DetectStarsAndMeteors-line:89 - Detected stars: 19
+2022/08/13 21:15:56-INFO-DetectStarsAndMeteors-line:89 - Detected stars: 20
+2022/08/13 21:15:56-DEBUG-DetectStarsAndMeteors-line:95 - More than 20 stars, detecting meteors...
+
+Its normal to see zero stars detected at dawn and dusk, but here you can see that at 21:15:45, RMS could only find 19 stars and so it did not search for meteors. 
 
 ===Bad Platepar===
 RMS needs to know where it is looking. The platepar is its starting point, but for each detection, RMS will adjust the platepar to take account of any small movements caused by wind, temperature, etc. However, RMS can only make small adjustments automatically. If the platepar is too wrong, then the process fails. 
+
+====How Can i Check?====
+Use the unix "grep" command to inspect the FTPdetect file:
+(vRMS) pi@uk001l:~/RMS_data/ArchivedFiles/UK001L_20220813_201026_178620 $ grep calib FTPdetectinfo_UK001L_20220813_201026_178620.txt
+Recalibrated with RMS on: 2022-08-14 04:52:32.173165 UTC
+Recalibrated with RMS on: 2022-08-14 04:52:32.173165 UTC
+Recalibrated with RMS on: 2022-08-14 04:52:32.173165 UTC
+
+If you don't see at least some Recalibrated messages, then the platepar is bad. 
 
 ===Too Bright===
 RMS can have problems with super-bright events. For more about this, see [[Why are Fireballs Missed]]
