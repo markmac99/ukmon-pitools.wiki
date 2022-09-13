@@ -94,6 +94,9 @@ On linux or MacOS you can use rsync in a similar way.
 This is a windows problem and not unique to RMS. Windows generally relies on legacy services called NetBIOS or WINS to identify servers on a network. These are insecure and unsupported by modern versions of Linux and though its possible to enable, it is not recommended. You should still be able to browse the shares on the Pi by typing \\yourpiname\RMS_data into the address bar in Windows Explorer. You may even find that after you do this, the machine becomes visible (temporarily) to Windows network. 
 
 =Image Quality and Problems=
+==How can i view the FF files / jpegs ?==
+The jpegs can be viewed with any image viewer, though personally i really like FastStone (https://www.faststone.org/). The website is klunky but the tool is great.
+The FF files are best viewed with a tool that was created specially for them, CMN_BinViewer. Because they're not normal FITS files, tools like FitsLiberator or Pixinsight will misunderstand them. More info on CMN_Binviewer can be found [https://github.com/markmac99/ukmon-pitools/wiki/Using-Binviewer | here]. 
 ==The videos / jpgs are very grainy. Is that right?==
 Yes. The system is designed for scientific data capture, and so image quality is discarded in favour of data quality. 
 ==My camera seems very dark?==
