@@ -74,7 +74,7 @@ NO. When a connection is made with Remote Desktop Connection aka RDC, it creates
 Absolutely. Just login with the username/password you set up, or if you're familiar with SSH keys, add your public key to the authorized_keys file in the pi user's .ssh folder. 
 
 ==why are there multiple remote access options?==
-Because RMS is used globally by teams who run outreach in observatories as well as amateurs, and some teams may already have say TeamViewer or VNC accounts, or use other solutions for other equipment. We want to provide as many options as possible.
+Because RMS is used globally by both amateurs and by teams who run outreach in observatories, we provide multiple options. Observatories may already have say TeamViewer or VNC accounts, or use other solutions for other equipment. 
 
 ==Can i get rid of unused ones?==
 You can remove Teamviewer, NoMachine and AnyDesk using <blockquote>sudo apt-get remove Teamviewer* anydesk* nomachine* </blockquote>
