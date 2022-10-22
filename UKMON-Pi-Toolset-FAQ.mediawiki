@@ -56,14 +56,14 @@ Yes, see this FAQ in the RMS section [[Reprocessing RMS Data]]. You might want t
 
 = Other Questions =
 ==My camera caught a meteor but it isn't in the Matches==
-Only about 20% of detections match with another station, so don't be too surprised if you find an event that isn't in the matches report. 
-
-There are lots of reasons for this, but the commonest by far is that the event really was seen by only one camera. Variations in local weather, cloud and sky conditions are the commonet reason but local obstructions to the field of view or temporary glitches such as car headlights shining into a camera, or a bird perching on it (seriously!) can also mean that what one camera sees, another misses.  
-
+Only about 20% of detections match with another station, so don't be too surprised if you find an event that isn't in the matches report. There are lots of reasons for this.
+===Genuine single-station detection===
+The commonest by far is that the event really was seen by only one camera. Variations in local weather, cloud and sky conditions are the commonet reason but local obstructions to the field of view or temporary glitches such as car headlights shining into a camera, or a bird perching on it (seriously!) can also mean that what one camera sees, another misses.  
+===Different meteors===
 Another reason why events might not match is that they might be different meteors at the same time. This is more common than you might think and we often see a single 10s clip containing two or even three meteors, especially during showers. Plus of course with 100+ cameras in the UK, its inevitable that we will have two unrelated meteors seen from say Cornwall and Glasgow at the same time. 
-
+===Calibration Problems===
 Another possibility is that RMS wasn't able to recalibrate the detection. Every morning, RMS reviews and recalibrates the astrometry and photometry of each individual detection from the previous night. If the recalibration fails - normally because not enough stars were visible - then that detection will be marked uncalibrated and excluded from the solver. 
-
+===Unsolvable===
 Finally, the data might not be solvable as some data issue excludes one or more cameras. For more information on this see [https://github.com/markmac99/ukmon-pitools/wiki/Trajectory-Solver-Failures here]
 
 After grouping detections with similar timestamps. the solver reviews all possible combinations to find the best solution that matches all the cameras, within a decent margin of error. Sometimes, due to the viewing angle, local obstructions, cloud passing through the image, distance, elevation etc, the data from a camera can't be made to fit with the others without creating too large an uncertainty in the result. 
