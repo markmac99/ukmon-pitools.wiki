@@ -5,21 +5,24 @@ RMS requires at least 20 stars to be detected in the field of view. This is so t
 
 ====How Can i Check?====
 Take a look at the log file using the unix "grep" and "more" commands:
-<blockquote>grep logfilename | more</blockquote>
+<blockquote>grep "stars:" logfilename | more</blockquote>
 For example
 <blockquote><poem>
 (vRMS) pi@uk001l:~/RMS_data/logs $ grep stars log_UK001L_20220813_083131.519539.log | more 
-2022/08/13 21:15:34-INFO-DetectStarsAndMeteors-line:89 - Detected stars: 21
-2022/08/13 21:15:34-DEBUG-DetectStarsAndMeteors-line:95 - More than 20 stars, detecting meteors...
-2022/08/13 21:15:45-INFO-DetectStarsAndMeteors-line:89 - Detected stars: 19
-2022/08/13 21:15:56-INFO-DetectStarsAndMeteors-line:89 - Detected stars: 20
-2022/08/13 21:15:56-DEBUG-DetectStarsAndMeteors-line:95 - More than 20 stars, detecting meteors...
+2022/10/21 21:39:04-INFO-DetectStarsAndMeteors-line:89 - Detected stars: 7
+2022/10/21 21:39:14-INFO-DetectStarsAndMeteors-line:89 - Detected stars: 7
+2022/10/21 21:39:26-INFO-DetectStarsAndMeteors-line:89 - Detected stars: 9
+2022/10/21 21:39:36-INFO-DetectStarsAndMeteors-line:89 - Detected stars: 14
+2022/10/21 21:39:47-INFO-DetectStarsAndMeteors-line:89 - Detected stars: 13
+2022/10/21 21:39:57-INFO-DetectStarsAndMeteors-line:89 - Detected stars: 20
+2022/10/21 21:40:08-INFO-DetectStarsAndMeteors-line:89 - Detected stars: 23
+2022/10/21 21:40:18-INFO-DetectStarsAndMeteors-line:89 - Detected stars: 28
 </poem></blockquote>
 
-Its normal to see zero stars detected at dawn and dusk, but here you can see that at 21:15:45, RMS could only find 19 stars and so it did not search for meteors. 
+Its normal to see zero stars detected at dawn and dusk, but here you can see that before 21:39:57, RMS could only find 14 stars or fewer and so it would not be able to search for meteors. 
 
 ===Bad Platepar===
-RMS needs to know where it is looking. The platepar is its starting point, but for each detection, RMS will adjust the platepar to take account of any small movements caused by wind, temperature, etc. However, RMS can only make small adjustments automatically. If the platepar is too wrong, then the process fails. 
+RMS needs to know where it is looking. The platepar is its starting point, but for each detection RMS will adjust the platepar to take account of any small movements caused by wind, temperature, etc. However, RMS can only make small adjustments automatically. If the platepar is too wrong, then the process fails. 
 
 ====How Can i Check?====
 Use the unix "grep" command to inspect the FTPdetect file:
@@ -40,7 +43,7 @@ As noted above, RMS performs photometry and astrometry on each individual detect
 
 The astrometry part is obvious: RMS maps the visible stars onto the theoretical starfield, and from this it can work out the meteor's trajectory. The mapping process starts with the platepar file, but has to adjust the plate take account of any small movements due to wind, animals, cooling or heating and so forth.  
 
-If there aren't enough stars, especially near the edges of the image, then RMS can't perform this automatic adjustment.  
+If there aren't enough stars, especially near the edges of the image, then RMS can't perform this automatic adjustment.  RMS produces an image each night that shows you how well this fit was done. Look for a an image whose name ends in "calib_report_astrometry.jpg". 
 
 Photometry is used to measure the brightness of the meteor. From the plate, RMS knows the magnitudes of each star in the field of view. It works out their brightness as sum of the values of all the pixels covered by each star, minus the average background brightness. This gives it a graph of brightness vs magnitude for the stars. 
 
