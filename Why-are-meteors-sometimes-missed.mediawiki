@@ -1,4 +1,4 @@
-Sometimes, you may see a meteor on the timelapse that doesn't appear in the RMS data file. Why is that?
+Sometimes, you may see a meteor on the timelapse that doesn't appear in the RMS data file. Or a meteor may be detected but not matched with other cameras. Why is that?
 
 ===Not Enough Stars===
 RMS requires at least 20 stars to be detected in the field of view. This is so that it can perform astrometry (to work out where precisely the meteor is) and photometry (to work out how bright it was, compared to the stars). 
@@ -19,7 +19,7 @@ For example
 2022/10/21 21:40:18-INFO-DetectStarsAndMeteors-line:89 - Detected stars: 28
 </poem></blockquote>
 
-Its normal to see zero stars detected at dawn and dusk, but here you can see that before 21:39:57, RMS could only find 14 stars or fewer and so it would not be able to search for meteors. 
+Its normal to see few stars detected at dawn and dusk, but here you can see that before 21:39:57, RMS could only find 14 stars or fewer and so it would not be able to search for meteors. 
 
 ===Bad Platepar===
 RMS needs to know where it is looking. The platepar is its starting point, but for each detection RMS will adjust the platepar to take account of any small movements caused by wind, temperature, etc. However, RMS can only make small adjustments automatically. If the platepar is too wrong, then the process fails. 
@@ -43,14 +43,14 @@ RMS can have problems with super-bright events. For more about this, see [[Why a
 ==Why does RMS Need 20 Stars?==
 As noted above, RMS performs photometry and astrometry on each individual detection, to work out where it is and how bright it is. 
 
-The astrometry part is obvious: RMS maps the visible stars onto the theoretical starfield, and from this it can work out the meteor's trajectory. The mapping process starts with the platepar file, but has to adjust the plate take account of any small movements due to wind, animals, cooling or heating and so forth.  
+First RMS maps the visible stars onto the theoretical starfield, and from this it can work out the meteor's trajectory. The mapping process starts with the platepar file, but has to adjust the plate take account of any small movements due to wind, animals, cooling or heating and so forth.  
 
-If there aren't enough stars, especially near the edges of the image, then RMS can't perform this automatic adjustment.  RMS produces an image each night that shows you how well this fit was done. Look for a an image whose name ends in "calib_report_astrometry.jpg". 
+If there aren't enough stars, especially near the edges of the image, then RMS can't perform this automatic adjustment. To help you, RMS produces an image each night that shows you how well this fit was done. Look for a an image whose name ends in "calib_report_astrometry.jpg". 
 
 Photometry is used to measure the brightness of the meteor. From the plate, RMS knows the magnitudes of each star in the field of view. It works out their brightness as sum of the values of all the pixels covered by each star, minus the average background brightness. This gives it a graph of brightness vs magnitude for the stars. 
 
 The same sum is then done for the meteor in each frame where its visible. The value is plotted on the same graph, and we can then read off the magnitude. 
 
-If not enough stars are visible, then RMS can't get a good estimate of brightness or position. This might seem picky but remember RMS is a *scientific* tool, aiming to generate data that is high quality. So for example if a reference star happened to pass behind thin cloud at the wrong time, you'd overestimate the meteor magnitude. By taking an average versus 20 or more stars, you reduce the error bars. 
+If not enough stars are visible, then RMS can't get a good estimate of brightness or position. This might seem picky but remember RMS is a *scientific* tool, aiming to generate data that is high quality. So for example if a reference star happened to pass behind thin cloud at the wrong time, you'd overestimate the meteor magnitude. By plotting a graph of 20 or more stars, you reduce the error bars. 
 
 [[ https://github.com/markmac99/ukmon-pitools/wiki/images/bad-platepars.jpg ]]
