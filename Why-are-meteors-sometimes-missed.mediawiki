@@ -25,7 +25,9 @@ Its normal to see zero stars detected at dawn and dusk, but here you can see tha
 RMS needs to know where it is looking. The platepar is its starting point, but for each detection RMS will adjust the platepar to take account of any small movements caused by wind, temperature, etc. However, RMS can only make small adjustments automatically. If the platepar is too wrong, then the process fails. 
 
 ====How Can i Check?====
-Use the unix "grep" command to inspect the FTPdetect file:
+Look for a an image whose name ends in "calib_report_astrometry.jpg". This shows how well your camera is calibrated. On a typical night, the image should show a random scatter of yellow circles, each with a small stick pointing randomly. If all the sticks point in one direction, or form a pattern, or all point radially, and if the sticks are long, then calibration is bad and should be redone. 
+
+You can also use the unix "grep" command to inspect the FTPdetect file:
 <blockquote>grep calib ftpdetectfile</blockquote>
 <blockquote><poem>
 (vRMS) pi@uk001l:~/RMS_data/ArchivedFiles/UK001L_20220813_201026_178620 $ grep calib FTPdetectinfo_UK001L_20220813_201026_178620.txt
