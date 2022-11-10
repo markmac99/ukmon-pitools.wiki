@@ -25,9 +25,7 @@ Its normal to see few stars detected at dawn and dusk, but here you can see that
 
 
 ===Bad Platepar===
-RMS needs to know where it is looking. The platepar is its starting point, but for each detection RMS will adjust the platepar to take account of any small movements caused by wind, temperature, etc. However, 
-
-RMS can only make small adjustments automatically. If the platepar is too wrong, then the process fails. By the same token, if RMS can't match enough stars while recalibrating, then the process fails. 
+RMS needs to know where it is looking. The platepar is its starting point, but for each detection RMS will adjust the platepar to take account of any small movements caused by wind, temperature, etc. However, RMS can only automatically make _small_ adjustments. If the platepar is too wrong then the process fails. By the same token, if RMS can't match enough stars while recalibrating, then the process fails. 
 
 ====How Can i Check?====
 Look for a an image whose name ends in "calib_report_astrometry.jpg". This shows how well your camera is calibrated. On a typical night, the image should show a random scatter of yellow circles, each with a small stick pointing randomly. If all the sticks point in one direction, or form a pattern, or all point radially, and if the sticks are long, then calibration is bad and should be redone.  Examples of five bad and one good platepar are shown in the image below. 
