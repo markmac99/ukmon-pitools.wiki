@@ -49,6 +49,10 @@ RMS can have problems with super-bright events. For more about this, see [[Why a
 ===Uncalibrated===
 The solver that matches events can only use Calibrated data. If RMS has been unable to match the stars, the data will be marked as not recalibrated and will not feed the matching engine. 
 
+====How can I check?====
+Look at the Calibration report on the Archive website:
+https://archive.ukmeteornetwork.co.uk/reports/lastlog.html 
+
 ==Why does RMS Need 20 Stars?==
 As noted above, RMS performs photometry and astrometry on each individual detection, to work out where it is and how bright it is. 
 
