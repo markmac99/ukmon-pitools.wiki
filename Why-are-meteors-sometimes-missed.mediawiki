@@ -3,6 +3,8 @@ Sometimes, you may see a meteor on the timelapse that doesn't appear in the RMS 
 ===Not Enough Stars===
 RMS requires at least 20 stars to be detected in the field of view otherwise it will ignore the detection completely. This is so that it can perform astrometry (to work out where precisely the meteor is) and photometry (to work out how bright it was, compared to the stars). 
 
+Bright moonlight, cloud, haze, fog or poor focus can cause RMS to see too few stars. 
+
 ====How Can i Check?====
 Take a look at the log file using the unix "grep" and "more" commands:
 <blockquote>grep "stars:" logfilename | more</blockquote>
@@ -21,7 +23,6 @@ For example
 
 Its normal to see few stars detected at dawn and dusk, but here you can see that before 21:39:57, RMS could only find 14 stars or fewer and so it would not be able to search for meteors. 
 
-Other common reasons for "not enough stars" are bright Moonlight, haze, fog, cloud, terrestrial obstructions (leaves, smoke...) and camera out of focus.
 
 ===Bad Platepar===
 RMS needs to know where it is looking. The platepar is its starting point, but for each detection RMS will adjust the platepar to take account of any small movements caused by wind, temperature, etc. However, 
@@ -45,7 +46,7 @@ If you don't see at least some "true" messages and the sky was clear at least so
 ===Too Bright===
 RMS can have problems with super-bright events. For more about this, see [[Why are Fireballs Missed]]
 
-=== Uncalibrated ===
+===Uncalibrated===
 The solver that matches events can only use Calibrated data. If RMS has been unable to match the stars, the data will be marked as not recalibrated and will not feed the matching engine. 
 
 ==Why does RMS Need 20 Stars?==
