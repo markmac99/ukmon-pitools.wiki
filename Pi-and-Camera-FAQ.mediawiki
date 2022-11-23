@@ -38,12 +38,12 @@ No. The camera generates enough heat to keep the glass defogged even in Canada a
 ==should i power off the Pi during the day?==
 Generally no. The pi is most likely to fail during poweron and off, and switching the Pi off without properly shutting down the software can corrupt the SD card. It is possible to put the Pi into low-power mode then resume it via software as explained [https://raspberrypi.stackexchange.com/questions/23720/how-can-i-put-raspberrypi-to-shut-down-and-wake-up-later here], but its complicated and really not required. 
 
-==Should i power off the camera during the day?==
+==Should i power off or protect the camera during the day?==
 There's no need. The standard lens focal length is so short that the Sun's image is extremely small and the sensors are small enough to dissipate heat quickly. Some camera operators have had their cameras in full sun in desert locations for years without degradation and several UK operators have south-facing cameras. Also, the lenses do not have a power iris and so the sensor will still be exposed even if powered off. 
 If you have fitted a 16mm lens you may want to consider about building some sort of shield that dropped down during the day. It would be simpler though just to reorientate the camera! 
 
 ==Do I need a UPS ?==
-In general no its not essentiaial. However its a good idea if you live in an area where you experience power outages or there's a risk of other household members or visitors accidentally turning off the power (our cleaner likes to switch things off!).
+In general no its not essential. However its a good idea if you live in an area where you experience power outages or there's a risk of other household members or visitors accidentally turning off the power (our cleaner likes to switch things off!).
 ==Does the Pi really need a fan?==
 Definitely. During data capture the pi will get really hot and once CPU temperature exceeds 85C, the pi will slow down to protect itself. Data capture will be damaged leading to lost frames, double-imaging and unusable data. So you should fit a heatsink and fan, and keep the Pi somewhere that the ambient temperature won't get high. 
 ==Is it ok to keep the Pi in a loft or shed?==
