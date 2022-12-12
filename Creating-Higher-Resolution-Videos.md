@@ -9,6 +9,7 @@ Its possible to create a video from this using the utility FRbinViewer, as follo
 python -m Utils.FRbinViewer -e -x -f mp4 /path/to/FR-and-FF/files -c ~/source/RMS/.config
 </code>
 
+
 eg if you copied the files to /tmp/myfireball, then run this command
 
 <code> 
