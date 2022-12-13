@@ -1,3 +1,4 @@
+
 # Hardware
 ## What Pi and camera do i need?
 Minimum recommended spec is Pi4b with 2GB memory. More memory is better. 
