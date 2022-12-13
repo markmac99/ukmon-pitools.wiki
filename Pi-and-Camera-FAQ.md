@@ -7,8 +7,8 @@
   - [Can I use a USB version of the IMX291 or IMX307?](#can-i-use-a-usb-version-of-the-imx291-or-imx307)
   - [What about {camera X i found on eBay} ?](#what-about-camera-x-i-found-on-ebay-)
 - [Updates](#updates)
-  - [Should I update RMS regularly](#should-i-update-rms-regularly)
-  - [Should I update the operating system regularly](#should-i-update-the-operating-system-regularly)
+  - [Should I update RMS regularly?](#should-i-update-rms-regularly)
+  - [Should I update the operating system regularly?](#should-i-update-the-operating-system-regularly)
 - [Power and Location](#power-and-location)
   - [Can i put the Pi in the camera housing?](#can-i-put-the-pi-in-the-camera-housing)
   - [Do i need heating in the enclosure?](#do-i-need-heating-in-the-enclosure)
@@ -72,10 +72,10 @@ Generally no. The USB versions of lack the fine control that the IP versions hav
 Maybe. Can you set the camera in fixed-frame-rate of at least 25fps, H.264 or H.265 video mode, manual gain, manual brightness, disable noise reduction? Is the camera able to pick up mag 6 stars at 25 fps? 
 
 # Updates
-## Should I update RMS regularly
+## Should I update RMS regularly?
 Normally not needed. Unless you've 'hacked' your installation, RMS automatically updates itself each morning when it starts up. If for some reason you've disabled this, then you will need to manually run the script in a terminal window:<blockquote> Scripts/RMS_Update.sh</blockquote> After running an update you should reboot the Pi. <blockquote> sudo reboot </blockquote>
  
-## Should I update the operating system regularly
+## Should I update the operating system regularly?
 Yes. Unlike windows, the Pi does not force patches and updates on you. However you should definitely periodically check and apply any patches. To do this open a terminal window and type: <blockquote>sudo apt-get update && sudo apt-get upgrade</blockquote> You'll get a list of updates, press Y to continue. We recommend doing this monthly, otherwise the list of updates can become huge, and you may experience stability problems. 
 After running an update you should reboot the Pi. <blockquote> sudo reboot </blockquote>
 
