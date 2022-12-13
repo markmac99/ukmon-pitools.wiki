@@ -18,8 +18,8 @@ Generally no. The USB versions of lack the fine control that the IP versions hav
 ==What about {camera X i found on eBay} ? ==
 Maybe. Can you set the camera in fixed-frame-rate of at least 25fps, H.264 or H.265 video mode, manual gain, manual brightness, disable noise reduction? Is the camera able to pick up mag 6 stars at 25 fps? 
 
-= Updates =
-== Should I update RMS regularly? ==
+=Updates=
+==Should I update RMS regularly?==
 Normally not needed. Unless you've 'hacked' your installation, RMS automatically updates itself each morning when it starts up. If for some reason you've disabled this, then you will need to manually run the script in a terminal window:<blockquote> Scripts/RMS_Update.sh</blockquote> After running an update you should reboot the Pi. <blockquote> sudo reboot </blockquote>
  
 == Should I update the operating system regularly? ==
