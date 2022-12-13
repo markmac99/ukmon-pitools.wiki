@@ -26,8 +26,6 @@ Normally not needed. Unless you've 'hacked' your installation, RMS automatically
 Yes. Unlike windows, the Pi does not force patches and updates on you. However you should definitely periodically check and apply any patches. To do this open a terminal window and type: <blockquote>sudo apt-get update && sudo apt-get upgrade</blockquote> You'll get a list of updates, press Y to continue. We recommend doing this monthly, otherwise the list of updates can become huge, and you may experience stability problems. 
 After running an update you should reboot the Pi. <blockquote> sudo reboot </blockquote>
 
-
-
 =Power and Location=
 ==Can i put the Pi in the camera housing?==
 No. The Pi creates a LOT of heat when running and will overheat in the small space of an enclosure. it will also create air currents in the camera housing which will cause the image to wobble. The Pi also has several LEDs that will create false detections. Finally, you need to be able to get to the Pi to maintain it without disturbing the camera. You may even need to connect a keyboard and monitor which will be pretty tricky on top of a ladder or hanging off the roof. Even changing SD card will be tricky atop a ladder. 
