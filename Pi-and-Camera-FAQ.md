@@ -1,33 +1,33 @@
-=Hardware=
-==What Pi and camera do i need?==
+# Hardware
+## What Pi and camera do i need?
 Minimum recommended spec is Pi4b with 2GB memory. More memory is better. 
 Current camera recommendations are the barebones IMX291 or IMX307 IP cameras, with a 4mm lens. 
 
-==How do i build and configure a camera?==
+## How do i build and configure a camera? 
 Follow [https://globalmeteornetwork.org/wiki/index.php?title=Build_A_Camera these instructions] on the GMN Wiki. 
 
-==Can i use the Pi HQ Camera?==
+## Can i use the Pi HQ Camera?
 No. Testing has shown that the camera isn't sensitive enough. Meteor detection requires a camera that can be set in a fixed framerate of at least 25fps in extremely low light conditions. The camera must also be capable of being set at a fixed gain and brightness otherwise magnitude calculations won't be possible, with no on-camera noise reduction or stacking which will 'optimise out' meteors. 
 
-==Can i use an astronomical camera?==
+## Can i use an astronomical camera?
 No. Astronomical  cameras are optimised for long-exposure and generally can't be set to a fixed-frame rate. 
 
-==Can I use a USB version of the IMX291 or IMX307?==
+## Can I use a USB version of the IMX291 or IMX307?
 Generally no. The USB versions of lack the fine control that the IP versions have.
 
-==What about {camera X i found on eBay} ?==
+## What about {camera X i found on eBay} ?
 Maybe. Can you set the camera in fixed-frame-rate of at least 25fps, H.264 or H.265 video mode, manual gain, manual brightness, disable noise reduction? Is the camera able to pick up mag 6 stars at 25 fps? 
 
-=Updates=
-==Should I update RMS regularly==
+# Updates
+## Should I update RMS regularly
 Normally not needed. Unless you've 'hacked' your installation, RMS automatically updates itself each morning when it starts up. If for some reason you've disabled this, then you will need to manually run the script in a terminal window:<blockquote> Scripts/RMS_Update.sh</blockquote> After running an update you should reboot the Pi. <blockquote> sudo reboot </blockquote>
  
-==Should I update the operating system regularly==
+## Should I update the operating system regularly
 Yes. Unlike windows, the Pi does not force patches and updates on you. However you should definitely periodically check and apply any patches. To do this open a terminal window and type: <blockquote>sudo apt-get update && sudo apt-get upgrade</blockquote> You'll get a list of updates, press Y to continue. We recommend doing this monthly, otherwise the list of updates can become huge, and you may experience stability problems. 
 After running an update you should reboot the Pi. <blockquote> sudo reboot </blockquote>
 
-=Power and Location=
-==Can i put the Pi in the camera housing?==
+# Power and Location
+## Can i put the Pi in the camera housing?
 No. The Pi creates a LOT of heat when running and will overheat in the small space of an enclosure. it will also create air currents in the camera housing which will cause the image to wobble. The Pi also has several LEDs that will create false detections. Finally, you need to be able to get to the Pi to maintain it without disturbing the camera. You may even need to connect a keyboard and monitor which will be pretty tricky on top of a ladder or hanging off the roof. Even changing SD card will be tricky atop a ladder. 
 
 ==Do i need heating in the enclosure?==
