@@ -103,7 +103,9 @@ Definitely. During data capture the pi will get really hot and once CPU temperat
 As above, no! Lofts are are hot and dusty and the Pi won't like that. If you do need to keep it there you'll need to regularly check it for dust, insects and fan function. A shed should be ok as long as it is dry and animals or insects can't get into the Pi's case. A spider or mouse nest would be bad. A greenhouse would be bad for the same reason as a loft. 
 
 ## The Screen is blank / The Pi seems dead
-When not in use the Pi's screensaver will kick in so the first thing to do is to plug a keyboard and mouse in and strike a few keys/move the mouse (you may need to do both). 
+Firstly if you're using a Pi4, make sure you have the HDMI cable plugged into the port nearest to the power port. The other port is not enabled during boot and so the Pi can appear dead!
+
+Secondly when not in use the Pi's screensaver will kick in so you should plug a keyboard and mouse in and strike a few keys/move the mouse (you may need to do both). 
 
 If the Pi still doesn't respond, check that its alive by pinging it from another computer on your network:<blockquote>ping {ip-address-of-pi}</blockquote> Also try unplugging and reattaching the monitor. 
 
