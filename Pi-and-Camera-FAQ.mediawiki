@@ -28,7 +28,7 @@ After running an update you should reboot the Pi. <blockquote> sudo reboot </blo
 
 
 
-=Power and Location =
+=Power and Location=
 ==Can i put the Pi in the camera housing?==
 No. The Pi creates a LOT of heat when running and will overheat in the small space of an enclosure. it will also create air currents in the camera housing which will cause the image to wobble. The Pi also has several LEDs that will create false detections. Finally, you need to be able to get to the Pi to maintain it without disturbing the camera. You may even need to connect a keyboard and monitor which will be pretty tricky on top of a ladder or hanging off the roof. Even changing SD card will be tricky atop a ladder. 
 
@@ -67,10 +67,10 @@ If the Pi doesn't reboot then I'm afraid the card is likely corrupt and will nee
 The pi comes with a free license for VNC so all you need on your PC is a Vnc Viewer, which is also free (from [https://www.realvnc.com/en/connect/download/viewer/ here]). 
 You can also use Anydesk or Teamviewer or Nomachine, if you prefer these technologies.  All these solutions connect to the desktop session on the Pi so you can see and interact with the system. 
 
-==Can i use Microsoft RDC ? ==
+==Can i use Microsoft RDC ?==
 NO. When a connection is made with Remote Desktop Connection aka RDC, it creates a duplicate desktop session on the Pi which will start a second copy of RMS and all the supporting tools. This will interfere with proper operation of the system, and will double the amount of processing and data thats captured. The same applies to 3rd party apps that use RDC to connect. 
 
-==Can i connect with ssh / putty? ==
+==Can i connect with ssh / putty?==
 Absolutely. Just login with the username/password you set up, or if you're familiar with SSH keys, add your public key to the authorized_keys file in the pi user's .ssh folder. 
 
 ==why are there multiple remote access options?==
@@ -117,7 +117,7 @@ The data analysis we run on the server removes these but if you want to generate
 See [https://globalmeteornetwork.org/wiki/index.php?title=Main_Page#Viewing_the_data this] section of the GMN wiki for why that might not actually be true. 
 TLDR: although the files are FITS images, they're not standard astronomical mono or even RGB images and some astronomical imaging software display them in an unexpected orientation. Remember, there's no up or down in space, so for space images its an arbitrary decision whether (0,0) is at the top left, bottom left or even a different corner. 
 
-== The pi keeps losing network connection ==
+==The pi keeps losing network connection==
 This is most likely a powersaving issue. The Pi can be set to switch off the network if not in active use all the time. This seems a great idea, but actually its a terrible one because it means you can't connect to it! Unfortunately the good folk who manage the operating system keep changing their minds and so periodically, powersaving gets re-enabled by an update. To disable it do the following:  
 <pre>
 edit /etc/rc.local and add 
@@ -154,9 +154,9 @@ Also try using a different network cable, if possible. Water can get into the ca
 If the camera comes to life when you plug in a 12v supply, then it is most likely the PoE adapters.  if it comes to life when you swap network cables, its a network cable fault. If neither helps, it could be a fault inside the camera cable. 
 
 =Monitoring the System =
-== is it ok to run RMS_ShowLivestream.sh at night ? ==
+==is it ok to run RMS_ShowLivestream.sh at night ?==
 No. During data capture the Pi and camera are REALLY busy. Connecting with ShowLiveStream will slow down both Pi and Camera and damage the output. You should really only connect this way during the day. 
-== Is it ok to use CMS or VLC at night ==
+==Is it ok to use CMS or VLC at night==
 If run from elsewhere on your network, CMS and VLC are less disruptive so its ok to use them to check things, but its still not recommended to run them for long periods during data capture as it can use network bandwidth, causing lags in data capture. 
 ==The disk is nearly full, do i need to clear it out?==
 No. RMS automatically deletes the oldest data at the beginning of each evening to make sure it has enough space. Because of this, there are usually only a few days of data in the CapturedFiles folder (where the entire night's data is put), though you may have a few months of data in ArchivedFiles. 
