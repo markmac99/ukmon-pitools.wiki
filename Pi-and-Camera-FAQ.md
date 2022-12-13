@@ -15,6 +15,7 @@
   - [should i power off the Pi during the day?](#should-i-power-off-the-pi-during-the-day)
   - [Should i power off or protect the camera during the day?](#should-i-power-off-or-protect-the-camera-during-the-day)
   - [Do I need a UPS ?](#do-i-need-a-ups-)
+  - [Does the Pi really need a fan?](#does-the-pi-really-need-a-fan)
   - [Is it ok to keep the Pi in a loft or shed?](#is-it-ok-to-keep-the-pi-in-a-loft-or-shed)
   - [The Screen is blank / The Pi seems dead](#the-screen-is-blank--the-pi-seems-dead)
 - [Remote Access](#remote-access)
@@ -48,7 +49,8 @@
   - [My card died, how do i restore it?](#my-card-died-how-do-i-restore-it)
 - [Miscellaneous](#miscellaneous)
   - [whats this system performance tool on the Pi4?](#whats-this-system-performance-tool-on-the-pi4)
-  - [ow to switch from gstreamer to ffmpeg pipeline](#ow-to-switch-from-gstreamer-to-ffmpeg-pipeline)
+  - [How to switch from gstreamer to ffmpeg pipeline](#how-to-switch-from-gstreamer-to-ffmpeg-pipeline)
+    - [How to check my pipeline](#how-to-check-my-pipeline)
     - [Steps to Undertake to Upgrade](#steps-to-undertake-to-upgrade)
 
 # Hardware
@@ -95,7 +97,7 @@ If you have fitted a 16mm lens you may want to consider about building some sort
 
 ## Do I need a UPS ?
 In general no its not essential. However its a good idea if you live in an area where you experience power outages or there's a risk of other household members or visitors accidentally turning off the power (our cleaner likes to switch things off!).
-==Does the Pi really need a fan?==
+## Does the Pi really need a fan?
 Definitely. During data capture the pi will get really hot and once CPU temperature exceeds 85C, the pi will slow down to protect itself. Data capture will be damaged leading to lost frames, double-imaging and unusable data. So you should fit a heatsink and fan, and keep the Pi somewhere that the ambient temperature won't get high. 
 ## Is it ok to keep the Pi in a loft or shed?
 As above, no! Lofts are are hot and dusty and the Pi won't like that. If you do need to keep it there you'll need to regularly check it for dust, insects and fan function. A shed should be ok as long as it is dry and animals or insects can't get into the Pi's case. A spider or mouse nest would be bad. A greenhouse would be bad for the same reason as a loft. 
@@ -248,9 +250,9 @@ This will recover your key files and re-enable connections to GMN and UKMON.
 ## whats this system performance tool on the Pi4?
 3) This onscreen display is a tool called "conky" which isn't strictly part of RMS, its just a handy tool Denis added to the build. It is configured via a config file ~/.conkyrc, and i believe you can tweak what it displays but its left as an exercise for the user to read the manual.
 
-## ow to switch from gstreamer to ffmpeg pipeline
+## How to switch from gstreamer to ffmpeg pipeline
 NB: This is only applicable to a Pi4 if you built/bought it before June 2021. The current RMS build for Pi4 uses this pipeline as standard, and ffmpeg cannot be used on a Pi3. 
-===How to check my pipeline===
+### How to check my pipeline
 Check the device line in the RMS config file. If it looks something like this:
 <blockquote>device: rtspsrc location=rtsp://192.168.1.21:554/user=admin&password=&channel=1&stream=0.sdp ! rtpjitterbuffer
  ! rtph264depay ! queue ! h264parse ! omxh264dec ! queue ! videoconvert ! appsink sync=1 ; device id</blockquote>
