@@ -16,3 +16,5 @@ eg if you copied the files to /tmp/myfireball, then run this command
 <code> 
 python -m Utils.FRbinViewer -e -x -f mp4 /tmp/myfireball -c ~/source/RMS/.config
 </code>
+
+Note: if you're not running this on the Pi, you'll need to copy the .config file from the Pi into the same folder, and update the command appropriately. 
