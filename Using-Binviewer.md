@@ -24,7 +24,7 @@ Once you've become familiar with the app, you can try your hand at "Confirming" 
 
 * Then select Start from the same menu. You will now step through each detection, being given a chance to confirm or reject it. 
  
-* red edge-markers will appear on top and left of the image, indicating where the detection is. Don't be fooled by aircraft in the same frame, look for the edge markers. you can see these pointing to the meteor in the image below. 
+* red edge-markers will appear on top and left of the image, indicating where the detection is. Don't be fooled by aircraft in the same frame, look for the edge markers. 
 * If your screen is wide enough, you will also see a small floating window showing a closeup of the detection. 
 * To confirm a detection press '''Enter''' (on Windows you can use the numeric keypad enter key). The entry will turn green.
 * To reject a detection press '''Del''' (again on Windows you can use the numeric keypad). The entry will turn red. 
@@ -39,5 +39,5 @@ to have frozen, so wait a few minutes.
 Once you've confirmed you can use RMS utilities to for example stack the data, rerun shower associations, create MP4s etc. See [this](https://github.com/markmac99/ukmon-pitools/wiki/RMS-Data-Files#Other_files_you_can_create) FAQ for more information about using the utilities. 
 
 # The Binviewer Application 
-![](/images/binviewer.jpg)
+![](images/binviewer.jpg)
  
