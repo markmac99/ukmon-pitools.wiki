@@ -1,13 +1,13 @@
-= What is it? =
+# What is it?
 CMN_Binviewer is a tool that was developed by the Croatian Meteor Network (CMN) to allow camera operators to manually check through data. 
 It is preinstalled on the Pi, but its quite slow to run and should never be used at night as it will impact data capture. 
 
-= Installation =
-The easiest way to use it is to install it on your PC, Linux PC or Mac. There is a Windows package available [https://github.com/CroatianMeteorNetwork/cmn_binviewer/releases here]. For MacOS or Linux, you'll need to install the Python source from [https://github.com/CroatianMeteorNetwork/cmn_binviewer/blob/master/README.md here].
+# Installation 
+The easiest way to use it is to install it on your PC, Linux PC or Mac. There is a Windows package available [here](https://github.com/CroatianMeteorNetwork/cmn_binviewer/releases). For MacOS or Linux, you'll need to install the Python source from [here](https://github.com/CroatianMeteorNetwork/cmn_binviewer/blob/master/README.md).
 
-You will also need to copy the ArchivedFiles folders to your PC or Mac, as explained [https://github.com/markmac99/ukmon-pitools/wiki/Pi-and-Camera-FAQ#How_can_i_copy_data_from_the_Pi here].
+You will also need to copy the ArchivedFiles folders to your PC or Mac, as explained [here](https://github.com/markmac99/ukmon-pitools/wiki/Pi-and-Camera-FAQ#How_can_i_copy_data_from_the_Pi).
 
-=Basic Usage=
+# Basic Usage
 Once installed, the programme is fairly easy to use. You can use it on any folder containing FF files and the corresponding FTP file, but normally you'll be using it on a folder in the ArchivedFiles area, which contains the images that RMS categorised as probable meteors.
 
 From the File menu select a folder containing FF files that you want to examine The file-dialog will appear empty, but once you click Select the data will be loaded into the app on the left side. 
@@ -31,8 +31,8 @@ Then select Start from the same menu. You will now step through each detection, 
 Binviewer will automatically move to the next detection after you make a choice, however you can use the mouse or arrow keys to go back and re-confirm if you think you made a mistake. 
 
 =Whats next ?=
-Once you've confirmed or rejected everything Binviewer will copy the confirmed data into a new folder ConfirmedFiles, along with a few other files. You can then use RMS utilities to for example stack the data, rerun shower associations, create MP4s etc. See [https://github.com/markmac99/ukmon-pitools/wiki/RMS-Data-Files#Other_files_you_can_create this] FAQ for more information about using the utilities. 
+Once you've confirmed or rejected everything Binviewer will copy the confirmed data into a new folder ConfirmedFiles, along with a few other files. You can then use RMS utilities to for example stack the data, rerun shower associations, create MP4s etc. See [this](https://github.com/markmac99/ukmon-pitools/wiki/RMS-Data-Files#Other_files_you_can_create) FAQ for more information about using the utilities. 
 
-= The Binviewer Application = 
-[[/images/binviewer.jpg]]
+# The Binviewer Application 
+![](/images/binviewer.jpg)
  
