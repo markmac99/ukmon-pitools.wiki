@@ -16,12 +16,14 @@ Now you'll be able to go through the list viewing each file. Depending on your s
 
 On the right (in horizontal mode) you will see buttons to save images as Jpg or Bmp, or to create an animated Gif of the data. By default, all 255 frames in each image are exported. To restrict the export to just the frames with an event in, select Detected at the top left. You can set the video framerate by adjusting the number in the FPS box. 
 
-=Confirming or Rejecting detections=
+# Confirming or Rejecting detections
 Once you've become familiar with the app, you can try your hand at "Confirming" events. 
 
-First select the folder in ArchivedFiles corresponding to the date you want to review. 
-Now from the Confirmation menu, make sure that Edge Markers, Meteor Guidelines and Detection Centred video are selected. 
-Then select Start from the same menu. You will now step through each detection, being given a chance to confirm or reject it. 
+* First select the folder in ArchivedFiles corresponding to the date you want to review. 
+* Now from the Confirmation menu, make sure that Edge Markers, Meteor Guidelines and Detection Centred video are selected. 
+
+* Then select Start from the same menu. You will now step through each detection, being given a chance to confirm or reject it. 
+ 
 * red edge-markers will appear on top and left of the image, indicating where the detection is. Don't be fooled by aircraft in the same frame, look for the edge markers. you can see these pointing to the meteor in the image below. 
 * If your screen is wide enough, you will also see a small floating window showing a closeup of the detection. 
 * To confirm a detection press '''Enter''' (on Windows you can use the numeric keypad enter key). The entry will turn green.
@@ -30,8 +32,11 @@ Then select Start from the same menu. You will now step through each detection, 
 
 Binviewer will automatically move to the next detection after you make a choice, however you can use the mouse or arrow keys to go back and re-confirm if you think you made a mistake. 
 
-=Whats next ?=
-Once you've confirmed or rejected everything Binviewer will copy the confirmed data into a new folder ConfirmedFiles, along with a few other files. You can then use RMS utilities to for example stack the data, rerun shower associations, create MP4s etc. See [this](https://github.com/markmac99/ukmon-pitools/wiki/RMS-Data-Files#Other_files_you_can_create) FAQ for more information about using the utilities. 
+Once you confirm the last image in the list, Binviewer will copy the confirmed images into the ConfirmedFiles folder. This may take a while, and the app may appear
+to have frozen, so wait a few minutes. 
+
+# Whats next ?
+Once you've confirmed you can use RMS utilities to for example stack the data, rerun shower associations, create MP4s etc. See [this](https://github.com/markmac99/ukmon-pitools/wiki/RMS-Data-Files#Other_files_you_can_create) FAQ for more information about using the utilities. 
 
 # The Binviewer Application 
 ![](/images/binviewer.jpg)
