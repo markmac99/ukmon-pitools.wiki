@@ -2,7 +2,7 @@ The trajectory solver we're using is pretty complex but for simplicity it can be
 
 The first part is an "intersecting planes" solution. 
 
-How does this work? Well, imagine you used your arm to trace the path of the meteor as seen from your location. Your arm sweeps across the surface of an imaginary plane that runs through the meteor's track and your shoulder. The software does the same from the viewpoint of each camera because meteors decelerate once they hit the atmosphere, and therefore their path curves, the software only uses the first few points of each detection. 
+How does this work? Well, imagine you used your arm to trace the path of the meteor as seen from your location. Your arm sweeps across the surface of an imaginary plane that runs through the meteor's track and your shoulder. The software does the same from the viewpoint of each camera though because meteors decelerate once they hit the atmosphere, and therefore their path curves, the software only uses the first few points of each detection. 
 
 Then the software tests if the planes intersect along a straight line. Of course, they won't intersect perfectly for all sorts of reasons, so to validate the answer, the software checks a couple of things. Firstly, are the start and end heights reasonable - above ground level, not travelling upwards, not starting beyond the orbit of the Moon, that sort of thing. Secondly, is the implied velocity sensible - meteors are moving between 10 and 80 km/s. This helps exclude aircraft, satellites etc as well as impossibly fast objects like the USS Enterpise or the Rocinante. 
 
