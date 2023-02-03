@@ -13,4 +13,6 @@
 * [[Why are Fireballs Missed]]
 * [https://markmcintyreastro.co.uk/advanced-meteor-analysis/ How to manually analyse a fireball]: link to a blog post explaining how to manually reduce fireball data from multiple stations.  
 * [[Why does the Orbit Solver sometimes fail]]?
+* [[Why we have duplicate orbits sometimes]]
+
 
