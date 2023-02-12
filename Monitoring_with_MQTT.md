@@ -6,6 +6,7 @@ If you are running OpenHAB, Home Assistant or a similar home automation software
 * MQ Broker. I run this on my OpenHAB machine.
 * MQ client on the Pi. 
 * A home automation system such as [OpenHAB](https://www.openhab.org/) or [Home Assistant](https://www.home-assistant.io/).
+* A tool for monitoring the Broker during testing. On Windows, you can use [MQTT Explorer](http://mqtt-explorer.com/). 
 
 ## Setting up an MQ Broker
 The broker recieves messages from the Pi and makes them available to your HA software. I run the broker on the HA server but you can use any machine on your home network that both the Pi and HA server can reach. 
@@ -37,8 +38,6 @@ pip install -r requirements.txt
 Edit the config file to set the RMSCFG entry to point to your RMS configuration file, and change the value of BROKER to the name of the machine hosting your MQ broker. 
 
 ## Test the Client and Broker
-On Windows, you can monitor the broker using [MQTT Explorer](http://mqtt-explorer.com/). 
-
 Test the installation by typing <code>python3 sendToMQTT.py test</code> which will send a test message to your broker under a topic *testing*. 
 
 Now test that real data can be sent by running *logPiStat.sh* and *logMeteorStats.sh*. A new topic *meteorcams* should appear with a child entry named after your camera. Expand this child and you should find entries for *cputemp*, *diskspace*, *detectioncount* and *meteorcount*. 
