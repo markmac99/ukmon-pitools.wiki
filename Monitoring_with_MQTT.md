@@ -81,6 +81,7 @@ Login to your OpenHAB GUI as Admin.
 * Select Number value, then scroll down to MQTT State Topic. 
 * Enter the full topic into this field eg *meteorcams/uk123456/meteorcount*. You can get the correct value from MQTT Explorer. 
 * Click Create. 
+* Repeat for each of the published topics and for each of your cameras. 
 
 #### Add an Item to the Channel
 * Open the MQTT Broker Thing, then select the Channel tab.
@@ -88,5 +89,6 @@ Login to your OpenHAB GUI as Admin.
 * Select Create a New Item
 * Fill in the details. Semantic class should be point, semantic property none.  
 * Click Link. 
+* Repeat for each channel. 
 
 You can now use this Item in a Widget. For example to display the value you could create a Label Card using this Item. If you set the Action on the card to Analyse, then clicking the card will display a graph of the  data. You can also configure the Card's trend line to display a background mini-graph.  
