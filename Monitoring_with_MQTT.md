@@ -16,9 +16,11 @@ I use [Mosquitto](https://mosquitto.org/download/) which is available for most L
 sudo apt-get install mosquitto
 </code>
 
-The only configuration change you may have to make is to set *allow_anonymous*  to true in */etc/mosquitto/mosquitto.conf*
+The only configuration change you may have to make is to add *allow_anonymous true* in */etc/mosquitto/mosquitto.conf*. I'm not sure this is necessary though, try without first.
 
-Mosquitto installs as a system service and after you've installed it, enable and then start it by typing 
+Mosquitto installs as a system service and should automatically start. You can check this by typing
+<code>sudo systemctl status mosquitto </code>
+ This should tell you that it is enabled and started. If not, then enable and start it by typing
 <code>
 sudo systemctl enable mosquitto && sudo systemctl start mosquitto 
 </code>
