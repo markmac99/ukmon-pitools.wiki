@@ -37,7 +37,7 @@ cd rms_mqtt
 pip install -r requirements.txt
 </pre>
 
-Edit the config file to set the RMSCFG entry to point to your RMS configuration file, and change the value of BROKER to the name of the machine hosting your MQ broker. 
+Edit *config.ini* and set the RMSCFG entry to point to your RMS configuration file, then change the value of BROKER to the name of the machine hosting your MQ broker. 
 
 ## Test the Client and Broker
 Test the installation by typing <code>python3 sendToMQTT.py test</code> which will send a test message to your broker under a topic *testing*. 
@@ -50,10 +50,17 @@ Assuming your Pi is set to reboot daily, add two cronjobs as shown here:
 */5 * * * * /home/pi/source/rms_mqtt/logPiStats.sh > /dev/null 2>&1  
 @reboot sleep 300 && /home/pi/source/rms_mqtt/logMeteorStats.sh > /dev/null 2>&1  
 </pre>
-This will send diskspace and temperature messages every five minutes, and will report a count of meteors and detections five minutes after each reboot.  The five minute delay is necessary to allow RMS to complete any update that it is performing.  If your Pi is not rebooting daily, you'll need to decide when is best to run the second job. Around 10am is probably safe, or you could perhaps monitor the RMS log for some keyword. This is [left as an exercise for the Reader](https://en.wikipedia.org/wiki/Proof_by_intimidation). 
+This will send diskspace and temperature messages every five minutes, and will report a count of meteors and detections five minutes after each reboot.  The five minute delay is necessary to allow RMS to complete any update that it is performing.  
+If your Pi is not rebooting daily, you'll need to decide when is best to run the second job - around 10am is probably safe. Or, you could perhaps monitor the RMS log for some keyword though this is [left as an exercise for the Reader](https://en.wikipedia.org/wiki/Proof_by_intimidation). 
 
 ## Updating the Client
-If refreshing the client from github, be sure to do <code>git stash && git pull && git stash apply</code> to preserve your changes to the config file.
+If refreshing the client from github, do the following: 
+<pre>
+git stash
+git pull
+git stash apply
+</pre> 
+This will preserve your changes to the config file.
 
 
 ## Setting up your Home Automation Software
