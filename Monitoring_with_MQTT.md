@@ -11,14 +11,14 @@ If you are running OpenHAB, Home Assistant or a similar home automation software
 ## Setting up an MQ Broker
 The broker recieves messages from the Pi and makes them available to your HA software. I run the broker on the HA server but you can use any machine on your home network that both the Pi and HA server can reach. 
 
-Install [Mosquitto](https://mosquitto.org/download/) which is available for most Linux and Windows distributions. If you're running on a Raspberry Pi or Linux, you can install it with 
+I use [Mosquitto](https://mosquitto.org/download/) which is available for most Linux and Windows distributions. If you're running on a Raspberry Pi or Linux, you can install it with 
 <code>
 sudo apt-get install mosquitto
 </code>
 
 The only configuration change you may have to make is to set *allow_anonymous*  to true in */etc/mosquitto/mosquitto.conf*
 
-Mosquitto installs as a system service and after you've installed it, start it by typing 
+Mosquitto installs as a system service and after you've installed it, enable and then start it by typing 
 <code>
 sudo systemctl enable mosquitto && sudo systemctl start mosquitto 
 </code>
@@ -40,7 +40,7 @@ Edit the config file to set the RMSCFG entry to point to your RMS configuration 
 ## Test the Client and Broker
 Test the installation by typing <code>python3 sendToMQTT.py test</code> which will send a test message to your broker under a topic *testing*. 
 
-Now test that real data can be sent by running *logPiStat.sh* and *logMeteorStats.sh*. A new topic *meteorcams* should appear with a child entry named after your camera. Expand this child and you should find entries for *cputemp*, *diskspace*, *detectioncount* and *meteorcount*. 
+Now test that real data can be sent by running *logPiStats.sh* and *logMeteorStats.sh*. A new topic *meteorcams* should appear with a child entry named after your camera. Expand this child and you should find entries for *cputemp*, *diskspace*, *detectioncount* and *meteorcount*. 
 
 ## Set Scheduled jobs
 Assuming your Pi is set to reboot daily, add two cronjobs as shown here: 
@@ -48,9 +48,10 @@ Assuming your Pi is set to reboot daily, add two cronjobs as shown here:
 */5 * * * * /home/pi/source/rms_mqtt/logPiStats.sh > /dev/null 2>&1  
 @reboot sleep 300 && /home/pi/source/rms_mqtt/logMeteorStats.sh > /dev/null 2>&1  
 </pre>
-This will send diskspace and temperature messages every 5 minutes, and will report a count of meteors and detections 5 minutes after rebooting. 
+This will send diskspace and temperature messages every five minutes, and will report a count of meteors and detections five minutes after each reboot.  The five minute delay is necessary to allow RMS to complete any update that it is performing.  If your Pi is not rebooting daily, you'll need to decide when is best to run the second job. Around 10am is probably safe, or you could perhaps monitor the RMS log for some keyword. This is [left as an exercise for the Reader](https://en.wikipedia.org/wiki/Proof_by_intimidation). 
 
-If your Pi is not rebooting daily, you'll need to decide when is best to run the second job. Around 10am is probably safe. 
+## Updating the Client
+If refreshing the client from github, be sure to do <code>git stash && git pull && git stash apply</code> to preserve your changes to the config file.
 
 
 ## Setting up your Home Automation Software
