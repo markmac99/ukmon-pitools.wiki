@@ -44,7 +44,7 @@
   - [Is it ok to use CMS or VLC at night](#is-it-ok-to-use-cms-or-vlc-at-night)
   - [The disk is nearly full, do i need to clear it out?](#the-disk-is-nearly-full-do-i-need-to-clear-it-out)
   - [Do i need to update RMS or the UKMon Tools?](#do-i-need-to-update-rms-or-the-ukmon-tools)
-  - [Monitoring with MQTT](Monitoring_with_MQTT.md)
+  - [Monitoring with MQTT](Monitoring_with_MQTT)
 - [Backing up and Restoring Config](#backing-up-and-restoring-config)
   - [Why do i need to back up?](#why-do-i-need-to-back-up)
   - [What files should I back up?](#what-files-should-i-back-up)
