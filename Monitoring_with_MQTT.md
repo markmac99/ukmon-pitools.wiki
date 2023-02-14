@@ -9,14 +9,15 @@ If you are running OpenHAB, Home Assistant or a similar home automation software
 * A tool for monitoring the Broker during testing. On Windows, you can use [MQTT Explorer](http://mqtt-explorer.com/). 
 
 ## Setting up an MQ Broker
-The broker recieves messages from the Pi and makes them available to your HA software. I run the broker on the HA server but you can use any machine on your home network that both the Pi and HA server can reach. 
+The broker recieves messages from the Pi and makes them available to your HA software. Some HA software comes with a broker preinstalled but if not, you can install one as explained here. I run the broker on the HA server but you can use any machine on your home network that both the Pi and HA server can reach. 
 
 I use [Mosquitto](https://mosquitto.org/download/) which is available for most Linux and Windows distributions. If you're running on a Raspberry Pi or Linux, you can install it with 
 <code>
 sudo apt-get install mosquitto
 </code>
 
-The only configuration change you may have to make is to add *allow_anonymous true* in */etc/mosquitto/mosquitto.conf*. I'm not sure this is necessary though, try without first.
+The only configuration change you may have to make is to add *allow_anonymous true* in */etc/mosquitto/mosquitto.conf*. You can also configure 
+Mosquitto to require a username and password if you wish. 
 
 Mosquitto installs as a system service and should automatically start. You can check this by typing
 <code>sudo systemctl status mosquitto </code>
@@ -37,7 +38,7 @@ cd rms_mqtt
 pip install -r requirements.txt
 </pre>
 
-Edit *config.ini* and set the RMSCFG entry to point to your RMS configuration file, then change the value of BROKER to the name of the machine hosting your MQ broker. 
+Edit *config.ini* and set the RMSCFG entry to point to your RMS configuration file, then change the value of BROKER to the name of the machine hosting your MQ broker.  If you've configured your broker to require a username/password, then supply them here, otherwise leave these lines unchanged. 
 
 ## Test the Client and Broker
 Test the installation by typing <code>python3 sendToMQTT.py test</code> which will send a test message to your broker under a topic *testing*. 
@@ -66,7 +67,7 @@ This will preserve your changes to the config file.
 ## Setting up your Home Automation Software
 Installing a Home Automation product is beyond the scope of this wiki but you'll find detailed instructions on the maker's websites. 
 
-I run OpenHAB on a Raspberry Pi. I can therefore explain how to configure this. Hopefully the instructions will be sufficient for users of other tools.
+I provide here instructions for two popular HA products, OpenHab and Home Automation. 
 
 ### Configuring OpenHAB 3.x
 Login to your OpenHAB GUI as Admin.
@@ -99,3 +100,41 @@ Login to your OpenHAB GUI as Admin.
 * Repeat for each channel. 
 
 You can now use this Item in a Widget. For example to display the value you could create a Label Card using this Item. If you set the Action on the card to Analyse, then clicking the card will display a graph of the  data. You can also configure the Card's trend line to display a background mini-graph.  
+
+### Configuring Home Automation
+Thanks to Stewart Doyle (stewart_m_doyle@hotmail.com) for this information. I only have instructions for adding by editing the config file - it may also be possible to add via the HA GUI - thats left as an exercise for the reader. 
+
+#### HA's broker
+HA seems to come with a broker preinstalled, but configured for a username/password. See note earlier about support for this. 
+
+#### Add Details to HA's configuration file
+Edit HA's configuration file, *configuration.yaml*, and add the following, replacgin *006V* with your camera ID. 
+<pre>
+mqtt:
+  sensor:
+    - name: meteorcams_0006V_pi4_cputemp_c
+      unique_id: uniqueid__pi4_cputemp_c
+      icon: mdi:thermometer
+      state_topic: "meteorcams/raspberrypi/cputemp"
+      value_template: "{{ value | round(1) }}"
+      unit_of_measurement: "°C"
+      device_class: temperature
+
+    - name: meteorcams_0006V_pi4_diskspace
+      unique_id: uniqueid__pi4_diskspace
+      icon: mdi:content-save
+      state_topic: "meteorcams/raspberrypi/diskspace"
+      unit_of_measurement: "%"
+
+    - name: meteorcams_0006V_detectioncount
+      unique_id: uniqueid__0006V_detectioncount
+      icon: mdi:smoke-detector-variant
+      state_topic: "meteorcams/uk006v/detectioncount"
+
+    - name: meteorcams_0006V_meteorcount
+      unique_id: uniqueid__0006V_meteorcount
+      icon: mdi:meteor
+      state_topic: "meteorcams/uk006v/meteorcount"      
+</pre>
+
+This should make the sensors available in Home Automation once data has been sent at least twice.  You can then replicate this for additional sensors for other cameras. 
