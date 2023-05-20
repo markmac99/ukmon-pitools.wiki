@@ -208,7 +208,7 @@ If you tried running ShowLiveStream but got some gobbledygook followed by
 Can't open video stream: rtsp://192.168.42.10:554/user=admin&password=&channel=1&stream=0.sdp
 Press any key to continue... 
 
-The error indicates that the camera isn't responding when the software tries to connect to it. Usually, this is a cable or power issue, though it could be that the SD card is corrupt.
+The error indicates that the camera isn't responding when the software tries to connect to it. Usually, this is a cable or power issue, though it could be that the SD card is corrupt or even that the camera is dead. 
 
 First confirm that the Pi can't talk to the camera: open a terminal window on the Pi and type "ping 192.168.42.10". If this returns no packets, then the Pi is unable to communicate with the camera. If it DOES return packets, then the SD card is corrupt. Backup your config and reflash the card. 
 
