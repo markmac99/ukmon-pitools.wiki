@@ -167,7 +167,7 @@ To change the hostname, run the raspi-config utility from the menu.
 ## How can i view the FF files / jpegs ?
 The jpegs can be viewed with any image viewer, though personally i really like FastStone [link](https://www.faststone.org/). The website is klunky but the tool is great.
 
-The FF files are best viewed with a tool that was created specially for them, CMN_BinViewer. Because they're not normal FITS files, tools like FitsLiberator or Pixinsight will misunderstand them. More info on CMN_Binviewer can be found [here](https://github.com/markmac99/ukmon-pitools/wiki/Using-Binviewer here). 
+The FF files are best viewed with a tool that was created specially for them, CMN_BinViewer. Because they're not normal FITS files, tools like FitsLiberator or Pixinsight will misunderstand them. More info on CMN_Binviewer can be found [here](https://github.com/markmac99/ukmon-pitools/wiki/Using-Binviewer). 
 
 ## The videos / jpgs are very grainy. Is that right?
 Yes. The system is designed for scientific data capture, and so image quality is discarded in favour of data quality. 
