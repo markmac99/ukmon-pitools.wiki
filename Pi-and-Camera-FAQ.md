@@ -181,7 +181,7 @@ There are three possible causes:
 * Pi is overheating. Check the fan and check its not dusty or in full sun or in a location with high ambient temperature.
 * You have a Pi4 with the old 'gstreamer' data capture routine. See [[Pi-and-Camera-FAQ#Advanced]] for advice.
 ## I have lots of moths/bats/aircraft, can i get rid of them?
-The data analysis we run on the server removes these but if you want to generate cleaner data for outreach or sharing you can use CMN_binViewer to eliminate bad data. See [[Using Binviewer | this]] FAQ for more details. 
+The data analysis we run on the server removes these but if you want to generate cleaner data for outreach or sharing you can use CMN_binViewer to eliminate bad data. See [this](https://github.com/markmac99/ukmon-pitools/wiki/Using-Binviewer) FAQ for more details. 
 
 ## The image is upside down!
 See [this](https://globalmeteornetwork.org/wiki/index.php?title=Main_Page#Viewing_the_data) section of the GMN wiki for why that might not actually be true. 
