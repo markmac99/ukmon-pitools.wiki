@@ -1,0 +1,28 @@
+# Backing up and Restoring Config
+##  Why do i need to back up?
+SD cards don't last forever, and if there's a power cut the card can even be corrupted. So its advisable to take a backup of a few key files.
+
+## What files should I back up?
+The following files should be backed up: 
+* platepar_cmn2010.cal, mask.bmp and the hidden .config file from /home/pi/source/RMS
+* the entire contents of the hidden folder /home/pi/.ssh. 
+* ukmon.ini from /home/pi/source/ukmon-pitools
+
+## Cant I Just Copy the Card?
+Not really, for three reasons:
+* Firstly, if the card is misbehaving, then a copy will contain the same damaged files and errors. 
+* Secondly, the expanded filesystem is at least 128GB in size. Cloning it will take many hours and require 150-300GB diskspace. 
+* Finally, and crucially, unfortunately SD card makers do not all agree what 1GB means. Some manufacturers use decimal megabytes (1GB = 1000 MB), others use binary Megs (1GB = 1024MB), or decimal Kb, or full decimal bytes (sometimes written GiB rather than GB) Weirdly, some cards are even just a few tens of bytes smaller than others, and quality control issues mean that sometimes, the same make of card may be a different size between batches because any bad blocks just get skipped. So its possible to have a 1GB card that is 999,999,999 bytes long. 
+
+## My card died, how do i restore it?
+* Download the latest UKMON-RMS image from [here](https://bit.ly/3DaFXqp).
+* Install this as normal, and go through the complete installation process for RMS but DO NOT send the key file to Denis Vida. 
+* Go through the ukmon-pitools installation procedure but do not send the keyfile to Mark McIntyre.
+* Restore the platepar mask and config file from your backup.
+* restore the ukmon.ini file from your backup. 
+* restore the contents of /home/pi/.ssh. 
+* Set permissions on the key files. To do this, open a terminal window and type
+<blockquote>chmod 0600 /home/pi/.ssh/id_rsa /home/pi/.ssh/ukmon</blockquote>
+<blockquote>chmod 0644 /home/pi/.ssh/id_rsa.pub /home/pi/.ssh/ukmon.pub</blockquote>
+This will recover your key files and re-enable connections to GMN and UKMON. 
+
