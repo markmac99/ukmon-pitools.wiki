@@ -52,6 +52,7 @@
   - [My card died, how do i restore it?](#my-card-died-how-do-i-restore-it)
 - [Miscellaneous](#miscellaneous)
   - [whats this system performance tool on the Pi4?](#whats-this-system-performance-tool-on-the-pi4)
+  - [whats this xterm error?](xterm-error.md)
   - [How to switch from gstreamer to ffmpeg pipeline](#how-to-switch-from-gstreamer-to-ffmpeg-pipeline)
     - [How to check my pipeline](#how-to-check-my-pipeline)
     - [Steps to Undertake to Upgrade](#steps-to-undertake-to-upgrade)
