@@ -10,25 +10,16 @@ Follow [these instructions](https://globalmeteornetwork.org/wiki/index.php?title
 
 * ''liveMonitor.sh'' uploads potential meteor images in near-realtime to the ukmeteornetwork website.
 * ''ukmonPostProc.py'' uploads detailed data to the UKMON servers at the end of the night, once RMS has finished data capture and processing. 
-* ''uploadFireball.sh'' allows you to upload extra data about a potential fireball, even one that RMS may have missed. 
 * ''gatherLogs.sh'' allows you to upload logs to the servers so someone can provide help and diagnose problems. 
 
 ## How do I upload a Fireball?
-* First identify the FITs file that contains the fireball. 
-** If others have reported the fireball, check if you have FF*.FITS files whose timestamps contain the reported time of the event. The timestamp is in the name of the file and each file is 10s worth of data so in the example below, the FITS file covers the period from 23:51:31 to 23:51:41. 
-** You can also watch the timelapse, if created, to narrow down the time interval, then use BinViewer to examine each relevant FF file in the CapturedFiles folder.
-* Once you've identfied the right file, open a terminal window and run the following command:
-<blockquote>/home/pi/source/ukmon-pitools/uploadFireball.sh name-of-fitsfile</blockquote>
-for example:
-<blockquote>/home/pi/source/ukmon-pitools/uploadFireball.sh FF_UK000F_20210823_235131_453_0365568.fits</blockquote>
-Note that you don't need to include the foldername. 
-
+You don't need to. The toolset contains code to automatically collect fireball data if identified. 
+However, if you spot a fireball you think we've missed, please post details of the time and date in groups.io channel. We'll then 
+collect the data using the toolset. 
 
 ## How can i enable/disable MP4s?
 * open a terminal window and type <blockquote>echo "1" > /home/pi/source/ukmon-pitools/domp4s</blockquote>
 * to disable creation, simply remove the file by typing: <blockquote>rm /home/pi/source/ukmon-pitools/domp4s</blockquote>
 
 ## How can i enable/disable the all-night timelapse?
-* open a terminal window and type <blockquote>echo "1" > /home/pi/source/ukmon-pitools/dotimelapse</blockquote>
-* to disable creation, simply remove the file by typing: <blockquote>rm /home/pi/source/ukmon-pitools/dotimelapse</blockquote>
-
+This is now a part of RMS and can't be disabled. 
