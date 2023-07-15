@@ -1,17 +1,17 @@
 
-- [General](#general)
-  - [How do i build a Camera?](#how-do-i-build-a-camera)
-  - [How do i install the UKMON Tools?](#how-do-i-install-the-ukmon-tools)
-  - [What do The UKMon tools do?](#what-do-the-ukmon-tools-do)
-  - [How do I upload a Fireball?](#how-do-i-upload-a-fireball)
-  - [How can i enable/disable MP4s?](#how-can-i-enabledisable-mp4s)
-  - [How can i enable/disable the all-night timelapse?](#how-can-i-enabledisable-the-all-night-timelapse)
-- [Problems](#problems)
-  - [I get an error when i run refreshTools.sh](#i-get-an-error-when-i-run-refreshtoolssh)
-  - [The livestream isn't working](#the-livestream-isnt-working)
-  - [the daily uploads aren't working](#the-daily-uploads-arent-working)
-  - [Something went wrong, can i re-upload my data?](#something-went-wrong-can-i-re-upload-my-data)
-  - [Can I reprocess a folder?](#can-i-reprocess-a-folder)
+- [General](ukmon-general)
+  - [How do i build a Camera?](ukmon-general#how-do-i-build-a-camera)
+  - [How do i install the UKMON Tools?](ukmon-general#how-do-i-install-the-ukmon-tools)
+  - [What do The UKMon tools do?](ukmon-general#what-do-the-ukmon-tools-do)
+  - [How do I upload a Fireball?](ukmon-general#how-do-i-upload-a-fireball)
+  - [How can i enable/disable MP4s?](ukmon-general#how-can-i-enabledisable-mp4s)
+  - [How can i enable/disable the all-night timelapse?](ukmon-general#how-can-i-enabledisable-the-all-night-timelapse)
+- [Problems](ukmon-problems)
+  - [I get an error when i run refreshTools.sh](ukmon-problems#i-get-an-error-when-i-run-refreshtoolssh)
+  - [The livestream isn't working](ukmon-problems#the-livestream-isnt-working)
+  - [the daily uploads aren't working](ukmon-problems#the-daily-uploads-arent-working)
+  - [Something went wrong, can i re-upload my data?](ukmon-problems#something-went-wrong-can-i-re-upload-my-data)
+  - [Can I reprocess a folder?](ukmon-problems#can-i-reprocess-a-folder)
 - [Other Questions](#other-questions)
   - [My camera caught a meteor but it isn't in the Matches](#my-camera-caught-a-meteor-but-it-isnt-in-the-matches)
     - [Genuine single-station detection](#genuine-single-station-detection)
@@ -23,62 +23,7 @@
     - [Skipping due to missing data files](#skipping-due-to-missing-data-files)
     - [What to Check](#what-to-check)
 
-# General
-## How do i build a Camera?
-Follow [these instructions](https://globalmeteornetwork.org/wiki/index.php?title=Build_A_Camera) on the GMN wiki. 
 
-## How do i install the UKMON Tools? 
-* If you're starting from scratch, you can use [this](https://archive.ukmeteornetwork.co.uk/RMS_images/RMS_ukmon_latest.zip) RMS disk image which has RMS and the UKMON tools preinstalled. If you use this image, follow [these](https://github.com/markmac99/ukmon-pitools#readme) instructions. 
-* If you already have RMS installed you can add the UKMON tools by following the instructions [here](https://github.com/markmac99/ukmon-pitools/blob/main/README.md)
-
-## What do The UKMon tools do?
-
-* ''liveMonitor.sh'' uploads potential meteor images in near-realtime to the ukmeteornetwork website.
-* ''ukmonPostProc.py'' uploads detailed data to the UKMON servers at the end of the night, once RMS has finished data capture and processing. 
-* ''uploadFireball.sh'' allows you to upload extra data about a potential fireball, even one that RMS may have missed. 
-* ''gatherLogs.sh'' allows you to upload logs to the servers so someone can provide help and diagnose problems. 
-
-## How do I upload a Fireball?
-* First identify the FITs file that contains the fireball. 
-** If others have reported the fireball, check if you have FF*.FITS files whose timestamps contain the reported time of the event. The timestamp is in the name of the file and each file is 10s worth of data so in the example below, the FITS file covers the period from 23:51:31 to 23:51:41. 
-** You can also watch the timelapse, if created, to narrow down the time interval, then use BinViewer to examine each relevant FF file in the CapturedFiles folder.
-* Once you've identfied the right file, open a terminal window and run the following command:
-<blockquote>/home/pi/source/ukmon-pitools/uploadFireball.sh name-of-fitsfile</blockquote>
-for example:
-<blockquote>/home/pi/source/ukmon-pitools/uploadFireball.sh FF_UK000F_20210823_235131_453_0365568.fits</blockquote>
-Note that you don't need to include the foldername. 
-
-
-## How can i enable/disable MP4s?
-* open a terminal window and type <blockquote>echo "1" > /home/pi/source/ukmon-pitools/domp4s</blockquote>
-* to disable creation, simply remove the file by typing: <blockquote>rm /home/pi/source/ukmon-pitools/domp4s</blockquote>
-
-## How can i enable/disable the all-night timelapse?
-* open a terminal window and type <blockquote>echo "1" > /home/pi/source/ukmon-pitools/dotimelapse</blockquote>
-* to disable creation, simply remove the file by typing: <blockquote>rm /home/pi/source/ukmon-pitools/dotimelapse</blockquote>
-
-
-# Problems
-## I get an error when i run refreshTools.sh
-* First make sure you have sent the ukmon.pub public key to Mark McIntyre. 
-* Then check that the ukmon.ini file is in /home/pi/source/ukmon-pitools. 
-* If both these have been done and you still have an error, contact Mark McIntyre via the groups.io forum. 
-
-## The livestream isn't working
-The livestream works by monitoring the RMS log for events. If RMS is crashes and restarts, it begins a new log so the livestream must also be restarted. It is automatically started when the Pi reboots, but you can also restart it by opening a Terminal window and typing <blockquote>/home/pi/source/ukmon-pitools/restartLiveMon.sh force</blockquote>
-
-## the daily uploads aren't working
-Run <blockquote>/home/pi/source/ukmon-pitools/refreshTools.sh</blockquote> and act on errors as in the previous FAQ. 
-
-## Something went wrong, can i re-upload my data?
-Yes. Make a note of the archive folder you want to upload eg '''UK0006_20210312_183741_206154'''
-Then Open a terminal window and type <blockquote>python ../ukmon-pitools/ukmonPostProc.py archivedirname </blockquote>
-For example:
-<blockquote>python ../ukmon-pitools/ukmonPostProc.py UK0006_20210312_183741_206154</blockquote>
-This will upload the data for the night of 2021-03-12, if its still available on the Pi. 
-
-##  Can I reprocess a folder?
-Yes, see this FAQ in the RMS section [[Reprocessing RMS Data]]. You might want to do this if you've created a new platepar. Note that RMS only keeps about ten days of data on the Pi though. 
 
 # Other Questions 
 ## My camera caught a meteor but it isn't in the Matches
