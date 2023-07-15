@@ -3,7 +3,6 @@
   - [How do i build a Camera?](ukmon-general#how-do-i-build-a-camera)
   - [How do i install the UKMON Tools?](ukmon-general#how-do-i-install-the-ukmon-tools)
   - [What do The UKMon tools do?](ukmon-general#what-do-the-ukmon-tools-do)
-  - [How do I upload a Fireball?](ukmon-general#how-do-i-upload-a-fireball)
   - [How can i enable/disable MP4s?](ukmon-general#how-can-i-enabledisable-mp4s)
   - [How can i enable/disable the all-night timelapse?](ukmon-general#how-can-i-enabledisable-the-all-night-timelapse)
 - [Problems](ukmon-problems)
