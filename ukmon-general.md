@@ -7,6 +7,11 @@ Follow [**these instructions**](https://globalmeteornetwork.org/wiki/index.php?t
 
 * If you already have RMS installed you can add the UKMON tools by following the instructions [**here**](https://github.com/markmac99/ukmon-pitools/blob/main/README.md)
 
+## A note on burning the card and and on first boot. 
+We recommend Balena Etcher to burn the image to disk. You don't need to uncompress the image as Balena will recognise it. 
+For first boot, you must have a keyboard, mouse and screen attached to the Pi because some configuration steps are graphical. Also make sure the micro-HDMI cable is plugged into the port nearest the USBC power inlet.
+After the system boots you'll see the RMS configuration window onscreen. Follow the instructions in this window carefully. Every step is needed.
+
 ## What do The UKMon tools do?
 
 * ''liveMonitor.sh'' uploads potential meteor images in near-realtime to the ukmeteornetwork website.
