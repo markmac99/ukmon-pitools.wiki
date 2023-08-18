@@ -1,6 +1,6 @@
 # General
 ## How do i build a Camera?
-Follow **[these instructions**](https://globalmeteornetwork.org/wiki/index.php?title=Build_A_Camera) on the GMN wiki. 
+Follow [**these instructions**](https://globalmeteornetwork.org/wiki/index.php?title=Build_A_Camera) on the GMN wiki. 
 
 ## How do i install the UKMON Tools? 
 * If you're starting from scratch, you can use [**this**](https://archive.ukmeteornetwork.co.uk/RMS_images/RMS_ukmon_latest.zip) RMS disk image which has RMS and the UKMON tools preinstalled. If you use this image, follow [**these**](https://github.com/markmac99/ukmon-pitools#readme) instructions. 
