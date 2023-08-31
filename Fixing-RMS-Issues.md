@@ -8,7 +8,7 @@ If you suspect RMS is having an issue, a good way to check is to manually run th
 ``` bash
 ./Scripts/RMS_Update.sh
 ```
-Pay close attention to the first 30 seconds or so. If you see any errors about damaged or missing files, or zero-length files, then you have a problem. Don't worry about the compiler warnings you will see later - these are normal!   
+Pay close attention to the first 30 seconds or so. If you see any errors about damaged, zero-length, or missing files, then you have a problem. Don't worry about the compiler warnings you will see later - these are normal!   
 Note: even if you see an error, DO NOT interrupt this script - let it run to completion. Otherwise you may further corrupt RMS. 
 
 ## How to Fix It
