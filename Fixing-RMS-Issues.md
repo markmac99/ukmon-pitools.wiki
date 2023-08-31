@@ -4,3 +4,4 @@ It is possible to fix most issues, but its actually far simpler to just reinstal
 
 First open a Terminal window on the Pi. The Terminal app can be found on the Pi's menu. 
 Now type the following commands into the terminal window:
+
