@@ -21,7 +21,9 @@ Now copy the following commands into the terminal window:
 cd ..
 mv RMS RMS.old
 git clone https://github.com/CroatianMeteorNetwork/RMS.git
-cp RMS.old/.config RMS.old/platepar_cmn2010.cal RMS.old/mask.bmp ./RMS
+cp RMS.old/.config ./RMS
+cp RMS.old/platepar_cmn2010.cal ./RMS
+cp RMS.old/mask.bmp ./RMS
 cd RMS
 ./Scripts/RMS_Update.sh
 ../ukmon-pitools/refreshTools.sh
