@@ -28,7 +28,7 @@ cd RMS
 ./Scripts/RMS_Update.sh
 ../ukmon-pitools/refreshTools.sh
 ```
-(if you're not a UKMON contributor, don't run the last command of course).  
+(if you're not a UKMON contributor, you don't need to run the last command).  
 If you get any errors running these commands, check carefully that you've copied them exactly as written and then 
 retry the command. Don't worry about compilation *warnings*, these are normal. 
 
