@@ -5,6 +5,7 @@
   - [What do The UKMon tools do?](ukmon-general#what-do-the-ukmon-tools-do)
   - [How can i enable/disable MP4s?](ukmon-general#how-can-i-enabledisable-mp4s)
   - [How can i enable/disable the all-night timelapse?](ukmon-general#how-can-i-enabledisable-the-all-night-timelapse)
+  - [The toolset is corrupt - how do i fix it? ](ukmon-general#the-toolset-is-corrupt---how-do-i-fix-it)
 - [Problems](ukmon-problems)
   - [I get an error when i run refreshTools.sh](ukmon-problems#i-get-an-error-when-i-run-refreshtoolssh)
   - [The livestream isn't working](ukmon-problems#the-livestream-isnt-working)
