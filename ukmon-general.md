@@ -30,3 +30,19 @@ collect the data using the toolset.
 
 ## How can i enable/disable the all-night timelapse?
 This is now a part of RMS and can't be disabled. 
+
+## The toolset is corrupt - how do i fix it? 
+Sometimes, if there's a power outage or the pi runs out of diskspace during RMS's daily refresh process, RMS or the UKMON tools can become corupted. This can show up as git errors in the logs, or references to missing functions. This is a problem because it means your station is missing out on bugfixes and enhancements, and on important changes on our side such as server migrations. 
+
+The safest fix is to reinstall the tools and copy the config files over. Fortunately its extremely simple and quick. During the day, when the system isn't capturing data, opena Terminal window and run the following commands:  
+``` bash 
+cd $HOME/source
+mv   ukmon-pitools    ukmon-pitools.old
+git   clone   https://github.com/markmac99/ukmon-pitools.git
+cp ukmon-pitools.old/ukmon.ini ./ukmon-pitools
+cp ukmon-pitools.old/live.key ./ukmon-pitools
+```
+
+Now check that ukmon.ini has the correct server address 3.11.55.160 and then rerun refreshTools.sh. This should run without error or warning. Finally, reboot the pi to ensure the new code is picked up. 
+
+After a few days of successful operation you can delete the old folder. 
