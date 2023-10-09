@@ -27,7 +27,8 @@ sudo systemctl restart anydesk
 * ''gatherLogs.sh'' allows you to upload logs to the servers so someone can provide help and diagnose problems. 
 
 ## How do I upload a Fireball?
-You don't need to. The toolset contains code to automatically collect fireball data if identified. 
+You don't need to. RMS contains an EventMonitor that allows us to collect the data within 30 minutes if needed. 
+
 However, if you spot a fireball you think we've missed, please post details of the time and date in groups.io channel. We'll then 
 collect the data using the toolset. 
 
