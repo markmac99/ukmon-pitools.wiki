@@ -5,6 +5,12 @@ Follow [**these instructions**](https://globalmeteornetwork.org/wiki/index.php?t
 ## How do i install the UKMON Tools? 
 * If you're starting from scratch, you can use [**this**](https://archive.ukmeteornetwork.co.uk/RMS_images/rms_ukmon_202308.img.xz) RMS disk image which has RMS and the UKMON tools preinstalled. Burn the image to a 128GB SD card, boot your Pi and follow the onscreen instructions to configure RMS. Once RMS is set up, follow the Configuration section [**here**](https://github.com/markmac99/ukmon-pitools/blob/main/README.md) to setup UKMON's tools. 
 
+Important note: after booting the Pi, you *must* run the following commands in a Terminal window to make sure your station's anyDesk ID is unique:
+<code>
+sudo rm /etc/anydesk/service.conf 
+sudo systemctl restart anydesk
+</code>
+
 * If you already have RMS installed you can add the UKMON tools by following the instructions [**here**](https://github.com/markmac99/ukmon-pitools/blob/main/README.md)
 
 ## A note on burning the card and and on first boot. 
