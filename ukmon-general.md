@@ -40,7 +40,7 @@ collect the data using the toolset.
 This is now a part of RMS and can't be disabled. 
 
 ## The toolset is corrupt - how do i fix it? 
-Sometimes, RMS or the ukmon tools can become corrupted. This can happen if there's a power outage or the pi runs out of diskspace during the daily refresh process and shows up as git errors in the logs, references to missing functions or failures to upload properly. This corruption means your station is missing out on bugfixes and enhancements, and on important changes on our side such as server migrations, and so must be repaired. 
+Sometimes, RMS or the ukmon tools can become corrupted. This can happen if there's a power outage or the pi runs out of diskspace during the daily refresh process. It often shows up as git errors in the logs, references to missing functions or failures to upload properly. This corruption must be repaired as it means your station is missing out on upgrades, bugfixes and enhancements, and may stop functioning correctly. 
 
 The safest fix is to reinstall the tools and copy the config files over. Fortunately its extremely simple and quick. 
 
