@@ -9,6 +9,7 @@
 * [[Interpreting an FTPdetectinfo file]].
 * [[The platepars_all_recalibrated.json file]].
 * [[Using Binviewer]] to examine and confirm captures. 
+* [[Creating Low Resolution Videos]] from the FF files.
 * [[Creating Higher Resolution Videos]] from the FR files.
 * [[Why are meteors sometimes missed]]
 * [[Why are Fireballs Missed]]
