@@ -24,6 +24,7 @@
   - [Can i connect with ssh / putty?](remote-access#can-i-connect-with-ssh--putty)
   - [Why are there multiple remote access options?](remote-access#why-are-there-multiple-remote-access-options)
   - [Can i get rid of unused ones?](remote-access#can-i-get-rid-of-unused-ones)
+  - [How do i reset the AnyDesk ID?](remote-access#how-do-i-reset-the-anydesk-id)
   - [Can I browse files from Windows/MacOS?](remote-access#can-i-browse-files-from-windowsmacos)
   - [How can i copy data from the Pi?](remote-access#how-can-i-copy-data-from-the-pi)
   - [I still can't see my Pi on my Windows network](remote-access#i-still-cant-see-my-pi-on-my-windows-network)

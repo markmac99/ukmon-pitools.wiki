@@ -12,6 +12,17 @@ Absolutely. Just login with the username/password you set up, or if you're famil
 ## Why are there multiple remote access options?
 Because RMS is used globally by both amateurs and by teams who run outreach in observatories, we provide multiple options. Observatories may already have say TeamViewer or VNC accounts, or use other solutions for other equipment. 
 
+## How do i reset the AnyDesk ID
+Login either using SSH or login directly on the Pi using a keyboard and mouse, then run the following:
+```bash
+sudo rm /etc/anydesk/service.conf
+sudo systemctl restart anydesk
+anydesk --get-id
+```
+The last commnd wil display the new ID.
+
+IMPORTANT NOTE: anydesk will obviously drop any connections when you restart it, so don't try this while logged in with AnyDesk !
+
 ## Can i get rid of unused ones?
 You can remove Teamviewer, NoMachine and AnyDesk using <blockquote>sudo apt-get remove Teamviewer* anydesk* nomachine* </blockquote>
 Note the asterisks after each word, these are important! 
