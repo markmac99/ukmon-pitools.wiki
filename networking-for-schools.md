@@ -14,7 +14,7 @@ The university owns the 129.100.0.0/16 range.
 ## UKMON tools
 There are no inbound connection requirements. All connections originate from the toolset. 
 
-* The toolset needs to be able to resolve githb.com and *.amazonaws.com.
+* The toolset needs to be able to resolve github.com and *.amazonaws.com.
 * SFTP connection on port 22 to our server hosted in Amazon Web Services (AWS). The server's address is currently 3.11.55.160. 
 * HTTPS connection to github.com to refresh the code. 
 * HTTPS connection to AWS S3 storage to upload the data. 
