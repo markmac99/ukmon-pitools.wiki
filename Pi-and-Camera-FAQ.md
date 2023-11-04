@@ -52,6 +52,7 @@
   - [Cant i just copy the card?](backup-restore#Cant-i-just-copy-the-card)
   - [My card died, how do i restore it?](backup-restore#my-card-died-how-do-i-restore-it)
 - [Miscellaneous](miscellaneous)
+  - [Connecting through a Proxy or firewall](networking-for-schools)
   - [whats this system performance tool on the Pi4?](miscellaneous#whats-this-system-performance-tool-on-the-pi4)
   - [whats this xterm error?](xterm_error)
   - [How to switch from gstreamer to ffmpeg pipeline](miscellaneous#how-to-switch-from-gstreamer-to-ffmpeg-pipeline)
