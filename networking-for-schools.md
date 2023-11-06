@@ -1,22 +1,40 @@
 # Connecting via a Proxy or Firewall
 
-## RMS 
-There are no inbound connection requirements. All requests originate in the RMS software running on the Pi.
+## Name Resolution
+The system needs to be able to resolve the following DNS entries: 
+* gmn.uwo.ca
+* github.com
+* *.amazonaws.com
+* *.raspberrypi.org
 
-* RMS needs DNS resolution for gmn.uwo.ca and github.com. 
-* Outbound SFTP connction every 30 minutes on port 22 to gmn.uwo.ca, a server at the University of Western Ontario, Canada.
-* Outbound HTTPS connection to github.com after each reboot. 
+Additional name resolution may be required, depending on the remote-access solution chosen. 
+
+## RMS 
+RMS has no inbound connection requirements. All requests originate in the RMS software running on the Pi. The following connections are made:
+
+* SFTP connction every 30 minutes on port 22 to gmn.uwo.ca, a server at the University of Western Ontario, Canada.
+* HTTPS connection to github.com after each reboot, to update the RMS software. 
 
 ### UWO CIDRs
 The university owns the 129.100.0.0/16 range.
 
+## Raspberry Pi Operating system
+For security and stability, the operating system must be kept up to date by running 
+``` bash
+sudo apt-get update && sudo apt-get upgrade -y
+```
+at least monthly. This process requires access to Raspberry Pi's public APT repositories. 
+* raspbian.raspberrypi.org
+* archive.raspberrypi.org
+
+and also to the teamviewer repository if you have it installed
+* linux.teamviewer.com
 
 ## UKMON tools
-There are no inbound connection requirements. All connections originate from the toolset. 
+There are no inbound connection requirements. All connections are outbound and originate from the toolset. The followign connections are made:  
 
-* The toolset needs to be able to resolve github.com and *.amazonaws.com.
 * SFTP connection on port 22 to our server hosted in Amazon Web Services (AWS). The server's address is currently 3.11.55.160. 
-* HTTPS connection to github.com to refresh the code. 
+* HTTPS connection to github.com to update the software. 
 * HTTPS connection to AWS S3 storage to upload the data. 
 
 AWS uses a wide range of CIDRs for its S3 storage. The current list is shown below, but i think in practice you will need to whitelist *.s3.eu-west-1.amazonaws.com and *.s3.eu-west-2.amazonaws.com. 
@@ -39,3 +57,13 @@ AWS uses a wide range of CIDRs for its S3 storage. The current list is shown bel
 52.92.0.0/17
 3.251.110.208/28
 3.251.110.224/28
+
+## Remote Access
+The system is normally run in "headless" mode without a display or keyboard attached. You can connect using SSH for many tasks such as performing operating system updates but the RMS image also comes with AnyDesk, VNC, NoMachine and Teamviewer preinstalled to provide access to the Pi's desktop environment. 
+
+We recommend using AnyDesk as it is simple, requires nothing more than HTTPS and does not require any inbound ports to be opened. Be sure to reset the AnyDesk ID as explained at the link below. 
+
+VNC support can be disabled from using raspi-config tool. The other remote-access products can be removed if not required. 
+
+See [here](remote-access) for more information. 
+
