@@ -3,7 +3,7 @@
 Follow [**these instructions**](https://globalmeteornetwork.org/wiki/index.php?title=Build_A_Camera) on the GMN wiki. 
 
 ## How do i install the UKMON Tools? 
-* If you're starting from scratch, you can use [**this**](https://archive.ukmeteornetwork.co.uk/RMS_images/rms_ukmon_202308.img.xz) RMS disk image which has RMS and the UKMON tools preinstalled. Burn the image to a 128GB SD card, boot your Pi and follow the onscreen instructions to configure RMS. Once RMS is set up, follow the Configuration section [**here**](https://github.com/markmac99/ukmon-pitools/blob/main/README.md) to setup UKMON's tools. 
+* If you're starting from scratch, you can use [**this**](https://archive.ukmeteors.co.uk/RMS_images/rms_ukmon_202308.img.xz) RMS disk image which has RMS and the UKMON tools preinstalled. Burn the image to a 128GB SD card, boot your Pi and follow the onscreen instructions to configure RMS. Once RMS is set up, follow the Configuration section [**here**](https://github.com/markmac99/ukmon-pitools/blob/main/README.md) to setup UKMON's tools. 
 
 * If you already have RMS installed you can add the UKMON tools by following the instructions [**here**](https://github.com/markmac99/ukmon-pitools/blob/main/README.md)
 
@@ -22,7 +22,7 @@ sudo systemctl restart anydesk
 
 ## What do The UKMon tools do?
 
-* ''liveMonitor.sh'' uploads potential meteor images in near-realtime to the ukmeteornetwork website.
+* ''liveMonitor.sh'' uploads potential meteor images in near-realtime to the ukmeteor data website.
 * ''ukmonPostProc.py'' uploads detailed data to the UKMON servers at the end of the night, once RMS has finished data capture and processing. 
 * ''gatherLogs.sh'' allows you to upload logs to the servers so someone can provide help and diagnose problems. 
 
