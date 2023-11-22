@@ -24,7 +24,7 @@ The easiest way to do this is to download the latest image linked
 off your backup USB stick. 
 
 Note that you won't be able to directly access the main partition on the card from Windows, because it uses the Linux filesystem extfs. So to copy the files you'll need to insert the card into either a Linux or Mac PC, or 
-into a pi. The simplest approach is to temporarily shut your Pi down during the day, swapping the cards, 
+into a pi. The simplest approach is to temporarily shut your Pi down during the day, swap the cards, 
 then restart. Wait till RMS and our toolset have updated, then copy over the config files and reboot to check its
 all worked. 
 
