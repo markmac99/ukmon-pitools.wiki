@@ -8,14 +8,26 @@ The following files should be backed up:
 * the entire contents of the hidden folder /home/pi/.ssh. 
 * ukmon.ini from /home/pi/source/ukmon-pitools
 
+To back these up, insert a USB memory stick into the Pi and it will appear as a new disk. Copy the files over and keep the stick somewhere safe. Alternatively you can use file transfer tools to back them up to your PC. 
+
 ## Cant I Just Copy the Card?
 Not really, for three reasons:
 * Firstly, if the card is misbehaving, then a copy will contain the same damaged files and errors. 
 * Secondly, the expanded filesystem is at least 128GB in size. Cloning it will take many hours and require 150-300GB diskspace. 
 * Finally, and crucially, unfortunately SD card makers do not all agree what 1GB means. Some manufacturers use decimal megabytes (1GB = 1000 MB), others use binary Megs (1GB = 1024MB), or decimal Kb, or full decimal bytes (sometimes written GiB rather than GB) Weirdly, some cards are even just a few tens of bytes smaller than others, and quality control issues mean that sometimes, the same make of card may be a different size between batches because any bad blocks just get skipped. So its possible to have a 1GB card that is 999,999,999 bytes long. 
 
+## Backing up the SD card
+The easiest way to do this is to download the latest image linked 
+[here](ukmon-general#how-do-i-install-the-ukmon-tools), burn it to a new card, and then copy the config files 
+off your backup USB stick. 
+
+Note that you won't be able to directly access the main partition on the card from Windows, because it uses the Linux filesystem extfs. Ao to copy the files you'll need to insert the card into either a Linux or Mac PC, or 
+into a pi. The simplest approach is to temporarily shut your Pi down during the day, swapping the cards, 
+then restart. Wait till RMS and our toolset have updated, then copy over the config files and reboot to check its
+all worked. 
+
 ## My card died, how do i restore it?
-* Download the latest UKMON-RMS image from [here](https://bit.ly/3DaFXqp).
+* Download the latest UKMON-RMS image from [here](ukmon-general#how-do-i-install-the-ukmon-tools).
 * Install this as normal, and go through the complete installation process for RMS but DO NOT send the key file to Denis Vida. 
 * Go through the ukmon-pitools installation procedure but do not send the keyfile to Mark McIntyre.
 * Restore the platepar mask and config file from your backup.

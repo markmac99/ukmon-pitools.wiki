@@ -49,6 +49,7 @@
 - [Backing up and Restoring Config](backup-restore)
   - [Why do i need to back up?](backup-restore#why-do-i-need-to-back-up)
   - [What files should I back up?](backup-restore#what-files-should-i-back-up)
+  - [Backing up the SD card](backup-restore#backing-up-the-sd-card)
   - [Cant i just copy the card?](backup-restore#Cant-i-just-copy-the-card)
   - [My card died, how do i restore it?](backup-restore#my-card-died-how-do-i-restore-it)
 - [Miscellaneous](miscellaneous)
