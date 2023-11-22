@@ -23,11 +23,10 @@ In the morning, RMS creates the following files in addition to the platepars and
 RMS also creates [[thumbnails]] of the nights captures and detections, [[astrometry and photometry]] charts showing the calibration quality and how much the camera moved about during the night, and [[fieldsums]] graphs showing how much the sky brightness varied. You will easily be able to identify moonrise and changes in cloud cover on these. 
 
 
-==UKMeteornetwork files==
-The UKMeteornetwork toolset also creates a few extra files, using capabilities built into RMS:
+==Extra Files==
+The  toolset also creates a few extra files, using capabilities built into RMS:
 * jpgs of each detection
 * mp4s of each detection (optional)
-* an all-night timelapse (optional)
 
 See [[UKMON-Pi-Toolset-FAQ|here]] for more information about the toolset.
 
