@@ -15,6 +15,8 @@ Not really, for three reasons:
 * Firstly, if the card is misbehaving, then a copy will contain the same damaged files and errors. 
 * Secondly, the expanded filesystem is at least 128GB in size. Cloning it will take many hours and require 150-300GB diskspace. 
 * Finally, and crucially, unfortunately SD card makers do not all agree what 1GB means. Some manufacturers use decimal megabytes (1GB = 1000 MB), others use binary Megs (1GB = 1024MB), or decimal Kb, or full decimal bytes (sometimes written GiB rather than GB) Weirdly, some cards are even just a few tens of bytes smaller than others, and quality control issues mean that sometimes, the same make of card may be a different size between batches because any bad blocks just get skipped. So its possible to have a 1GB card that is 999,999,999 bytes long. 
+* All this means that you *might* be able to copy one card to another, but then again it might fail at the last second, or appear to succeed but actually fail.  
+* I've even had one card which, when it reached the end of available space started overwriting from the beginning, deleting the data that was already there. 
 
 ## Backing up the SD card
 The easiest way to do this is to download the latest image linked 
