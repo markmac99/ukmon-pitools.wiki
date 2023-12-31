@@ -28,7 +28,7 @@ The  toolset also creates a few extra files, using capabilities built into RMS:
 * jpgs of each detection
 * mp4s of each detection (optional)
 
-See [[UKMON-Pi-Toolset-FAQ|here]] for more information about the toolset.
+See [here](ukmon-pi-toolset-faq) for more information about the toolset.
 
 ## Other files you can create
 There are a few other interesting files you can create using the RMS utility modules in the Utils folder. To see what a utility does, and what parameters it requires, invoke it thus
@@ -40,7 +40,7 @@ There are a few other interesting files you can create using the RMS utility mod
 * '''BatchFFtoImage''': converts all FF files in a folder to JPG or PNG.
 * '''GenerateTimeLapse''': creates an all-night timelapse in MP4 format.
 * '''GenerateMP4s''': creates an MP4 movie of each individual detection in the target folder. 
-* '''FRbinViewer''': view or create MP4 video from the data the FR.bin files in the target folder. For more info see [[Creating Higher Resolution Videos|here]].
+* '''FRbinViewer''': view or create MP4 video from the data the FR.bin files in the target folder. For more info see [here](creating-higher-resolution-videos).
 <b>Some additional utilities</b>
 RMS automatically creates these files but you may want to rerun the utilities for example if you've cleaned up the data.
 * '''RMS2UFO''': creates a UFO-compatible CSV file.
