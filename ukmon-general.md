@@ -20,7 +20,7 @@ After booting the Pi, you *must* run the following commands in a Terminal window
 sudo rm /etc/anydesk/service.conf 
 sudo systemctl restart anydesk
 </code>
-If you don't do this its likely your AnyDesk ID will be used by another station too, causing some very strange effects and allowing people to hack into your Pi. 
+If you don't do this its likely your AnyDesk ID will be shared with another station allowing people to hack into your Pi and make unexpected changes. 
 
 ## What do The UKMon tools do?
 
