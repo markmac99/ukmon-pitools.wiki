@@ -39,7 +39,7 @@ This instructs skyfit to read the right configuration file.
   * It helps if you get the real and linked star in the zoom window with no other stars too close so that Skyfit guesses right. Avoid double stars which confuse SkyFit2.
   * Press enter to accept the link or cancel to reject it.
 * If you've made a bad link, right click to remove it.
-  Add another 9 links then press Control-Z or click on the Fit button.
+*  Add another 9 links then press Control-Z or click on the Fit button.
 * Tab back to the original terminal window to watch the software fitting the plate.
 * Note the RMSD then tab back to the skyfit window.
 * You will notice there are now lines and numbers next to each star showing the error margin
@@ -47,7 +47,7 @@ This instructs skyfit to read the right configuration file.
 * Aim to add stars all over the screen, edges, middle, top, bottom corners etc
 
 * After you add 20 in total, a new fit model will kick in which takes into account lens distortion and hopefully all the errors will drop to near zero
-* Keep checking the fit, removing dodgy stars if necessary.
+* Keep checking the fit, removing dodgy stars by right clicking on them if necessary.
 * Aim for RMSD < 1 pixel and < 10 arcmins. 
 
 * When happy, press Ctrl-S to save the platepar.
