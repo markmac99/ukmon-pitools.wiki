@@ -5,9 +5,11 @@
 * Copy a few FF*.fits files into this folder. Note: not the jpgs, these aren't useful!
 * Copy the RMS config file to the folder The config file is called ~/source/RMS/.config and is a hidden file, so if you're working on the Pi you will need to select view/show hidden on the menu.
 * If you're starting from scratch, skip this next step. However if you're refining an old platepar file, copy the platepar file to the calib folder. The platepar is called ~/source/RMS/platepar_cmn2010.cal. 
-* Edit the copy of .config and find the star_catalog_file line.
+* Edit the copy of *.config* and find the star_catalog_file line.
 * Comment it out with a semicolon and add a new line just below:
-<code>star_catalog_file: BSC5</code>
+<code>
+star_catalog_file: BSC5
+</code>
 
 * This switches from the GAIA catalogue which doesn't contain the bright constellation stars, to BSC5 which does. 
 * Its a '''lot''' easier to work when you can see the constellations in the map!  
