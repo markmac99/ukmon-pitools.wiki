@@ -35,12 +35,12 @@ This instructs skyfit to read the right configuration file.
   * move with A/D/W/S and rotate with Q/E. 
   * Full keymaps are on the help panels. For example there are keystrokes to stretch or shrink the map. 
 * Once you've visually roughly aligned the starfield, press Control-R (Command-R on a Mac) to enter star-picking mode, then press Shift-Z to bring up a zoom window.
-* Click on a real star, and the software will guess which is the corrsponding star in the red overlay.
-  * Aim to get the real and linked star in the zoom window with no other stars too close so that Skyfit guesses right. Avoid double stars.
-  * right click to remove a bad association.
-  * Press enter to accept the link.
-* Add another 9 links then press Control-Z.
-*Tab back to the original terminal window to watch the software fitting the plate.
+* Click on a real star, and the software will try to find the corresponding star in the red overlay to link to.
+  * It helps if you get the real and linked star in the zoom window with no other stars too close so that Skyfit guesses right. Avoid double stars which confuse SkyFit2.
+  * Press enter to accept the link or cancel to reject it.
+* If you've made a bad link, right click to remove it.
+  Add another 9 links then press Control-Z or click on the Fit button.
+* Tab back to the original terminal window to watch the software fitting the plate.
 * Note the RMSD then tab back to the skyfit window.
 * You will notice there are now lines and numbers next to each star showing the error margin
 * Add another 10-15 stars, pressing Ctrl-Z every two or three stars to refit.
