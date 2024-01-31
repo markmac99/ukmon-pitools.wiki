@@ -19,12 +19,13 @@ In the morning, RMS creates the following files in addition to the platepars and
 * A [map](images/radiants.png) and text file showing the apparent radiant and shower associated with each detection. 
 * A [Stack](images/stack.jpg) of night's detections and captures showing all detections or captures in one image. 
 * Google maps KML files showing the camera field of view at 25, 70 and 100km altitude. 
+* an all-night timelapse. 
 
 RMS also creates [thumbnails](images/thumbs.jpg) of the nights captures and detections, [astrometry and photometry](astrometry-and-photometry) charts showing the calibration quality and how much the camera moved about during the night, and [fieldsums](images/fieldsums.png) graphs showing how much the sky brightness varied. You will easily be able to identify moonrise and changes in cloud cover on these. 
 
 
-## Extra Files
-The  toolset also creates a few extra files, using capabilities built into RMS:
+## Extra Files created by UKMON
+The UKMON toolset also creates a few extra files, using capabilities built into RMS:
 * jpgs of each detection
 * mp4s of each detection (optional)
 
