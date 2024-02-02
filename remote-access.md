@@ -54,8 +54,8 @@ To change the hostname, run the raspi-config utility from the menu.
 
 ## Granting Remote Access to Another Person
 Occasionally you may want to grant remote access to the Pi for support purposes. Here's how to do that with AnyDesk:
-* double click the AnyDesk icon and note down the Desk ID
-* select Settings/Security from the menu
+* Double click the AnyDesk icon and note down the Desk ID
+* Select Settings/Security from the menu
 * Unlock the Security settings - enter the password for the pi or rms user to do this.
 * Now enable remote access and add a remote access password. NB. This must be different to the user account password!
 * Share the Desk ID and password with the person who needs access.

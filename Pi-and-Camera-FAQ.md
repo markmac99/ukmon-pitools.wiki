@@ -29,6 +29,7 @@
   - [How can i copy data from the Pi?](remote-access#how-can-i-copy-data-from-the-pi)
   - [I still can't see my Pi on my Windows network](remote-access#i-still-cant-see-my-pi-on-my-windows-network)
   - [I got a 2nd camera / another Pi, now my PC/Mac is confused](remote-access#i-got-a-2nd-camera--another-pi-now-my-pcmac-is-confused)
+  - [Granting Remote Access for Support](remote-access#granting-remote-access-to-another-person)
 - [Image Quality and Problems](image-quality#image-quality-and-problems)
   - [How can i view the FF files / jpegs ?](image-quality#how-can-i-view-the-ff-files--jpegs-)
   - [The videos / jpgs are very grainy. Is that right?](image-quality#the-videos--jpgs-are-very-grainy-is-that-right)
