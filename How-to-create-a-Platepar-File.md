@@ -56,4 +56,4 @@ This instructs skyfit to read the right configuration file.
 
 # Finally
 * Copy the platepar file to ~/source/RMS on the Pi, overwriting any existing platepar file. 
-* If you want to reprocess older data using this file, you can do so - see [[Reprocessing RMS Data | here]]. 
+* If you want to reprocess older data using this file, you can do so - see [[here|Reprocessing RMS Data]]. 
