@@ -9,3 +9,7 @@ Open a terminal window and type
 
 For example this will reprocess the data for the night of 2021-08-23, provided it still exists on the Pi. 
 <blockquote>python -m RMS.Reprocess ~/RMS_data/CapturedFiles/UK000F_20210823_194715_720619</blockquote>
+
+Once reprocessed, data will be automatically re-uploaded to UKMON and GMN. 
+
+If the data is less than three days old then UKMON will include it in the next night's batch. Note however that GMN will not include any revised data in any analysis and UKMON will not process data older than three days. This is due to the huge data volumes which its too costly and time consuming to reprocess older data. 
