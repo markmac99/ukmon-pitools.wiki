@@ -31,6 +31,7 @@ This instructs skyfit to read the right configuration file.
   * However if you're creating a brand new platepar cancel this dialog, then in the next dialog box enter your cameras azimuth, altitude and rotation (you can enter zero for the last if its not twisted round). 
 * the main SkyFit2 window will open. Press F1 to hide the help instructions, and Press F1 again to reveal them. 
 * Select the Fit Parameters pane on the right and make sure that the radial7-odd distortion method, refraction, equal aspect and asymmetric correction are all selected.
+* If you are working from an existing platepar file, tick the box "Only fit pointing". This will speed up the fitting process. 
 * Roughly visually align the starfield using the keyboard:
   * move with A/D/W/S and rotate with Q/E. 
   * Full keymaps are on the help panels. For example there are keystrokes to stretch or shrink the map. 
@@ -42,7 +43,8 @@ This instructs skyfit to read the right configuration file.
 *  Add another 9 links then press Control-Z or click on the Fit button.
 * Tab back to the original terminal window to watch the software fitting the plate.
 * Note the RMSD then tab back to the skyfit window.
-* You will notice there are now lines and numbers next to each star showing the error margin
+* You will notice there are now lines and numbers next to each star showing the error margin. 
+* The overlay should also now be much closer to the real stars. 
 * Add another 10-15 stars, pressing Ctrl-Z every two or three stars to refit.
 * Aim to add stars all over the screen, edges, middle, top, bottom corners etc
 
