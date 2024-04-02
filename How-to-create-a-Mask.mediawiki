@@ -6,11 +6,12 @@ These instructions will work for any image editor where you can paste one image 
 * Click on the mask, do select-all and copy it, then paste it as a layer into the fits or jpeg image. 
 * Set the layer to be displayed in "difference" or "transparent" mode so you can see the image through it. [[/images/mask-layer-diff-mode.jpg]]
 * Using a black paintbrush, paint over every part of the mask where you can see foreground objects. 
-* Colour lots of space round objects that will grow or might move in the wind. Make sure you don't leave any holes in the mask. [[/images/drawing-on-layer.jpg]]
-** in The Gimp, make sure the paintbrush Hardness is set to 100 otherwise the mask will have feathered edges. 
-* Copy the mask layer back into the original mask file. Check for holes - in this image you can see i've missed a bit (arrowed), so i'll need to go back and fill that in, then copy the mask layer back again. [[/images/new-mask.jpg]]
+* Colour lots of space round objects that will grow or might move in the wind. Make sure you don't leave any holes in the mask. 
+** in GIMP, make sure the paintbrush Hardness is set to 100 otherwise the mask will have feathered edges. [[/images/drawing-on-layer.jpg]]
+* Copy the mask layer back into the original mask file. Check for holes - in this image you can see i've missed a bit (arrowed), so i'll need to go back and fill that in, then copy the mask layer back again. 
+[[/images/new-mask.jpg]]
 * Once there are no holes, save the mask file as a windows BMP file (the same format as it originally had). 
-** in The Gimp you will need to select Export As... from the file menu then set the file extension to .bmp and on the next window, make sure run-length-encoding is NOT ticked. 
+** in GIMP you will need to select Export As... from the file menu then set the file extension to .bmp and on the next window, make sure run-length-encoding is NOT ticked. 
 * Close your image editor, discarding any other changes. 
 * On the pi, rename the existing mask.bmp file to mask-old.bmp
 * Copy the new mask file back to $HOME/source/RMS on the Pi. 
