@@ -1,16 +1,19 @@
 These instructions are for Photoshop CS2, which was a free download for many years. However they will work for any image editor where you can paste one image as a layer into another, then change the display mode to make the top layer transparent. 
 
-* If you don't already have JPG versions of the FF files, copy one FF file the /tmp folder on your Pi, and then in a terminal window, run <blockquote>python -m Utils.BatchFFtoImage /tmp jpg</blockquote>. This will create a jpeg version of the image. 
-* Copy the blank mask.bmp file from ~/source/RMS plus the jpg to somewhere convenient on your PC or Mac for image editing. 
-* Open the jpg and mask in your image editor. [[/images/jpg-mask-open.jpg]]
-* Select the mask and and paste it as a layer into the JPG. 
-* Set the mask layer to be displayed in "difference" or "transparent"mode, so you can see the image through it. [[/images/mask-layer-diff-mode.jpg]]
+* If you don't already have JPG versions of the FF files, copy one FF file the /tmp folder on your Pi, and then in a terminal window, run <blockquote>python -m Utils.BatchFFtoImage /tmp jpg</blockquote>. 
+** if you're using The Gimp you can directly open the FITS file but you'll have to flip it vertically. 
+* Copy the blank mask.bmp file from ~/source/RMS plus the image file to somewhere convenient on your PC or Mac for image editing. 
+* Open the image and mask in your image editor. [[/images/jpg-mask-open.jpg]]. I'm using Photoshop CS2, but these instructions also work for The Gimp. 
+* Select the mask and and paste it as a layer into the image. 
+* Set the mask layer to be displayed in "difference" or "transparent" mode, so you can see the image through it. [[/images/mask-layer-diff-mode.jpg]]
 * using black, paint over every part of the mask where you can see foreground objects. Colour lots of space round objects that will grow or might move in the wind. Make sure you don't leave any holes in the mask. [[/images/drawing-on-layer.jpg]]
-* Copy the mask layer back into the original mask file. Check for holes  - in this image you can see i've missed a bit (arrowed), so i'll need to go back and fill that in, then copy the mask layer back again. [[/images/new-mask.jpg]]
+** in The Gimp, use the paintbrush tool but make sure the Hardness is set to 100 otherwise the mask will have feathered edges. 
+* Copy the mask layer back into the original mask file. Check for holes - in this image you can see i've missed a bit (arrowed), so i'll need to go back and fill that in, then copy the mask layer back again. [[/images/new-mask.jpg]]
 * Once there are no holes, save the mask file as a windows BMP file (same format as it originally had). 
+** in The Gimp you will need to select Export As... from the file menu then set the file extension to .bmp and on the next window, make sure run-length-encoding is NOT ticked. 
 * Close your image editor, discarding any other changes. 
 * On the pi, rename the existing mask.bmp file to mask-old.bmp
 * Copy the new mask file back to $HOME/source/RMS on the Pi. 
-* Make sure that the new mask.bmp is the right file by opening it with the image editor.
+* Make sure that the new mask.bmp is the right file by opening it with the Pi's image editor.
 
 
