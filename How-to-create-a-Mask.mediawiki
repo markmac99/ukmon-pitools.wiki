@@ -3,8 +3,8 @@ These instructions will work for any image editor where you can paste one image 
 * If your image editor can't open FITS files, copy one FF file the /tmp folder on your Pi, and then in a terminal window, run <code>python -m Utils.BatchFFtoImage /tmp jpg</code> to convert it into a JPG. Newer versions of Photoshop and GIMP can open the FITS file but you'll have to flip it vertically. 
 * Copy the blank mask.bmp file from ~/source/RMS plus the image file to somewhere convenient on your PC or Mac for image editing. 
 * Open the image and mask in your image editor. [[/images/jpg-mask-open.jpg]].
-* Select the mask and and paste it as a layer into the image. 
-* Set the mask layer to be displayed in "difference" or "transparent" mode, so you can see the image through it. [[/images/mask-layer-diff-mode.jpg]]
+* Click on the mask, do select-all and copy it, then paste it as a layer into the fits or jpeg image. 
+* Set the layer to be displayed in "difference" or "transparent" mode so you can see the image through it. [[/images/mask-layer-diff-mode.jpg]]
 * Using a black paintbrush, paint over every part of the mask where you can see foreground objects. 
 * Colour lots of space round objects that will grow or might move in the wind. Make sure you don't leave any holes in the mask. [[/images/drawing-on-layer.jpg]]
 ** in The Gimp, make sure the paintbrush Hardness is set to 100 otherwise the mask will have feathered edges. 
