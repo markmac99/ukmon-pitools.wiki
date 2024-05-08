@@ -37,13 +37,13 @@ cd rms_mqtt
 pip install -r requirements.txt
 </pre>
 
-Edit *config.ini* and set the RMSCFG entry to point to your RMS configuration file, then change the value of BROKER and PORT to match the hostname your broker runs on and the port its using. If you've configured your broker to require a username/password you can provide these here. If you've configured your broker to use TLS, supply the full path to the CA.crt file in the CAFILE parameter. Otherwise leave these lines unchanged. 
+Edit *config.ini* and set the RMSCFG entry to point to your RMS configuration file, then change the value of BROKER and PORT to match the hostname your broker runs on and the port its using. If you've configured your broker to require a username/password you can provide these here. If you've configured your broker to use TLS then supply the full path to the CA.crt file in the CAFILE parameter. Otherwise leave these lines unchanged. 
 
 ## Test the Client and Broker
 Test the installation by typing <code>python3 sendToMQTT.py test</code> which will send a test message to your broker under a topic *testing*. 
 
 If you get connection failures make sure you have got the correct details for the broker and port, that the broker is running and that there's no firewall blocking connections. 
-If there are no errors, but nothing appears in the broker, this means that the client connected, but the broker dropped the message. You will need to check the broker logs to see why this happened. 
+If there are no errors but nothing appears in the broker, this means that the client connected but the broker dropped the message. You will need to check the broker logs to see why this happened. 
 
 Now test that real data can be sent by running *logPiStats.sh* and *logMeteorStats.sh*. A new topic *meteorcams* should appear with a child entry named after your camera. Expand this child and you should find entries for *cputemp*, *diskspace*, *detectioncount* and *meteorcount*. 
 
