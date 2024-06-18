@@ -41,6 +41,7 @@
   - [The Pi STILL keeps losing network connection](image-quality#the-pi-still-keeps-losing-network-connection)
   - [My camera stopped working](image-quality#my-camera-stopped-working)
   - [Camera/Pi Comms issues](image-quality#camerapi-comms-issues)
+  - [IMX291 pin layout](imx291-pinout)
 - [Monitoring the System](monitoring)
   - [is it ok to run RMS\_ShowLivestream.sh at night ?](monitoring#is-it-ok-to-run-rms_showlivestreamsh-at-night-)
   - [Is it ok to use CMS or VLC at night](monitoring#is-it-ok-to-use-cms-or-vlc-at-night)
