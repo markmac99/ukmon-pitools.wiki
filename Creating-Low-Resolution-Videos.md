@@ -1,10 +1,7 @@
 # Videos of Detected Meteors
 If you're using the UKMON toolset, then you can configure it to automatically create
-low-resolution videos of each detection by running this one-liner in a Terminal window:
-``` bash
-echo "1" > ~/source/ukmon-pitools/domp4s
-```
-(if you're running a multi-camera linux installation, adjust the path as needed for each camera).
+low-resolution videos of each detection by editing the ukmon.ini file and setting DOMP4S=1 (if the setting doesn't exist, just add it)
+if you're running a multi-camera linux installation, adjust the path as needed for each camera. 
 
 # If the meteor was missed
 If you're not running our toolset, or if the meteor was missed by the detection algorithm then provided you have at least
