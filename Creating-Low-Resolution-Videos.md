@@ -1,6 +1,6 @@
 # Videos of Detected Meteors
 If you're using the UKMON toolset, then you can configure it to automatically create
-low-resolution videos of each detection by editing the ukmon.ini file and setting DOMP4S=1 
+low-resolution videos of each detection by editing the ukmon.ini file and setting DOMP4S=1   
 If the setting doesn't exist, just add it, and if you're running a multi-camera linux installation, edit the ini file for each camera. 
 
 # If the meteor was missed
