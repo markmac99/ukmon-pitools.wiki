@@ -9,6 +9,9 @@ The system needs to be able to resolve the following DNS entries:
 
 Additional name resolution may be required, depending on the remote-access solution chosen. 
 
+## Hardware Clock Synchronisation
+The Linux operating system uses NTP on port 123 to synchronise the clock. Clock synchronisation is vital for reliable meteor detection.
+
 ## RMS 
 RMS has no inbound connection requirements. All requests originate in the RMS software running on the Pi. The following connections are made:
 
