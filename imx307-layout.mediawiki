@@ -1,0 +1,3 @@
+IMX307 pinout
+
+[[/images/imx307-headers.jpg]]
