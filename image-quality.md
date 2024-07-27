@@ -58,6 +58,6 @@ Also try using a different network cable, if possible. Water can get into the ca
 
 If the camera comes to life when you plug in a 12v supply, then it is most likely the PoE adapters.  if it comes to life when you swap network cables, its a network cable fault. If neither helps, it could be a fault inside the camera cable. 
 
-## IMX 291 connector layout
-Sometimes, the Camera Cable comes without the white connectors attached so the [imx291 pin layout](imx291-pinout) may be useful. 
+## IMX 291 and IMX307 connector layout
+Sometimes, the Camera Cable comes without the white connectors attached so the [imx291 pin layout](imx291-pinout)  and [imx307 pin layout](imx307-layout) may be useful. 
 
