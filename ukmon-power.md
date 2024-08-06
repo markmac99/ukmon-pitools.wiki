@@ -1,6 +1,10 @@
 # Power and Location
+## Whats the Power Consumption of the System? 
+The Pi and camera consume about 11W during general operation and 15W at peak (around dawn, when data processing is taking place). 
+Daily power consumption is around 0.3 kWh. 
+
 ## Can i put the Pi in the camera housing?
-No. The Pi creates a LOT of heat when running and will overheat in the small space of an enclosure. it will also create air currents in the camera housing which will cause the image to wobble. The Pi also has several LEDs that will create false detections. Finally, you need to be able to get to the Pi to maintain it without disturbing the camera. You may even need to connect a keyboard and monitor which will be pretty tricky on top of a ladder or hanging off the roof. Even changing SD card will be tricky atop a ladder. 
+No. The Pi creates a LOT of heat when running and will overheat in the small space of an enclosure, especially during summer months. it will also create air currents in the camera housing which will cause the image to wobble. The Pi also has several LEDs that will create false detections. Finally, you need to be able to get to the Pi to maintain it without disturbing the camera. You may even need to connect a keyboard and monitor which will be pretty tricky on top of a ladder or hanging off the roof. Even changing SD card will be tricky atop a ladder. 
 
 ## Do i need heating in the enclosure?
 No. The camera generates enough heat to keep the glass defogged even in Canada and Siberia winters. 

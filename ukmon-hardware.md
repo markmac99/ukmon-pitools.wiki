@@ -17,3 +17,10 @@ Generally no. The USB versions of lack the fine control that the IP versions hav
 
 ## What about {camera X i found on eBay} ?
 Maybe. Can you set the camera in fixed-frame-rate of at least 25fps, H.264 or H.265 video mode, manual gain, manual brightness, disable noise reduction? Is the camera able to pick up mag 6 stars at 25 fps? 
+
+## Does it need an internet Connection?
+Yes. The system connects to the GMN and UKMON servers every morning to upload the previous night's data. It also connects to the GMN servers every 30 minutes to check if there are any requests for fireball data, and during the night, images are sent in near-realtime to the UKMON livestream. 
+
+## How much network Bandwidth? 
+The system generally uploads 10-300MB of data per night. Though this can rise to 1GB during the peak of the Perseids or Geminids, its rare for more than 500MB to be uploaded. 
+ 
