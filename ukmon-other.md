@@ -10,14 +10,11 @@ Another possibility is that RMS wasn't able to recalibrate the detection. Every 
 There's more information about calibration and what to look for [here](https://github.com/markmac99/ukmon-pitools/wiki/Why-are-meteors-sometimes-missed#Bad_Platepar)
 
 ### Timing or other Discrepancies
-Even if an image is calibrated and visually matches other images, it still might not be possible to correlate it all. Sometimes, images are rejected because they would introduce too large an error in the result, or would prevent a solution being found altogether. 
+Even if an image is calibrated and visually matches other images, it still might not be possible to correlate it all. Sometimes, images are rejected because they would introduce too large an error in the result, or would prevent a solution being found altogether. Indeed, the data might not be solvable as some data issue excludes too many cameras. For more information on this see [here](https://github.com/markmac99/ukmon-pitools/wiki/Trajectory-Solver-Failures)
 
-### Unsolvable
-Finally, the data might not be solvable as some data issue excludes one or more cameras. For more information on this see [here](https://github.com/markmac99/ukmon-pitools/wiki/Trajectory-Solver-Failures)
+Whats going on here is that after grouping detections with similar timestamps the solver reviews all possible combinations to find the best solution that matches all the cameras, within a decent margin of error. Sometimes, due to the viewing angle, local obstructions, cloud passing through the image, distance, elevation etc, the data from a camera can't be made to fit with the others without creating too large an uncertainty in the result. 
 
-After grouping detections with similar timestamps. the solver reviews all possible combinations to find the best solution that matches all the cameras, within a decent margin of error. Sometimes, due to the viewing angle, local obstructions, cloud passing through the image, distance, elevation etc, the data from a camera can't be made to fit with the others without creating too large an uncertainty in the result. 
-
-In such a case, the troublesome camera is excluded from the solution. This typically happens with distant detections which tend to be picked up close to the horizon where there is more distortion due to the atmosphere, but it can also happen with nearby events because they're brighter and often saturate the sensor so that the estimation of trajectory has larger error bars, or because the detection was right on the edge of the field of view, and either distorted or partly lost offscreen. 
+In such a case, the troublesome camera is excluded from the solution. This typically happens with distant detections which tend to be picked up close to the horizon where there is more distortion due to the atmosphere, but it can also happen with nearby events because they're brighter and often saturate the sensor so that the estimation of trajectory has larger error bars, or because the detection was right on the edge of the field of view, and either distorted or partly lost offscreen, or the viewing angle makes it hard to determine trajectory accurately. 
 
 And bear in mind when considering these possibilities, that it need not be *your* detection that was the problem. You might have had a great view, but if the other cameras only caught a glimpse, or were under cloudy skies, then no match will be made. 
 
