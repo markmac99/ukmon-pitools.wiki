@@ -9,6 +9,9 @@ Another reason why events might not match is that they might be different meteor
 Another possibility is that RMS wasn't able to recalibrate the detection. Every morning, RMS reviews and recalibrates the astrometry and photometry of each individual detection from the previous night. If the recalibration fails - normally because not enough stars were visible - then that detection will be marked uncalibrated and excluded from the solver.  
 There's more information about calibration and what to look for [here](https://github.com/markmac99/ukmon-pitools/wiki/Why-are-meteors-sometimes-missed#Bad_Platepar)
 
+### Timing or other Discrepancies
+Even if an image is calibrated and visually matches other images, it still might not be possible to correlate it all. Sometimes, images are rejected because they would introduce too large an error in the result, or would prevent a solution being found altogether. 
+
 ### Unsolvable
 Finally, the data might not be solvable as some data issue excludes one or more cameras. For more information on this see [here](https://github.com/markmac99/ukmon-pitools/wiki/Trajectory-Solver-Failures)
 
