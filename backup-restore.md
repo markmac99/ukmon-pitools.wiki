@@ -29,7 +29,7 @@ then restart. Wait till RMS and our toolset have updated, then copy over the con
 all worked. 
 
 ## My card died, how do i restore it?
-* Download the latest UKMON-RMS image from [here](ukmon-general#how-do-i-install-the-ukmon-tools).
+* Download the latest RMS image as explained [here](ukmon-general#how-do-i-install-the-ukmon-tools).
 * Install this as normal, and go through the complete installation process for RMS but DO NOT send the key file to Denis Vida. 
 * Go through the ukmon-pitools installation procedure but do not send the keyfile to Mark McIntyre.
 * Restore the platepar mask and config file from your backup.
