@@ -32,12 +32,12 @@ You can disable VNC using the raspi-config utility which is on the Pi menu.
 NB: Be careful not to disable ALL remote access ! 
 
 ## Can I browse files from Windows/MacOS?
-Yes. The Pi has a network share which you can access as \\yourpi\RMS_data from Windows. For example if your Pi is called "raspberrypi" then you can see the share by typing \\rasperrypi\rms_data into the address bar of Windows Explorer. You may be prompted for the username and password for the pi. The username is "pi".
+Yes. The Pi has a network share which you can access as \\\yourpi\RMS_data from Windows. For example if your Pi is called "raspberrypi" then you can see the share by typing \\\rasperrypi\rms_data into the address bar of Windows Explorer. You may be prompted for the username and password for the pi. The username is "pi".
 [[/images/pi-on-network.png]]
 
 ## How can i copy data from the Pi?
 As noted in the previous answer, the Pi has a network share you can access from Windows, Linux or MacOS. On Windows, you can use Robocopy, which comes with the OS, to copy data from the Pi. This command will mirror the ArchivedFiles folder, which is where detections are stored. Replace yourpi with the name of your pi, and UK0006 with your camera ID.
-<blockquote>robocopy \\yourpi\RMS_data\ArchivedFiles c:\meteors\UK0006\ArchivedFiles /dcopy:DAT /v /s /r:3 /maxage:10 /xf *.bz2</blockquote>
+<blockquote>robocopy \\\yourpi\RMS_data\ArchivedFiles c:\meteors\UK0006\ArchivedFiles /dcopy:DAT /v /s /r:3 /maxage:10 /xf *.bz2</blockquote>
 The last two parameters tell robocopy to ignore the bz2 files, and to ignore files older than ten days. This keeps the process a bit quicker. 
 
 On linux or MacOS you can use rsync in a similar way. 
