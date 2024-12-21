@@ -43,7 +43,7 @@ The last two parameters tell robocopy to ignore the bz2 files, and to ignore fil
 On linux or MacOS you can use rsync in a similar way. 
 
 ## I still can't see my Pi on my Windows network
-This is a windows problem and not unique to RMS. Windows generally relies on insecure legacy services called NetBIOS or WINS to identify servers on a network. These are unsupported by modern versions of Linux. However, you should still be able to browse the shares on the Pi by typing \\yourpiname\RMS_data into the address bar in Windows Explorer (if that doesn't work, try using the IP address instead of the name). You may even find that after you do this, the machine becomes visible (temporarily) to Windows network. 
+This is a windows problem and not unique to RMS. Windows generally relies on insecure legacy services called NetBIOS or WINS to identify servers on a network. These are unsupported by modern versions of Linux. However, you should still be able to browse the shares on the Pi by typing \\\yourpiname\RMS_data into the address bar in Windows Explorer (if that doesn't work, try using the IP address instead of the name). You may even find that after you do this, the machine becomes visible (temporarily) to Windows network. 
 
 ## I got a 2nd camera / another Pi, now my PC/Mac is confused 
 You must make sure that each Pi has a unique hostname. This is a general networking rule, you can't have two devices with the same name on the same network. 
