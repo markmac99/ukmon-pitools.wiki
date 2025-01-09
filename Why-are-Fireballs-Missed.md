@@ -25,9 +25,9 @@ The problem gets even more interesting when a meteor passes out of shot at an an
 <img src="https://github.com/markmac99/ukmon-pitools/wiki/images/fireball-edge.JPG" height="100">
 
 ## Internal Reflections 
-Extremely bright fireballs can give rise to internal reflections in the optics of the camera. These can move parallel to the true meteor, or move in the opposite direction, completely confusing RMS's solver. 
-<a href="https://github.com/markmac99/ukmon-pitools/wiki/images/IE0004_20250107_230846.mp4">
-    <video width=50%><source src="https://github.com/markmac99/ukmon-pitools/wiki/images/IE0004_20250107_230846.mp4" width="50%" type="video/mp4"></video></a>
+Extremely bright fireballs can give rise to internal reflections in the optics of the camera. These can move parallel to the true meteor or may be moving in the opposite direction. Either way they will completely confuse RMS's detector. 
+
+<img src="https://github.com/markmac99/ukmon-pitools/wiki/images/internal-reflections.jpg" height="200">
 
 ## How do we fix this ? 
 The fix is to manually "reduce" the data as explained [here](https://markmcintyreastro.co.uk/advanced-meteor-analysis/)
