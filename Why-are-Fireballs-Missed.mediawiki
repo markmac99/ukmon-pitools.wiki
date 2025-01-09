@@ -2,6 +2,7 @@
 
 To check for meteors, RMS looks for objects that move in a straight line through the video at a rate which is realistic for meteors.  To do this, RMS identifies the centre of the potential meteor in each frame (known as the centroid). 
 
+=== Saturated Images ===
 With most meteors the track is only a few pixels wide and a cross section through the track brightens then dims again in a classic bell curve around the central line, as shown below. This makes it fairly simple for RMS to calculate the location of the brightest point and hence calculate the track of the centroid. 
 
 [[ https://github.com/markmac99/ukmon-pitools/wiki/images/smallmeteorzoomed.jpg | height=100px ]]
@@ -22,6 +23,10 @@ A few frames later, the fragment will have moved away (possibly creating its own
 The problem gets even more interesting when a meteor passes out of shot at an angle to the edge of the field of view. When this happens, part of the light curve is lost offscreen, and the calculation of the centre is wrong. The track then takes on a 'hockey stick' shape, which can cause RMS to reject it as 'non-meteoric' and certainly means that the data are unreliable. 
 
 [[ https://github.com/markmac99/ukmon-pitools/wiki/images/fireball-edge.JPG | height=100px ]]
+
+=== Internal Reflections ===
+Extremely bright fireballs can give rise to internal reflections in the optics of the camera. These can move parallel to the true meteor, or move in the opposite direction, completely confusing RMS's solver. 
+[[ https://github.com/markmac99/ukmon-pitools/wiki/images/IE0004_20250107_230846.mp4 | height=200px ]]
 
 === How do we fix this ? ===
 The fix is to manually "reduce" the data as explained [https://markmcintyreastro.co.uk/advanced-meteor-analysis/ here]
