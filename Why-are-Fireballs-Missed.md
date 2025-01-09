@@ -22,7 +22,7 @@ A few frames later, the fragment will have moved away (possibly creating its own
 ## Edge Effects 
 The problem gets even more interesting when a meteor passes out of shot at an angle to the edge of the field of view. When this happens, part of the light curve is lost offscreen, and the calculation of the centre is wrong. The track then takes on a 'hockey stick' shape, which can cause RMS to reject it as 'non-meteoric' and certainly means that the data are unreliable. 
 
-<img src="https://github.com/markmac99/ukmon-pitools/wiki/images/fireball-edge.JPG" height="100">
+<img src="https://github.com/markmac99/ukmon-pitools/wiki/images/fireball-edge.JPG" height="200">
 
 ## Internal Reflections 
 Extremely bright fireballs can give rise to internal reflections in the optics of the camera. These can move parallel to the true meteor or may be moving in the opposite direction. Either way they will completely confuse RMS's detector. 
