@@ -6,14 +6,12 @@
 * Copy the RMS config file to the folder. The config file is called ~/source/RMS/.config and is a hidden file, so if you're working on the Pi you will need to select *view/show hidden* on the menu.
 * If you're starting from scratch, skip this next step. However if you're refining an old platepar file, copy the platepar file to the calib folder. The platepar is called *~/source/RMS/platepar_cmn2010.cal*. 
 * Edit the copy of *.config* and find the star_catalog_file line.
-* Comment it out with a semicolon and add a new line just below:
+* If you're using the new GMN Catalogue, no action is required. However if you're still using the older GAIA catalogie, comment it out with a semicolon and add a new line just below:
 ``` bash
-star_catalog_file: BSC5
+star_catalog_file: GMN_StarCatalog
 ```
 
-* This switches from the GAIA catalogue to the BCS5 one. The GAIA catalogiedoesn't contain the bright constellation stars and its a *lot* easier to work when you can see the constellations!  
-
-*NB: Make sure you've not edited the original config file by mistake. RMS must use the GAIA catalogue as its much more accurate.*
+* This switches from the GAIA catalogue to the GMN Star Catalogue . The GAIA catalogue doesn't contain the bright constellation stars and its a *lot* easier to work when you can see the constellations!  
 
 # Measure your camera's pointing Direction
 * using a compass or other means, roughly measure the bearing your camera is pointing in (azimuth). To the nearest 5 degrees is fine.
