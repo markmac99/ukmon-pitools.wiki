@@ -6,7 +6,7 @@
 * Copy the RMS config file to the folder. The config file is called ~/source/RMS/.config and is a hidden file, so if you're working on the Pi you will need to select *view/show hidden* on the menu.
 * If you're starting from scratch, skip this next step. However if you're refining an old platepar file, copy the platepar file to the calib folder. The platepar is called *~/source/RMS/platepar_cmn2010.cal*. 
 * Edit the copy of *.config* and find the star_catalog_file line.
-* If you're using the new GMN Catalogue, no action is required. However if you're still using the older GAIA catalogie, comment it out with a semicolon and add a new line just below:
+* If you're using the new GMN Catalogue, no action is required. However if you're still using the older GAIA catalogue, comment it out with a semicolon and add a new line just below:
 ``` bash
 star_catalog_file: GMN_StarCatalog
 ```
