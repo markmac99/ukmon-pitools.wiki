@@ -4,8 +4,9 @@
 The system needs to be able to resolve the following DNS entries: 
 * gmn.uwo.ca
 * github.com
-* *.amazonaws.com
 * *.raspberrypi.org
+
+UKMON contributors also need to be able to resolve *.amazonaws.com
 
 Additional name resolution may be required, depending on the remote-access solution chosen. 
 
