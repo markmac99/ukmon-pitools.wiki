@@ -2,7 +2,15 @@
 ## I get an error when i run refreshTools.sh
 * First make sure you have sent the ukmon.pub public key to Mark McIntyre. 
 * Then check that the ukmon.ini file is in /home/pi/source/ukmon-pitools. 
-* If both these have been done and you still have an error, follow the advice [here](ukmon-general#the-toolset-is-corrupt---how-do-i-fix-it) to reinstall the toolset. 
+* also check the contents of the ini file are valid. 
+  * The location should be the name we assigned your station such as tackley_nw. 
+  * The ukmon helper's address is 3.11.55.160
+  * the ukmon key should point to the private SSH key eg ~/.ssh/ukmon 
+  * rmscfg should point to your stations RMS config file. 
+  * in multi-station configurations the last two in particular should be checked
+* Also check the permissions on the private half of the ukmon SSH key  - they must be 0600 equivalent to view/change only owner, execute nobody
+
+* If all this have been done and you still have an error, follow the advice [here](ukmon-general#the-toolset-is-corrupt---how-do-i-fix-it) to reinstall the toolset. 
 
 ## The ukmon livestream isn't working
 The livestream works by monitoring the RMS log for events. If RMS is crashes and restarts, it begins a new log so the livestream must also be restarted. It is automatically started when the Pi reboots, but you can also restart it by opening a Terminal window and typing 
