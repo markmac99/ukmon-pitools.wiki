@@ -42,6 +42,7 @@ There are a few other interesting files you can create using the RMS utility mod
 * '''GenerateTimeLapse''': creates an all-night timelapse in MP4 format.
 * '''GenerateMP4s''': creates an MP4 movie of each individual detection in the target folder. 
 * '''FRbinViewer''': view or create MP4 video from the data the FR.bin files in the target folder. For more info see [here](creating-higher-resolution-videos).
+
 <b>Some additional utilities</b>
 RMS automatically creates these files but you may want to rerun the utilities for example if you've cleaned up the data.
 * '''RMS2UFO''': creates a UFO-compatible CSV file.
