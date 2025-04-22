@@ -4,9 +4,11 @@ SD cards don't last forever, and if there's a power cut the card can even be cor
 
 ## What files should I back up?
 The following files should be backed up: 
-* platepar_cmn2010.cal, mask.bmp and the hidden .config file from /home/pi/source/RMS
-* the entire contents of the hidden folder /home/pi/.ssh. 
-* ukmon.ini from /home/pi/source/ukmon-pitools
+* platepar_cmn2010.cal, mask.bmp and the hidden .config file from $HOME/source/RMS
+* the entire contents of the hidden folder $HOME/.ssh. 
+* ukmon.ini from $HOME/source/ukmon-pitools
+
+Note: depending on the exact build, $HOME may correspond to /home/pi or to /home/rms. You should be able to just use $HOME.
 
 To back these up, insert a USB memory stick into the Pi and it will appear as a new disk. Copy the files over and keep the stick somewhere safe. Alternatively you can use file transfer tools to back them up to your PC. 
 
@@ -34,9 +36,9 @@ all worked.
 * Go through the ukmon-pitools installation procedure but do not send the keyfile to Mark McIntyre.
 * Restore the platepar mask and config file from your backup.
 * restore the ukmon.ini file from your backup. 
-* restore the contents of /home/pi/.ssh. 
+* restore the contents of $HOME/.ssh. 
 * Set permissions on the key files. To do this, open a terminal window and type
-<blockquote>chmod 0600 /home/pi/.ssh/id_rsa /home/pi/.ssh/ukmon</blockquote>
-<blockquote>chmod 0644 /home/pi/.ssh/id_rsa.pub /home/pi/.ssh/ukmon.pub</blockquote>
+<blockquote>chmod 0600 $HOME/.ssh/id_rsa $HOME/.ssh/ukmon</blockquote>
+<blockquote>chmod 0644 $HOME/.ssh/id_rsa.pub $HOME/.ssh/ukmon.pub</blockquote>
 This will recover your key files and re-enable connections to GMN and UKMON. 
 
