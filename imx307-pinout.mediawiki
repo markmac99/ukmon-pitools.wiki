@@ -1,13 +1,1 @@
-IMX307 pinout
-
-[[/images/imx307-headers.jpg]]
-
-Cable colour coding for the power/ethernet connector from 1 (top) to 8 (pwr)
-   N/C
-   Purple
-   Blue/White
-   Blue
-   Green/White
-   Green
-   Black
-   Red
+IMX307 pinout - moved to [[imx291-and-imx307-pinouts]]
