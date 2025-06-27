@@ -11,11 +11,11 @@ The 307 has a single combined 8-pin plug on the right side of the board in this 
 [[/images/imx307-headers.jpg]]
 
 Cable colour coding for the imx307 power/ethernet connector from 1 (top) to 8 (pwr)
-   N/C
-   Purple
-   Blue/White
-   Blue
-   Green/White
-   Green
-   Black
-   Red
+*   N/C
+*   Purple
+*   Blue/White
+*   Blue
+*   Green/White
+*   Green
+*   Black
+*   Red
