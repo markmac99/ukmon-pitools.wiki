@@ -3,8 +3,8 @@
 The pi comes with a free license for VNC so all you need on your PC is a Vnc Viewer, which is also free (from [here](https://www.realvnc.com/en/connect/download/viewer/)). 
 You can also use Anydesk or Teamviewer or Nomachine, if you prefer these technologies.  All these solutions connect to the desktop session on the Pi so you can see and interact with the system. 
 
-## Can i use Microsoft RDC ?
-NO. When a connection is made with Remote Desktop Connection aka RDC, it creates a duplicate desktop session on the Pi which will start a second copy of RMS and all the supporting tools. This will interfere with proper operation of the system, and will double the amount of processing and data thats captured. The same applies to 3rd party apps that use RDC to connect. 
+## Can i use Microsoft RDC / RDP / XRDP ?
+NO. When a connection is made with Remote Desktop Connection aka RDC or RDP, it creates a duplicate desktop session on the Pi which will start a second copy of RMS and all the supporting tools. This will interfere with proper operation of the system, and will double the amount of processing and data thats captured. The same applies to 3rd party apps that use this technology to connect such as Ubuntu's XRDP. 
 
 ## Can i connect with ssh / putty / filezilla / WinSCP?
 Absolutely. Just login with the username/password you set up, or if you're familiar with SSH keys, add your public key to the authorized_keys file in the pi user's .ssh folder. 
