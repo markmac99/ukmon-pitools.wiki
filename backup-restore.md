@@ -41,6 +41,6 @@ all worked.
 * Set permissions on the key files. To do this, open a terminal window and type
 <blockquote>chmod 0600 $HOME/.ssh/id_rsa $HOME/.ssh/ukmon</blockquote>
 <blockquote>chmod 0644 $HOME/.ssh/id_rsa.pub $HOME/.ssh/ukmon.pub</blockquote>
-This will recover your key files and re-enable connections to GMN and UKMON. 
+This will recover your key files and re-enable connections to GMN and UKMON.  
 
 
