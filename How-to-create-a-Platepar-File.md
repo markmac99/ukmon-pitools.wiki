@@ -1,3 +1,4 @@
+If your camera is brand new, or if you've moved it, or sometimes just because over time the mount has sagged or moved, you will need to recalibrate the camera's view against the starfield. This is known as creating a platepar file. 
 
 # Before you start
 * Wait till you've had a night with clearish skies. You need to be able to see at least 20 stars in an image to calibrate the camera. 
