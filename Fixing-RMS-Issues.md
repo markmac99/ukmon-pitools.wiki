@@ -20,6 +20,7 @@ Now copy the following commands into the terminal window:
 ``` bash
 cd ..
 mv RMS RMS.old
+rm -Rf ~/vRMS/lib/python*/site-packages/RMS-*
 git clone https://github.com/CroatianMeteorNetwork/RMS.git
 cp RMS.old/.config ./RMS
 cp RMS.old/platepar_cmn2010.cal ./RMS
@@ -40,6 +41,7 @@ Allow RMS to operate for two or three days then if everything seems ok, you can 
 ## What do these commands do?
 * change directory to the "source" folder
 * Rename the RMS folder to RMS.old
+* delete the old RMS install package from the python library folder
 * Download a new copy of RMS
 * Copy your config files to the new RMS folder
 * Run RMS's update script to compile and install the code.
