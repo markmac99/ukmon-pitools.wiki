@@ -49,4 +49,4 @@ Allow RMS to operate for two or three days then if everything seems ok, you can 
 
 # What if this doesnt work?
 You might also need to recreate the RMS python environment. This is quite fiddly and its usually easier just to backup your configuration then download a new 
-RMS image and burn a new SD card.  See [here] for instructions on how to backup and restore your config files. 
+RMS image and burn a new SD card.  See [here](backup) for instructions on how to backup and restore your config files. 
