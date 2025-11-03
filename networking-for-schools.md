@@ -33,7 +33,7 @@ at least monthly. This process requires access to Raspberry Pi's public APT repo
 * raspbian.raspberrypi.org
 * archive.raspberrypi.org
 
-and also to the teamviewer repository if you have it installed
+If you have Teamviewer installed, access to the Teamviewer repo is also required:
 * linux.teamviewer.com
 
 ## UKMON tools
