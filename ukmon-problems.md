@@ -1,8 +1,8 @@
 # Problems
 ## I get an error when i run refreshTools.sh
-Typical errors:
+Typical errors you might see:
 ``` bash
-keyfile kot downloaded. Check ssh key and station location with ukmon team.
+keyfile not downloaded. Check ssh key and station location with ukmon team.
 config file missing. 
 unable to find or retrieve, or malformed AWS key
 ini file missing
