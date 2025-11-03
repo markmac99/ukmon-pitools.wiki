@@ -5,6 +5,7 @@ The system needs to be able to resolve the following DNS entries:
 * gmn.uwo.ca
 * github.com
 * *.raspberrypi.org
+* 0.us.pool.ntp.org
 
 UKMON contributors also need to be able to resolve *.amazonaws.com
 
@@ -18,6 +19,7 @@ RMS has no inbound connection requirements. All requests originate in the RMS so
 
 * SFTP connction every 30 minutes on port 22 to gmn.uwo.ca, a server at the University of Western Ontario, Canada.
 * HTTPS connection to github.com after each reboot, to update the RMS software. 
+* NTP connection once per day to 0.us.pool.ntp.org to check time synchronisation. 
 
 ### UWO CIDRs
 The university owns the 129.100.0.0/16 range.
