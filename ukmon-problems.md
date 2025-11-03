@@ -3,11 +3,11 @@
 * First make sure you have sent the ukmon.pub public key to Mark McIntyre. 
 * Then check that the ukmon.ini file is in /home/pi/source/ukmon-pitools. 
 * also check the contents of the ini file are valid. 
-  * The location should be the name we assigned your station such as tackley_nw. 
+  * The location should be the name we assigned your station such as tackley_nw. Note that it should be all-lower-case.
   * The ukmon helper's address is 3.11.55.160
   * the ukmon key should point to the private SSH key eg ~/.ssh/ukmon 
-  * rmscfg should point to your stations RMS config file. 
-  * in multi-station configurations the last two in particular should be checked
+  * rmscfg should point to your stations RMS config file, if its non-standard. 
+  * in multi-station configurations the last two in particular should be checked.
 * Also check the permissions on the private half of the ukmon SSH key  - they must be 0600 equivalent to view/change only owner, execute nobody
 
 * If all this have been done and you still have an error, follow the advice [here](ukmon-general#the-toolset-is-corrupt---how-do-i-fix-it) to reinstall the toolset. 
