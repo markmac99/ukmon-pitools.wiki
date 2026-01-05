@@ -39,15 +39,15 @@ There are a few other interesting files you can create using the RMS utility mod
 <b>Some of the Utilities</b>
 * **TrackStack**: this routine creates a stack of meteors, but tracking the stars. For outreach purposes this can be pretty cool. 
 * **BatchFFtoImage**: converts all FF files in a folder to JPG or PNG.
-* **GenerateTimeLapse**: creates an all-night timelapse in MP4 format.
-* **GenerateMP4s**: creates an MP4 movie of each individual detection in the target folder. 
 * **FRbinViewer**: view or create MP4 video from the data the FR.bin files in the target folder. For more info see [here](creating-higher-resolution-videos).
 
 <b>Some additional utilities</b>
-RMS automatically creates these files but you may want to rerun the utilities for example if you've cleaned up the data.
+RMS or the UKMON toolset automatically create these files but you may want to rerun the utilities for example if you've cleaned up the data.
 * **RMS2UFO**: creates a UFO-compatible CSV file.
 * **ShowerAssociation**: creates an image and file showing single-shower associations.
 * **StackFFs**: stacks all FF files in the target folder into a single image. This image is stacked on the background so the stars will trail. 
+* **GenerateTimeLapse**: creates an all-night timelapse in MP4 format.
+* **GenerateMP4s**: creates an MP4 movie of each individual detection in the target folder. 
 
 ## FourFrame Temporal Format
 FTP is a way of compressing video which would otherwise take up too much space and be too slow to process. 
