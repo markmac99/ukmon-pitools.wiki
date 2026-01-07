@@ -1,1 +1,0 @@
-IMX307 pinout - moved to [[imx291-and-imx307-pinouts]]
